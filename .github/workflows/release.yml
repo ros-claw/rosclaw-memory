@@ -1,0 +1,32 @@
+name: Build ROSClaw-Memory release candidate
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v0.1.0-rc*", "v0.1.0"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10.12"
+      - run: python -m pip install --upgrade build
+      - run: python -m pip install -e .
+      - run: python -m rosclaw_memory.repro.audit_all >/dev/null
+      - run: python -m build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rosclaw-memory-release
+          path: |
+            dist/*
+            release/evidence-v1/MANIFEST.json
+            release/evidence-v1/SHA256SUMS
+            artifacts/evidence/experiment_ledger.json
+            docs/REPRODUCIBILITY.md
+            CITATION.cff

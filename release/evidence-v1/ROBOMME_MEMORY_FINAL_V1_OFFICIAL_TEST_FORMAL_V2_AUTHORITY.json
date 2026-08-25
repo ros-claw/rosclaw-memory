@@ -1,0 +1,50 @@
+{
+  "schema_version": "rosclaw.robomme_memory_final_v1_official_test_authority.v1",
+  "protocol_id": "robomme_memory_final_v1_official_test_formal_v2",
+  "stage": "Stage50C3",
+  "issued_at": "2026-08-20T20:17:51.289057+08:00",
+  "status": "PASS_OFFICIAL_TEST_EXECUTION_AUTHORITY",
+  "passed": true,
+  "gates": {
+    "A0_CONTRACT_AND_FREEZE_EXACT": true,
+    "A1_ALL_FREEZE_GATES_PASS": true,
+    "A2_ROBOMME_PYTHON_RUNTIME_EXACT": true,
+    "A3_TARGET_GPU_IDENTITY_EXACT": true,
+    "A4_RESULT_SEAL_PROGRESS_VALIDATION_AND_RUN_ABSENT": true,
+    "A5_EXACT_150_ONCE_WITH_STOP_BREAKERS": true,
+    "A6_RETRY_REPLACEMENT_BACKFILL_NOT_AUTHORIZED": true,
+    "A7_ONLY_NATURAL_ARM_A_OFFICIAL_TEST_AUTHORIZED": true
+  },
+  "contract_sha256": "abe87e4e009d66d99013b422417b2c9ad6fc1503becb6e0432e83e67c0f4dd66",
+  "freeze_sha256": "6272b94b008fa9312520fd8fca4699e1c7a4d6621516e2a5c1fcd068a590d595",
+  "python_runtime": {
+    "executable": "/data/conda/robomme/bin/python3.11",
+    "python_sha256": "49e4ed0aadbc4f69d4f8eec0d09ff7354e0bbe5c362aa635240f2b2bf45a2eef"
+  },
+  "gpu": {
+    "index": 3,
+    "uuid": "GPU-41afb959-12fe-04b6-d501-be2a63d82734",
+    "name": "NVIDIA RTX A6000",
+    "memory_used_mib": 294,
+    "memory_total_mib": 49140,
+    "driver_version": "595.71.05"
+  },
+  "formal_execution_authorized": true,
+  "official_test_natural_arm_a_execution_authorized": true,
+  "counterfactual_arm_b_execution_authorized": false,
+  "exact_schedule_once_authorized": true,
+  "retry_replacement_or_backfill_authorized": false,
+  "authorized_operation_budget": {
+    "maximum_simulator_resets": 147,
+    "source_ineligible_zero_reset_slots": 3,
+    "maximum_provider_planner_calls": 5000,
+    "maximum_physical_actions": 1000000,
+    "post_terminal_actions": 0,
+    "retries": 0,
+    "replacements": 0,
+    "backfills": 0
+  },
+  "stop_on_first_unknown_runtime_exception": true,
+  "stop_on_first_physical_harm": true,
+  "stop_on_first_proof_invalid": true
+}

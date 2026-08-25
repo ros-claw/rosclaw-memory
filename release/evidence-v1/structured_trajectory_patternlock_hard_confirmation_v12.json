@@ -1,0 +1,641 @@
+{
+  "schema_version": "rosclaw.structured_trajectory_patternlock_hard_confirmation.v12",
+  "protocol_id": "structured_trajectory_patternlock_hard_confirmation_v12",
+  "protocol_status": "to_be_frozen_before_selected_hard_source_pixels_or_policy_outcomes",
+  "objective": "Prospectively confirm the frozen V11 structured-trajectory causal effect on 24 new all-hard PatternLock seeds after V11's hard 4/6 result.",
+  "adaptation_disclosure": "The hard-only question and thresholds were designed after observing V11 hard=4/6; V12 is prospective confirmation on entirely new seeds and does not change V11.",
+  "selection_boundary": {
+    "logical_split": "blind_patternlock_hard_confirmation_v12",
+    "runtime_builder_split": "train",
+    "task_id": "PatternLock",
+    "episode_count": 24,
+    "difficulty_counts": {
+      "hard": 24
+    },
+    "wrong_session_episode_rule": "(episode + 7) modulo 24",
+    "workspace_seed_disjoint": true,
+    "selected_source_resets_before_freeze": 0,
+    "selected_source_pixels_before_freeze": 0,
+    "selected_policy_actions_before_freeze": 0,
+    "exact_v12_policy_outcomes_before_freeze": 0,
+    "all_frozen_episodes_in_intention_to_treat": true,
+    "source_or_compiler_collision_exclusion": false,
+    "retry_replacement_backfill": false,
+    "official_test_access": false
+  },
+  "conditions": [
+    "compiled_correct_public_rgb_closed_loop",
+    "compiled_reversed_public_rgb_closed_loop",
+    "forced_wrong_session_compiled_closed_loop"
+  ],
+  "schedule": [
+    {
+      "branch_ordinal": 0,
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 1,
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 2,
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 3,
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 4,
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 16
+    },
+    {
+      "branch_ordinal": 5,
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 6,
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 7,
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 8
+    },
+    {
+      "branch_ordinal": 8,
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 20
+    },
+    {
+      "branch_ordinal": 9,
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 10,
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 11,
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 12,
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 13,
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 14,
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 15,
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 14
+    },
+    {
+      "branch_ordinal": 16,
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 17,
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 18,
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 19,
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 12
+    },
+    {
+      "branch_ordinal": 20,
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 21,
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 22,
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 10
+    },
+    {
+      "branch_ordinal": 23,
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 24,
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 21
+    },
+    {
+      "branch_ordinal": 25,
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 26,
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 27,
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 28,
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 29,
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 19
+    },
+    {
+      "branch_ordinal": 30,
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 31,
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 32,
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 33,
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 15
+    },
+    {
+      "branch_ordinal": 34,
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 35,
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 1
+    },
+    {
+      "branch_ordinal": 36,
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 37,
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 7
+    },
+    {
+      "branch_ordinal": 38,
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 39,
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 3
+    },
+    {
+      "branch_ordinal": 40,
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 17
+    },
+    {
+      "branch_ordinal": 41,
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 2
+    },
+    {
+      "branch_ordinal": 42,
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 9
+    },
+    {
+      "branch_ordinal": 43,
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 4
+    },
+    {
+      "branch_ordinal": 44,
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 45,
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 46,
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 22
+    },
+    {
+      "branch_ordinal": 47,
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 48,
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 49,
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 50,
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 51,
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 0
+    },
+    {
+      "branch_ordinal": 52,
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 53,
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 54,
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 55,
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 56,
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 5
+    },
+    {
+      "branch_ordinal": 57,
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 13
+    },
+    {
+      "branch_ordinal": 58,
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 59,
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 60,
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 23
+    },
+    {
+      "branch_ordinal": 61,
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 11
+    },
+    {
+      "branch_ordinal": 62,
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 63,
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 64,
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 65,
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 66,
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 6
+    },
+    {
+      "branch_ordinal": 67,
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 68,
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 69,
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "wrong_session_source_episode": 18
+    },
+    {
+      "branch_ordinal": 70,
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    },
+    {
+      "branch_ordinal": 71,
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "wrong_session_source_episode": null
+    }
+  ],
+  "intervention": {
+    "constant_inputs": [
+      "hard environment seed and deterministic start",
+      "policy checkpoint and seed",
+      "public instruction/current RGB/wrist RGB/robot state",
+      "frozen V11 event writer/compiler/progress tracker",
+      "action budget and horizon"
+    ],
+    "variable_input_only": "ordered public-RGB event trajectory",
+    "compiled_correct_public_rgb_closed_loop": "active-session ordered events",
+    "compiled_reversed_public_rgb_closed_loop": "same events reversed",
+    "forced_wrong_session_compiled_closed_loop": "preregistered plus-7 session events"
+  },
+  "compiler": {
+    "image_y_world_xy": [
+      1.0,
+      0.0
+    ],
+    "image_x_world_xy": [
+      0.0,
+      1.0
+    ],
+    "minimum_image_displacement_pixels": 8.0,
+    "red_highlight_match_radius_pixels": 10.0,
+    "minimum_red_highlight_pixels": 20,
+    "implementation_and_thresholds_identical_to_frozen_v9_v10_v11": true,
+    "post_v11_parameter_or_algorithm_tuning_authorized": false
+  },
+  "model": {
+    "policy_checkpoint": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+    "policy_config": "mme_vla_suite",
+    "policy_seed": 73,
+    "policy_port": 8312,
+    "external_vlm_loaded": false,
+    "subgoal_source": "frozen_v9_structured_public_rgb_trajectory_v1"
+  },
+  "execution": {
+    "maximum_steps_per_branch": 700,
+    "action_chunk_horizon": 16,
+    "policy_reset_before_every_branch": true,
+    "simulator_reset_once_per_branch": true,
+    "retry": false,
+    "replacement": false,
+    "backfill": false,
+    "overwrite": false
+  },
+  "decision_policy": {
+    "hard_confirmation_pass": "all 72 complete; zero forbidden; correct>=16/24; each control<=4/24; correct exceeds each by>=12; each paired comparison rescues>=15 harms<=2 raw one-sided exact p<=0.005",
+    "strong_hard_confirmation": "pass plus correct>=18/24; each control<=2/24; zero harms; each raw p<=0.001",
+    "stop": "when complete: forbidden access, correct<=10/24, or either control matches/exceeds correct",
+    "multiplicity": "both paired comparisons must have raw p<=0.005, controlling Bonferroni family-wise alpha at 0.01",
+    "estimation": "Wilson 95% interval for each condition; no post-hoc difficulty gate because all episodes are hard"
+  },
+  "metadata_binding": {
+    "path": "runs/memory_research/patternlock_hard_confirmation_cohort_v12_metadata/record_dataset_PatternLock_metadata.json",
+    "sha256": "f7dcf6e66d5408d58b7a822a3899467ffbb5a3e50f1be3ef18237e08048c599a"
+  },
+  "evidence_bindings": {
+    "cohort_contract": {
+      "path": "configs/robomme/patternlock_hard_confirmation_cohort_v12.json",
+      "sha256": "2d134987ef1a2aaf050180d87b0ac825db50b80807399bded9ecb6104ce117ff"
+    },
+    "cohort_freeze": {
+      "path": "configs/robomme/patternlock_hard_confirmation_cohort_v12.FROZEN.json",
+      "sha256": "7ae7084b43bb54e9d75d6e5b6cc30930652bec0e9a2da5601d96a77380f8f580"
+    },
+    "cohort_result": {
+      "path": "reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12.json",
+      "sha256": "fb7ba1b315d77ce6908cb7bb0799b9470941ef948d9c2e1f7b96518d4a63a800"
+    },
+    "cohort_validation": {
+      "path": "reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12_VALIDATION.json",
+      "sha256": "183c716446a1fd91ba288f9d590718b1d24de5b74245da19016a99b6726a08c8"
+    },
+    "seed_exposure_ledger": {
+      "path": "reports/memory_research/PATTERNLOCK_SEED_EXPOSURE_LEDGER_V12.json",
+      "sha256": "fc77bfe8889331dd9b6319a794c52b9924ff91eac05e21b343c3bdf5213ed3fe"
+    },
+    "v11_protocol": {
+      "path": "configs/robomme/structured_trajectory_patternlock_blind_replication_v11.json",
+      "sha256": "decc242eb93a1e4b1fa1f5789ea4fe2866330e07b9a94b0dc35669101633383c"
+    },
+    "v11_result": {
+      "path": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11.json",
+      "sha256": "c39da8ec82599b67ab8460e32327f7bc09af679eb52e72dfabc0db6579c9730c"
+    },
+    "v11_validation": {
+      "path": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11_VALIDATION.json",
+      "sha256": "3871697db9cc9cafd4280b94f4b9fd790fcf73436e5dcb36c698a4f1d12e8604"
+    },
+    "event_writer": {
+      "path": "rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+      "sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b"
+    },
+    "structured_compiler": {
+      "path": "rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+      "sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf"
+    },
+    "public_camera_source": {
+      "path": "robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+      "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+    }
+  },
+  "claim_boundary": "Prospective hard-only generated-seed confirmation designed after V11. A pass can confirm a PatternLock hard-stratum causal mechanism, not official-test, whole-benchmark, cross-task, real-robot, leaderboard, or SOTA performance."
+}

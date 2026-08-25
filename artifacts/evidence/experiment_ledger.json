@@ -1,0 +1,443 @@
+{
+  "schema_version": "rosclaw_memory.experiment_ledger.v1",
+  "status": "READY",
+  "source_of_truth": "generated only after artifacts/evidence/audit_all.json PASS",
+  "audit_sha256": "b831b51c9214de170d3952d69c1d0b8d976673f90af04dbde00740fd216742e0",
+  "experiments": [
+    {
+      "experiment_id": "formal_full16_portfolio_v1",
+      "question": "Does a frozen task-majority portfolio outperform matched FrameSamp?",
+      "task": "RoboMME Full16",
+      "dataset_split": "public test",
+      "episodes": "16 tasks x 50 episodes",
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": "2026-08-03T07:40:43.580957+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": null,
+      "baseline": "matched FrameSamp",
+      "treatment": "frozen task-majority portfolio",
+      "successes": 1225,
+      "trials": 2400,
+      "cluster_unit": "task x episode after averaging three policy seeds",
+      "confidence_interval": [
+        0.032916666666666664,
+        0.08917708333333318
+      ],
+      "negative_controls": [],
+      "harm": null,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "ESTABLISHED",
+      "authorized_claims": [
+        "51.04% formal portfolio",
+        "44.96% matched FrameSamp",
+        "+6.08pp with CI strictly above zero"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation"
+      ],
+      "protocol_sha256": "9dc052482aa5cd3dc88a4b69a4d8b4a0702e93786d3f26d89f3d5133a3247dee",
+      "code_sha256": "70b6c5a82073b3ad94753d82a9145ebc59612f7358b0984ac17fedbcee64c234",
+      "result_sha256": "0eca0337c3e0b268841c9aa95dd1d4641223dd498e6670d4dc750b23630a2d0e",
+      "validation_sha256": "9729d4ff40c85f52fa07ce0b351d92c8a18ab702696be4fac1331aa3ffbd0da3"
+    },
+    {
+      "experiment_id": "patternlock_generated_hard_v12",
+      "question": "Does correct ordered memory causally outperform reversed and wrong-session memory?",
+      "task": "PatternLock",
+      "dataset_split": "generated holdout hard",
+      "episodes": 24,
+      "rollout_seeds": "one frozen seed per episode/condition",
+      "algorithm_frozen_at": "2026-08-22T09:41:36.024876+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-22T09:56:42.111856+08:00",
+      "baseline": "reversed and wrong-session memory",
+      "treatment": "correct structured trajectory memory",
+      "successes": 18,
+      "trials": 24,
+      "cluster_unit": "episode",
+      "confidence_interval": [
+        0.55100555994846,
+        0.8800063377140499
+      ],
+      "negative_controls": {
+        "reversed": {
+          "successes": 0,
+          "trials": 24,
+          "rate": 0.0
+        },
+        "wrong_session": {
+          "successes": 0,
+          "trials": 24,
+          "rate": 0.0
+        }
+      },
+      "harm": 0,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "ESTABLISHED",
+      "authorized_claims": [
+        "18/24 correct",
+        "0/24 reversed",
+        "0/24 wrong-session",
+        "content/order specificity"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation"
+      ],
+      "protocol_sha256": "5bac7a48c4452c67b391b679897d527bf83a49447aafa9ff03709982922d832f",
+      "code_sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf",
+      "result_sha256": "b06887c6029efd2e4633602567947984721d675c0510f9fb7c7ea539190523c4",
+      "validation_sha256": "246fa05c3014b36d850643887ac4b6c9bab56b19ff0c9cb6d596f4ffd72fdf3e"
+    },
+    {
+      "experiment_id": "patternlock_public_official_test_v1r1",
+      "question": "Does the frozen qualified specialist remain strong on all public official-test PatternLock episodes?",
+      "task": "PatternLock",
+      "dataset_split": "public official-test",
+      "episodes": 50,
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": "2026-08-24T12:47:42.913813+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-24T13:14:57.915061+08:00",
+      "baseline": "descriptive published non-oracle reference 53.56%",
+      "treatment": "structured trajectory PatternLock specialist V1R1",
+      "successes": 140,
+      "trials": 150,
+      "cluster_unit": "episode-majority across three policy seeds",
+      "confidence_interval": [
+        0.8116175308165717,
+        0.968450485911407
+      ],
+      "negative_controls": "qualified on V12 generated holdout, not public-test outcomes",
+      "harm": null,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "ESTABLISHED",
+      "authorized_claims": [
+        "140/150 local public official-test branches",
+        "46/50 episode-majority",
+        "strong task-level candidate"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation",
+        "pristine first access"
+      ],
+      "protocol_sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b",
+      "code_sha256": "47d4f0a5166b26fd4f5bcae780083602f484df891bb7f3a40d5f9578d7cd55e2",
+      "result_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+      "validation_sha256": "224d94a3390f29fdff9e10b700b8d1b1de91c4568dc4decbb457223be22751ef"
+    },
+    {
+      "experiment_id": "videounmask_val_formal_v4",
+      "question": "Is memory necessary for complete-task VideoUnmask under a paired confirmatory protocol?",
+      "task": "VideoUnmask",
+      "dataset_split": "official val",
+      "episodes": 30,
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": "2026-08-20T18:20:09.541566+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-20T19:16:02.165135+08:00",
+      "baseline": "No Memory",
+      "treatment": "Correct Memory",
+      "successes": 138,
+      "trials": 180,
+      "cluster_unit": "episode",
+      "confidence_interval": {
+        "cluster_unit": "episode",
+        "replicates": 10000,
+        "seed": 2026082002,
+        "confidence_level": 0.95,
+        "ci_lower": 0.6,
+        "ci_upper": 0.9
+      },
+      "negative_controls": {
+        "no_memory": {
+          "successes": 0,
+          "trials": 180,
+          "rate": 0.0
+        }
+      },
+      "harm": 0,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "ESTABLISHED",
+      "authorized_claims": [
+        "138/180 Correct Memory",
+        "0/180 No Memory",
+        "paired val mechanism evidence"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation"
+      ],
+      "protocol_sha256": "7ed4f4d4ce113e2bb7eb269daec3db5cb0927f9f3ff7c118d28f1a86d4145e6a",
+      "code_sha256": "51a0b08368cdb886d9e18127b394c1d953cb74a47974be174b4aa7ec90879b9a",
+      "result_sha256": "77a8b8d6a4248c88e7e634e43650485fdd15eee14dd15112a615b66845340fbe",
+      "validation_sha256": "7f63be9e02ccf9b5f71dbf612eb8b90db0948079b40b3a354b88cff045606c67"
+    },
+    {
+      "experiment_id": "videounmask_public_test_v2",
+      "question": "What complete-task success rate does the frozen VideoUnmask runtime achieve on public test?",
+      "task": "VideoUnmask",
+      "dataset_split": "public official-test",
+      "episodes": 50,
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": "2026-08-20T20:18:13.473424+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-20T20:43:54.529015+08:00",
+      "baseline": null,
+      "treatment": "VideoUnmask complete-task memory runtime",
+      "successes": 117,
+      "trials": 150,
+      "cluster_unit": "episode",
+      "confidence_interval": {
+        "cluster_unit": "episode",
+        "replicates": 10000,
+        "seed": 2026082003,
+        "confidence_level": 0.95,
+        "ci_lower": 0.66,
+        "ci_upper": 0.88
+      },
+      "negative_controls": [],
+      "harm": 0,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "ESTABLISHED",
+      "authorized_claims": [
+        "117/150 local public test",
+        "78% task success",
+        "not authority-qualified for registry v1"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation",
+        "causal public-test delta"
+      ],
+      "protocol_sha256": "abe87e4e009d66d99013b422417b2c9ad6fc1503becb6e0432e83e67c0f4dd66",
+      "code_sha256": "4e650e2afd97b878afcc0d61ff60b09cba2dc1b7468e1a6066ade2498f8a3273",
+      "result_sha256": "84ccc7b838341b7935810de8bc576165bb22f814dbec9f142406bcf725e462e4",
+      "validation_sha256": "ff0bd057a8f2743978d7abfafc193490c6ead0db7b69bac953585a99b2eb0321"
+    },
+    {
+      "experiment_id": "generic_hybrid_grounded_smoke_v2",
+      "question": "Does generic memory injection improve an already capable policy?",
+      "task": "six-task smoke cohort",
+      "dataset_split": "public test smoke",
+      "episodes": 30,
+      "rollout_seeds": [
+        7
+      ],
+      "algorithm_frozen_at": null,
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-23T21:50:21.911428+08:00",
+      "baseline": "Control 9/30",
+      "treatment": "Rerank and Fallback, each 5/30",
+      "successes": 5,
+      "trials": 30,
+      "cluster_unit": "task then episode paired bootstrap",
+      "confidence_interval": {
+        "high": 0.1,
+        "low": -0.4,
+        "method": "hierarchical task then episode paired bootstrap",
+        "samples": 10000,
+        "seed": 20260728
+      },
+      "negative_controls": {
+        "control": {
+          "successes": 9,
+          "trials": 30,
+          "rate": 0.3
+        }
+      },
+      "harm": {
+        "rerank": 5,
+        "fallback": 5,
+        "rescues_each": 1
+      },
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "NEGATIVE_RESULT",
+      "authorized_claims": [
+        "generic injection reduced observed SR",
+        "memory can hurt",
+        "Authority Plane is required"
+      ],
+      "forbidden_claims": [
+        "all memory is harmful",
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation"
+      ],
+      "protocol_sha256": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9",
+      "code_sha256": {
+        "/code/rosclaw/rosclaw_memory/reports/memory_research/HYBRID_GROUNDED_SMOKE_V1_TECHNICAL_ABORT_20260823.json": "83e3ed60be3fe4a5372bf6102e196e61b38ab60f1c239ec221b5078c388604ac",
+        "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_os/robomme_vla/provider_schema.py": "bca0356f3194737a8715c7a7d91b71b639a0e0b0e594f9736c19d40355e7e988",
+        "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_os/robomme_vla/rosclaw_memory_provider.py": "77b594f202df33235e9aa5963ef769c695b769dc582075d892563819df910216",
+        "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/evaluation/hybrid_smoke.py": "a560c34575bcbe15c02a37cfd006932b3ec4caf69357272d631723fc13b7aae2",
+        "/code/rosclaw/rosclaw_memory/rosclaw/tests/memory_research/test_hybrid_predictor_lifecycle.py": "49eacd9bd1026d97fca712a260d288183ffb32b89203e5a810bc4f638e16100d",
+        "/code/rosclaw/rosclaw_memory/scripts/memory_research/eval_hybrid_grounded_smoke.py": "52e3b03eea7012f9794c189881410fd528838a8114f936a0b2187750729046ae",
+        "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_hybrid_grounded_smoke.sh": "732baff4ab259bef857abb980c17f36ec5107cec2ef1bda25a872169bf0daf42",
+        "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_hybrid_grounded_smoke_v2.sh": "8615866c6a205d0eb067bc79b5768dee9b10d169a6761f60358d3baef71c8d57",
+        "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/eval.py": "12af43697dedea9bcee42e97590b965ce2d55f92b7aa1111e65fe517918fcc47",
+        "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor.py": "621dd6304b63e2aac62540189abbd01dbfbb6cfd101997b8fb07c2c709dc641f",
+        "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor_rosclaw.py": "174f08c1df02062cc397440c185e108f95c8700416e547542f64ad9a6130659f"
+      },
+      "result_sha256": "32d7af002123ff3ae83f349b75a62e4a4e9328b0c6f464eed2952f23c2baee3c",
+      "validation_sha256": "4cade0ebbcccaa87c09ff2b5dadc3518bb11e2265750ee23a4ba517725834838"
+    },
+    {
+      "experiment_id": "selective_full16_projection_v1",
+      "question": "What exact sealed composition results if only PatternLock is replaced by its qualified specialist?",
+      "task": "RoboMME Full16",
+      "dataset_split": "matched sealed public-test branches",
+      "episodes": "16 tasks x 50 episodes",
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": "2026-08-24T12:47:42.913813+08:00",
+      "source_first_access_at": null,
+      "outcome_first_access_at": "2026-08-24T13:15:27.856550+08:00",
+      "baseline": "frozen task-majority 1225/2400",
+      "treatment": "replace PatternLock 82/150 with specialist 140/150",
+      "successes": 1283,
+      "trials": 2400,
+      "cluster_unit": "task x episode hierarchical bootstrap",
+      "confidence_interval": {
+        "vs_framesamp": [
+          0.00915625000000001,
+          0.16667708333333317
+        ],
+        "vs_task_majority": [
+          0.0,
+          0.055
+        ]
+      },
+      "negative_controls": [],
+      "harm": null,
+      "technical_errors": 0,
+      "timeouts": 0,
+      "result_status": "PROJECTION_ONLY",
+      "authorized_claims": [
+        "1283/2400 exact composition",
+        "53.458% projection"
+      ],
+      "forbidden_claims": [
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation",
+        "integrated system execution"
+      ],
+      "protocol_sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b",
+      "code_sha256": "004772e532d07d7a42a5f623c2bea1f1df7d6b807d1de5afd4620568eba936a7",
+      "result_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+      "validation_sha256": "224d94a3390f29fdff9e10b700b8d1b1de91c4568dc4decbb457223be22751ef"
+    },
+    {
+      "experiment_id": "critic_v2",
+      "question": "Is the critic eligible for online intervention?",
+      "task": "cross-task",
+      "dataset_split": "offline development",
+      "episodes": null,
+      "rollout_seeds": null,
+      "algorithm_frozen_at": null,
+      "source_first_access_at": null,
+      "outcome_first_access_at": null,
+      "baseline": null,
+      "treatment": "Critic-v2",
+      "successes": null,
+      "trials": null,
+      "cluster_unit": null,
+      "confidence_interval": null,
+      "negative_controls": [],
+      "harm": null,
+      "technical_errors": null,
+      "timeouts": null,
+      "result_status": "DEVELOPMENT_ONLY",
+      "authorized_claims": [
+        "OFFLINE_ONLY"
+      ],
+      "forbidden_claims": [
+        "online eligibility",
+        "paper efficacy result"
+      ],
+      "protocol_sha256": null,
+      "code_sha256": null,
+      "result_sha256": null,
+      "validation_sha256": null
+    },
+    {
+      "experiment_id": "selective_authority_integrated_full16_v1",
+      "question": "Does the selective authority runtime reproduce the composition under one integrated runner?",
+      "task": "RoboMME Full16",
+      "dataset_split": "public test",
+      "episodes": "planned 16 x 50",
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "algorithm_frozen_at": null,
+      "source_first_access_at": null,
+      "outcome_first_access_at": null,
+      "baseline": "frozen task-majority",
+      "treatment": "AuthorityRegistryV1 integrated runtime",
+      "successes": null,
+      "trials": 2400,
+      "cluster_unit": "task x episode",
+      "confidence_interval": null,
+      "negative_controls": [],
+      "harm": null,
+      "technical_errors": null,
+      "timeouts": null,
+      "result_status": "FUTURE_WORK",
+      "authorized_claims": [
+        "not executed"
+      ],
+      "forbidden_claims": [
+        "53.458% integrated score",
+        "organizer-heldout score",
+        "official leaderboard placement",
+        "whole-benchmark SOTA",
+        "real-robot validation"
+      ],
+      "protocol_sha256": null,
+      "code_sha256": null,
+      "result_sha256": null,
+      "validation_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_gpu_environment.v1",
+  "status": "FROZEN_EXECUTION_ENVIRONMENT_DISCLOSURE",
+  "protocol_id": "patternlock_official_test_selective_v1r1",
+  "architecture": "dual Python environment in one GPU container: JAX policy server plus RoboMME simulator client",
+  "container": {
+    "base_image": "nvidia/cuda:12.8.0-cudnn-runtime-ubuntu24.04",
+    "base_image_digest": "sha256:c40d1065da90274969f9faa7fe1a7fcd1c374d5783482eec09ee5b516746088f",
+    "uv_image": "ghcr.io/astral-sh/uv:0.8.17",
+    "uv_index_digest": "sha256:e4644cb5bd56fdc2c5ea3ee0525d9d21eed1603bccd6a21f887a938be7e85be1",
+    "uv_linux_amd64_manifest_digest": "sha256:db99140470350437166de1fc646323ecb59e4d99d7857d0baf429a7b4a9523f3",
+    "micromamba_version": "2.9.0",
+    "micromamba_url": "https://micro.mamba.pm/api/micromamba/linux-64/2.9.0",
+    "micromamba_archive_sha256": "8761c382127e6363bd9e0a2451aa3ef90d071a79133f736e2f759a3bf13040dd",
+    "micromamba_binary_sha256": "366cd9cd8be14df1ab8ed50352a82111082a36686b2d389fdb79a92c3fafb3e3",
+    "micromamba_source_manifest": "repro/manifests/micromamba_source_v1.json",
+    "python_conda_package": "defaults/linux-64::python-3.11.15-h17756b0_1",
+    "upstream_policy_dockerfile_sha256": "51eedc6859b2972cfc6375ed96e00aeac7a2ff925e2b35ababd1e25144dc6d09"
+  },
+  "repositories": {
+    "policy_learning": {
+      "commit": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+      "worktree_at_freeze": "dirty; exact V1R1 source bindings override commit identity",
+      "pyproject_sha256": "6c347c23df7e77ab44ff1db986c128126e4ae375700e99c191700a1cb174e0a1",
+      "uv_lock_sha256": "02cbc3ba67a9024f8afb9e31f60661c9abdcc3eb680ae80a8ee464c639327221"
+    },
+    "robomme_used_by_client": {
+      "location": "policy_learning/third_party/robomme_benchmark",
+      "commit": "af4d14d5c1eaa4f731706b962d59b0f68a6758e7",
+      "pyproject_sha256": "bc2346e4526c2b5c2177fe5191710c81f883c21017d45928e615327cf29cb21a",
+      "uv_lock_sha256": "983de83f7b22c98b96c3c25a39958b4f5920e3232cfaa209c89542ef5639ac03",
+      "patternlock_py_sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+    },
+    "release_repository_base_commit": "7584c4a528e6448e967fe265e715a8c1645f2aa5",
+    "frozen_v1r1_config_sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b",
+    "frozen_v1r1_freeze_sha256": "a14db7e16f445e8b1d982585653d16a386b1960bf02b6bcc26ab77c9f91b7435",
+    "frozen_v1r1_preflight_sha256": "743a7f55948cd640a201927a4cc078c4d64d65ff2377e6e833fac1ae42eac6ce"
+  },
+  "policy_server": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "torch_cuda_build": "12.6",
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "orbax_checkpoint": "0.11.13",
+    "pytest": "8.3.5",
+    "dependency_lock": "policy_learning/uv.lock"
+  },
+  "simulator_client": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "torch": "2.9.1+cu128",
+    "torch_cuda_build": "12.8",
+    "mani_skill": "3.0.0b21",
+    "mani_skill_git_commit": "07be6fbc66350ddca200abfb0a11b692f078f7fd",
+    "mani_skill_git_tree": "bf14f4abfa735dbdb8c6c7ed3f3ece37a20d1b1e",
+    "mani_skill_staged_tree_sha256": "806522381682ce60f6ff1993ec2528e4e2836857744660e3d84bfdaa91c9cb09",
+    "mani_skill_source_staging_receipt": "artifacts/repro/maniskill_source_staging_v1.json",
+    "mani_skill_source_staging_receipt_sha256": "78142c3ae319333b47fe4522cfca1708ffcbe86ea10eb5eb68b626f9ad459f1f",
+    "sapien": "3.0.3",
+    "mplib": "0.1.1",
+    "scipy": "1.17.1",
+    "trimesh": "4.12.2",
+    "gymnasium": "0.29.1",
+    "pydantic": "2.12.3",
+    "pydantic_core": "2.41.4",
+    "pydantic_core_source_environment_dist_info": "2.46.4",
+    "pydantic_core_normalization_reason": "the frozen client imported pydantic_core.__version__ 2.41.4 while stale dist-info reported 2.46.4; 2.41.4 is also the exact ABI required by pydantic 2.12.3",
+    "direct_requirements_sha256": "656d01f69427bb1ecc83d812fd833dbc465cb222541a6866d70c2aaa5042cf3b",
+    "conda_history_sha256": "a05e376761732fc6d31575dc9ae4e2a405852477787854fb8840b6fddd444177",
+    "sorted_pip_freeze_sha256": "d78c9863f101583325afb63f64b7af3c779b166bedf79ace0890c16670cda66b",
+    "sorted_pip_freeze_line_count": 232,
+    "noneditable_package_lock": "repro/locks/robomme-client-pip-freeze-v1.txt",
+    "noneditable_package_lock_sha256": "3097396b3f4c94306917e674a9790bd5e6d0b4216bb4983623bd1d3966afc554",
+    "noneditable_package_lock_line_count": 228,
+    "editable_sources_excluded_from_lock": [
+      "mani-skill@07be6fbc66350ddca200abfb0a11b692f078f7fd",
+      "openpi-client@ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+      "robomme@af4d14d5c1eaa4f731706b962d59b0f68a6758e7"
+    ]
+  },
+  "checkpoint": {
+    "wrapper_manifest": "assets/checkpoints/patternlock_v1r1.manifest.json",
+    "file_count": 19,
+    "total_bytes": 11549674596,
+    "canonical_content_set_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+    "legacy_relpath_sha_root": "ae25c483a41d82b3f07ef6cf05f9267d7a67e88a22ac251903e4ee8e201c5d8e",
+    "execution_companion_manifest": "assets/checkpoints/patternlock_v1r1.execution_companion.json",
+    "execution_companion_manifest_sha256": "f4ef9cf52c7b637aded6fe9157734cfda6244455b55c1a2e1744c54d5375fe78",
+    "history_config_runtime_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/history_config.txt",
+    "history_config_size_bytes": 30,
+    "history_config_sha256": "1b9af4abe83ec1dc4a0bb3d4945dda51e47084256fbace33f95fa6337cefd3a4"
+  },
+  "runtime_assets": {
+    "manifest": "assets/runtime/patternlock_v1.runtime_assets.json",
+    "manifest_sha256": "76fe1484e7cb892881300934ff720381d89652e799a26270c327dfe1075147bb",
+    "file_count": 1,
+    "total_bytes": 4264023,
+    "openpi_data_home": "/opt/rosclaw-repro/runtime-assets",
+    "paligemma_tokenizer_runtime_path": "/opt/rosclaw-repro/runtime-assets/big_vision/paligemma_tokenizer.model",
+    "paligemma_tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+  },
+  "disclosures": [
+    "release/evidence-v1/MANIFEST.json environment describes the interpreter that generated the release manifest; it is not the dual simulator execution environment",
+    "the earlier release manifest repository field for RoboMME is not the import identity used by the simulator client; the client imported submodule commit af4d14d5",
+    "the frozen policy source imports pytest in its runtime PyTorch model path; the server environment therefore installs the lockfile dev group and verifies pytest 8.3.5 plus the full policy module import before execution",
+    "the policy loader reads a 30-byte history_config.txt next to (not inside) the 19-file 79999 checkpoint tree; this selector is frozen as a separate execution companion so the checkpoint count remains 19 and the surrounding runs directory is never mounted",
+    "policy construction also requires the 4,264,023-byte PaliGemma tokenizer; it is frozen as a separately retrieved and SHA-256-verified runtime asset, embedded in the image, and exposed through OPENPI_DATA_HOME so execution remains network-free",
+    "an image is not canonical until GPU_REPRO_IMAGE.json records its immutable image digest and all preflight checks pass",
+    "the source client environment contained stale pydantic_core 2.46.4 dist-info over imported 2.41.4 bytes; the reinstallable lock deliberately uses the executable 2.41.4 ABI and the Docker build must pass dependency and import checks",
+    "no historical PatternLock result, rollout, success matrix or failure taxonomy may be copied into or mounted into the R2 execution container"
+  ]
+}

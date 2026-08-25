@@ -1,0 +1,1017 @@
+{
+  "schema_version": "rosclaw.structured_trajectory_patternlock_hard_confirmation_validation.v12",
+  "protocol_id": "structured_trajectory_patternlock_hard_confirmation_v12",
+  "generated_at": "2026-08-22T09:57:19.002756+08:00",
+  "status": "PASS_INDEPENDENT_PATTERNLOCK_V12_HARD_CONFIRMATION_VALIDATION",
+  "valid": true,
+  "errors": [],
+  "artifacts": {
+    "config": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/structured_trajectory_patternlock_hard_confirmation_v12.json",
+      "sha256": "5bac7a48c4452c67b391b679897d527bf83a49447aafa9ff03709982922d832f"
+    },
+    "freeze": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/structured_trajectory_patternlock_hard_confirmation_v12.FROZEN.json",
+      "sha256": "4cdffb2ee63c00442153e0001d3bb6fbfaf5ef73547e93a6e0b77780f32de466"
+    },
+    "preflight": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_PREFLIGHT.json",
+      "sha256": "dad3406646a2b23a70970d371634c1bff54905621abde88b572c872eeca2517f"
+    },
+    "preflight_seal": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_PREFLIGHT.SEAL.json",
+      "sha256": "bafd05e9b78940359dc4adbbf64fcefeb6bbcea840ec81598f306586e6162555"
+    },
+    "result": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.json",
+      "sha256": "b06887c6029efd2e4633602567947984721d675c0510f9fb7c7ea539190523c4"
+    },
+    "result_seal": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.SEAL.json",
+      "sha256": "b4a7eb7f6a59e77e246f7af97a7e0e7856e37ab21064f71ebb7c7054b46be218"
+    }
+  },
+  "binding_receipts": {
+    "cohort_contract": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/patternlock_hard_confirmation_cohort_v12.json",
+      "expected_sha256": "2d134987ef1a2aaf050180d87b0ac825db50b80807399bded9ecb6104ce117ff",
+      "observed_sha256": "2d134987ef1a2aaf050180d87b0ac825db50b80807399bded9ecb6104ce117ff",
+      "match": true
+    },
+    "cohort_freeze": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/patternlock_hard_confirmation_cohort_v12.FROZEN.json",
+      "expected_sha256": "7ae7084b43bb54e9d75d6e5b6cc30930652bec0e9a2da5601d96a77380f8f580",
+      "observed_sha256": "7ae7084b43bb54e9d75d6e5b6cc30930652bec0e9a2da5601d96a77380f8f580",
+      "match": true
+    },
+    "cohort_result": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12.json",
+      "expected_sha256": "fb7ba1b315d77ce6908cb7bb0799b9470941ef948d9c2e1f7b96518d4a63a800",
+      "observed_sha256": "fb7ba1b315d77ce6908cb7bb0799b9470941ef948d9c2e1f7b96518d4a63a800",
+      "match": true
+    },
+    "cohort_validation": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12_VALIDATION.json",
+      "expected_sha256": "183c716446a1fd91ba288f9d590718b1d24de5b74245da19016a99b6726a08c8",
+      "observed_sha256": "183c716446a1fd91ba288f9d590718b1d24de5b74245da19016a99b6726a08c8",
+      "match": true
+    },
+    "seed_exposure_ledger": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PATTERNLOCK_SEED_EXPOSURE_LEDGER_V12.json",
+      "expected_sha256": "fc77bfe8889331dd9b6319a794c52b9924ff91eac05e21b343c3bdf5213ed3fe",
+      "observed_sha256": "fc77bfe8889331dd9b6319a794c52b9924ff91eac05e21b343c3bdf5213ed3fe",
+      "match": true
+    },
+    "v11_protocol": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/structured_trajectory_patternlock_blind_replication_v11.json",
+      "expected_sha256": "decc242eb93a1e4b1fa1f5789ea4fe2866330e07b9a94b0dc35669101633383c",
+      "observed_sha256": "decc242eb93a1e4b1fa1f5789ea4fe2866330e07b9a94b0dc35669101633383c",
+      "match": true
+    },
+    "v11_result": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11.json",
+      "expected_sha256": "c39da8ec82599b67ab8460e32327f7bc09af679eb52e72dfabc0db6579c9730c",
+      "observed_sha256": "c39da8ec82599b67ab8460e32327f7bc09af679eb52e72dfabc0db6579c9730c",
+      "match": true
+    },
+    "v11_validation": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11_VALIDATION.json",
+      "expected_sha256": "3871697db9cc9cafd4280b94f4b9fd790fcf73436e5dcb36c698a4f1d12e8604",
+      "observed_sha256": "3871697db9cc9cafd4280b94f4b9fd790fcf73436e5dcb36c698a4f1d12e8604",
+      "match": true
+    },
+    "event_writer": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+      "expected_sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b",
+      "observed_sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b",
+      "match": true
+    },
+    "structured_compiler": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+      "expected_sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf",
+      "observed_sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf",
+      "match": true
+    },
+    "public_camera_source": {
+      "path": "/code/rosclaw/rosclaw_memory/robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+      "expected_sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023",
+      "observed_sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023",
+      "match": true
+    },
+    "freeze_builder": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/freeze_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "expected_sha256": "ebc89daeee60e81a85ed9b42702d52af4ca6388c2e2218b9a3bbbb9380bdcff9",
+      "observed_sha256": "ebc89daeee60e81a85ed9b42702d52af4ca6388c2e2218b9a3bbbb9380bdcff9",
+      "match": true
+    },
+    "preflight_adapter": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/prepare_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "expected_sha256": "32298f11f88e614d92515ac0ad6d813144e3f122f3d05963c9ecc5f974cf08b3",
+      "observed_sha256": "32298f11f88e614d92515ac0ad6d813144e3f122f3d05963c9ecc5f974cf08b3",
+      "match": true
+    },
+    "preflight_engine_v11": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/prepare_structured_trajectory_patternlock_blind_replication_v11.py",
+      "expected_sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0",
+      "observed_sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0",
+      "match": true
+    },
+    "runner_adapter": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "expected_sha256": "e862e4a6570e262151104e3b57f77e7f52b883d0dba04554dcc7afa86318e698",
+      "observed_sha256": "e862e4a6570e262151104e3b57f77e7f52b883d0dba04554dcc7afa86318e698",
+      "match": true
+    },
+    "runner_engine_v11": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_structured_trajectory_patternlock_blind_replication_v11.py",
+      "expected_sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b",
+      "observed_sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b",
+      "match": true
+    },
+    "launcher": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/launch_structured_trajectory_patternlock_hard_confirmation_v12.sh",
+      "expected_sha256": "a7928cdfd4540e9617646ff30198387377a94871752084acbfa2baff0b33e373",
+      "observed_sha256": "a7928cdfd4540e9617646ff30198387377a94871752084acbfa2baff0b33e373",
+      "match": true
+    },
+    "validator_adapter": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/validate_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "expected_sha256": "4cba35b1b6d872765cd67e21a623121ed6082f89c52aca03d91632150e3c4639",
+      "observed_sha256": "4cba35b1b6d872765cd67e21a623121ed6082f89c52aca03d91632150e3c4639",
+      "match": true
+    },
+    "validator_engine_v11": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/validate_structured_trajectory_patternlock_blind_replication_v11.py",
+      "expected_sha256": "630af8fef2a5dea0afd1678bc46bbde0c09244c91fe9ea2d023856cf568591ff",
+      "observed_sha256": "630af8fef2a5dea0afd1678bc46bbde0c09244c91fe9ea2d023856cf568591ff",
+      "match": true
+    },
+    "metrics_test": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/tests/memory_research/test_structured_trajectory_patternlock_hard_confirmation_v12_metrics.py",
+      "expected_sha256": "c0ac00d271b9b778ffb9b59ef0da0edab2b335edbe8c20c8733a16bb0f1dc7b7",
+      "observed_sha256": "c0ac00d271b9b778ffb9b59ef0da0edab2b335edbe8c20c8733a16bb0f1dc7b7",
+      "match": true
+    },
+    "cohort_module": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/content/patternlock_hard_confirmation_cohort_v12.py",
+      "expected_sha256": "fd60408b79bb0387185d52f724b03cb3c8635578c91e77b989ff3cce5c749a85",
+      "observed_sha256": "fd60408b79bb0387185d52f724b03cb3c8635578c91e77b989ff3cce5c749a85",
+      "match": true
+    },
+    "metadata_runtime": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/content/patternlock_hard_runtime_bound_v12.py",
+      "expected_sha256": "31c6d041877251c97d520bc342e75e9402c9137c25918f2bfb8fb755ebd2ae57",
+      "observed_sha256": "31c6d041877251c97d520bc342e75e9402c9137c25918f2bfb8fb755ebd2ae57",
+      "match": true
+    }
+  },
+  "source_receipt_count": 24,
+  "branch_receipt_count": 72,
+  "branch_receipts": [
+    {
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "693c8cd11656bb7ab7ae2f050d59d7e6e1fb268ec749d0fe5c6072be1e625ed4"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "714dba4bf1b2d0f820eb3f6af49a7cd9b0569d0dfccf3e54c00870d2c39c030c"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "8484cee5c2a9cba327b35ba3960a11a68db3385fbdaee331b584c18dcc5463ce"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "71a8237309440c108404b395e71bde067c6a634f29e9ff7d481279d0ef2e80f1"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "3bb8252b2c83e4b73900cb70a85843d3b0b1f36b289f96831bbcc9dba73f2620"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "d7357584efefa58920538968f6e6e6d82f1703dc2526e4cf7b89b5a332e61f07"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "1121cf63546a62341cffcac944704831cc18aa9df963fa3bcaaf12f59f1f27f8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "d171b9da6809bcdf356f4ed16fc6b913f45a5f59fb83678383eb3234b7ea424d"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "a533e4aeb3f47528f45bdeb862c1151845c7207763ede81ce60ee92427dbfcc1"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "fe580b511eea771cb45db72484f0ed0247626b246fd2a952ae5a787d51aa2635"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "274886dffc45e12135663b07392b46b0a879a0ea30727dca6ae7fefd280c9f88"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "8fd5317a3afe3d2b912eda868b50ea9fd68ffe3aceaee1fea7ec33fbb39ae613"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "e27c36eea21cd544390f9b5f67642cb78d9529d2b654b23d267c61e0f215abe8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "f8cb5f39887527051c1e62a19115c5035ce50d6f450825054e3e20617f696628"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "fd012ac2c0abeeec783216bded252adf36741b712eb51d641230f6ba0db7506a"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 7,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "7bcf101de539f747320a04656f8e1302ef41b032c8cf3e340412a6dbb60c7e65"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "a83a05dc4a9e16f3cb804b8838f678aab74c26e97b60a071f6314fea6d436672"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "6d7aa80f81cdd5e3c356534884872b0efed3ae9db568207f8d5707fd5d853427"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 13,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "295813a555bc7c394f2f2d1edec0f436a133df84e849e35d3e61e6adcd506817"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "00b45755a6fd224a365f5f65bd7fa77059a13c921d297879717f69a95c5b5aef"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "af6f4b3b4839007f19242a9248a226da1347e2c4d635e5e2a692576850986699"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "38d0754e9c051a47a5f506f5cadd9e4c6a6e433ba3e4b35c2fe81fc2a80a9e32"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "d0f1cf759c997ec56966624bb36d9e9f53c55c15e681df7608be089d2ddbf89b"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "46b8260d0fd2ba03a3fdf0b9bfef38c1fffc9741e928774a87cb260c7ea46df3"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "a0b8535051d8caef8d0d6f1715fc8d9aa601434319cbb50a2845d56c2516238b"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "c3815d717431ca235b273403d42adba1c429cc0b991773ef600d1284ecfa7731"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "3491727c64339ba7391f1296f2a480eaa34922e42a2d457f6c0f3af18a29aa8a"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "a07b58ac1c437894351770cccd0018f0eb5aaca340b2af684827856d7d662587"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "25be6001399dc7a5fa6f457360bf925a37496ddce1dcf43565888d6b43aa191b"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "0b6e87d8ec101a8155c8dc787793b6e9e09fda2653ad7864c4a4e67a912530f8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "33fee3c411eadfaa54806d353e113279548925b04cd7100478f3f078687e8f82"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "5d306fb95a303b7ac4b7db0bdbb7de5e767093170a14bddb39a314f02ced54e1"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 1,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "d788c5d54a9a44e1e20d9a4e10849eda46eef23e0e3a179a9679adb5ef1c9922"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "ebe74afed4c2fbaf34a04a6a186812d5ec1b6436a3faf816ac3ac6ffeacf3b8f"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "9f94b974ee25abc919de4bdd93d40dd39d250c8d3340c54243fa9a9c6344552a"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 18,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "136cd44a919b437bfce6ce8769268fb7672b2150ede423a417e30df1340197ec"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "dc8ae6788399495b8a229c1804eff75df3a14341b518e7687e60e042d04d85a8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "17a9dc1463d1e49c1f41e9d8b533fc8d3c960b69287d285c2c7157bf129cc424"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "e96f85e65933d2d60c44888c90f9b66ddbe32679f31e7a388e123f82c8b855f7"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "7492ac757d11273b1f47ab8a28914c45be73c07aafa3bd6c0aa557a8325cc5f0"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "4daf8a065f3efbe19aa93be4a3331f8276ab97d33e92ff7db82571e4ed2bf684"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "ed07564af20fae2ca83e262ebd4f6856c98c82fb972bd26ad490b4d65617e00b"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "4003307268291306a4d8d8c7907470b42d550e06e5dc28defde6bc900727d111"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "210e352896e44dad46d61368e64b61853789eb0ff58def28e66d5475b9b7593e"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 14,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "74ba0da2a7106b964d59f9f14efa7632ab6a933013a5b3effa9cdbaf78c1bbe5"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "6a88240b4865f2effb82f58785ccce2c92d294b51828db6a745593c73247ab98"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 15,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "5deb6383950150d611142a794d86fcd2a29b7232a4cfac7b220d33b0aeca23e8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 21,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "b1bdf1e5dd85f44aaa50cf841403c90bd182ad17c14e3abd6ad3196f56df65bd"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 2,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "2cf3456550b0783e38fbf9a647846bd280c6f3c81a10ff633f5feaeb7eb15cbf"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 9,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "38c58cee2d62f8d81c856f606ec1c60057928a9ad0267a21cf8fe2e864f42940"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 12,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "c8004adbf28e50c1f36c48b9f1dcc215653bd12afbd6fc76eb302d38d3a64083"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "b7f193a8dc5c207038aa41dfda009ecfa5d9cfe0a5e04c79f778261d86c03af9"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 8,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "e178dcd644dcfcd7be6d9fa5a8e77ba02ea446ab0d20d6e257c62329709a8f12"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "0217cc3adc55a7aaa0a8d017b4077779eb3fc709f84e0f34ecb22a6fee9f35d8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "e1c162f7a456461261cd7733f933bc65e538255728eefc6ebc2c93c59746f891"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 5,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "cabfa982386e8b80c7555aac3063adc9cfee2a4d29fb623415a145f0b5bd8fa6"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "c6f56ac6d6385c656a773d3bcbbc2d07854f02a67c11c14813627a3254ec6ae8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "1e8b547c62a02e2638719ad19919b4468e68222fec456867d2f9315126397e10"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "b4747e5977c52842204c9632f8bf3434ae592f5d244a33c1a52c6aeb8c6a6351"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 20,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "323bdc1a27f2104d0d5256ce4ca67a88c6ebef63898fd55ccab0bc543e4b0e47"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 16,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "37190a7a0c90806a242074be0fdc111621e1e3f39a905a565361a97e4a0dd27c"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 4,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "f90bab59bfb2a53c1994bf5d5d56e82bb0bdac2d6577da34b83ba6339114b946"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "332036075118bfe52497f9eeb231c01882710cee727e87b48579d108867880ad"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 0,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "cad3447d720b8c03ff1cc900ea6a09e01de2c226b4c3b3d6167c7a1d7b4e4582"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 10,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "acf9fbc71f8e507dabdcfb3dd91c52992c0fc188f83efa7f4413a683bd8cebef"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 22,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "8af7c028f21ed67921a85aa85a6fceeb0b59ffff222044f8882472c7fe2ab6de"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 23,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "b9b00ca634772d7c4d5f551acdbc4cb520f7cf249546e0f8019930a6131d58b8"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 6,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "70688f2cefba543348fdfea61ded0be880f8a7e127b191a4be88aab9fd9a146f"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 17,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "3e4eaa07b796a500738463a2e74b6533bf5dbf827e1edd2b2554a5d4384e007b"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 11,
+      "condition": "forced_wrong_session_compiled_closed_loop",
+      "sha256": "a3430903647d180f25078dd6da65a5bad4d41b1dffcf4c078a051da993e75e87"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 19,
+      "condition": "compiled_reversed_public_rgb_closed_loop",
+      "sha256": "c1f20331eb3f478a1e1167798e346a51b205688cfae59cf9a4650792b7c05666"
+    },
+    {
+      "task_id": "PatternLock",
+      "episode": 3,
+      "condition": "compiled_correct_public_rgb_closed_loop",
+      "sha256": "3f9f437dbf56cc4725f949003e173720b078f6cff77f9a21560b88d3754e8561"
+    }
+  ],
+  "progress_trace_rows_semantically_validated": 456,
+  "source_or_compiler_collision_count_retained_in_itt": 0,
+  "independently_recomputed_metrics": {
+    "successes": {
+      "compiled_correct_public_rgb_closed_loop": 18,
+      "compiled_reversed_public_rgb_closed_loop": 0,
+      "forced_wrong_session_compiled_closed_loop": 0
+    },
+    "success_rates": {
+      "compiled_correct_public_rgb_closed_loop": 0.75,
+      "compiled_reversed_public_rgb_closed_loop": 0.0,
+      "forced_wrong_session_compiled_closed_loop": 0.0
+    },
+    "success_rate_wilson_95": {
+      "compiled_correct_public_rgb_closed_loop": [
+        0.55100555994846,
+        0.8800063377140499
+      ],
+      "compiled_reversed_public_rgb_closed_loop": [
+        1.3877787807814457e-17,
+        0.13797620467498017
+      ],
+      "forced_wrong_session_compiled_closed_loop": [
+        1.3877787807814457e-17,
+        0.13797620467498017
+      ]
+    },
+    "correct_minus_reversed_successes": 18,
+    "correct_minus_wrong_successes": 18,
+    "paired_correct_vs_reversed": {
+      "control_condition": "compiled_reversed_public_rgb_closed_loop",
+      "rescues": 18,
+      "harms": 0,
+      "discordant": 18,
+      "one_sided_exact_pvalue": 3.814697265625e-06,
+      "paired_rows": [
+        {
+          "episode": 0,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 1,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 2,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 3,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 4,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 5,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 6,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 7,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 8,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 9,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 10,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 11,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 12,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 13,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 14,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 15,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 16,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 17,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 18,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 19,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 20,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 21,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 22,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 23,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        }
+      ]
+    },
+    "paired_correct_vs_wrong_session": {
+      "control_condition": "forced_wrong_session_compiled_closed_loop",
+      "rescues": 18,
+      "harms": 0,
+      "discordant": 18,
+      "one_sided_exact_pvalue": 3.814697265625e-06,
+      "paired_rows": [
+        {
+          "episode": 0,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 1,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 2,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 3,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 4,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 5,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 6,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 7,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 8,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 9,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 10,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 11,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 12,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 13,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 14,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 15,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 16,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 17,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 18,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 19,
+          "correct": 0,
+          "control": 0,
+          "rescue": false,
+          "harm": false
+        },
+        {
+          "episode": 20,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 21,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 22,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        },
+        {
+          "episode": 23,
+          "correct": 1,
+          "control": 0,
+          "rescue": true,
+          "harm": false
+        }
+      ]
+    },
+    "hard_confirmation_gate_passed": true,
+    "strong_hard_confirmation_gate_passed": true,
+    "publication_replication_gate_passed": true,
+    "strong_replication_gate_passed": true,
+    "publication_evidence_package_authorized": true,
+    "official_test_authorized": false,
+    "whole_benchmark_leaderboard_claim_authorized": false
+  },
+  "independently_recomputed_checks": {
+    "S0_ALL_72_HARD_BRANCHES_TECHNICALLY_COMPLETE": true,
+    "S1_ZERO_FORBIDDEN_MODEL_INPUT_ACCESS": true,
+    "S2_HARD_CORRECT_AT_LEAST_16_OF_24": true,
+    "S3_HARD_REVERSED_AT_MOST_4_OF_24": true,
+    "S4_HARD_WRONG_SESSION_AT_MOST_4_OF_24": true,
+    "S5_HARD_CORRECT_MINUS_REVERSED_AT_LEAST_12": true,
+    "S6_HARD_CORRECT_MINUS_WRONG_AT_LEAST_12": true,
+    "S7_VS_REVERSED_RESCUES_AT_LEAST_15_HARMS_AT_MOST_2_P_AT_MOST_0_005": true,
+    "S8_VS_WRONG_RESCUES_AT_LEAST_15_HARMS_AT_MOST_2_P_AT_MOST_0_005": true
+  },
+  "independently_recomputed_decision": "ADVANCE_PATTERNLOCK_V12_HARD_TO_PUBLICATION_EVIDENCE_PACKAGE",
+  "adjudication": {
+    "frozen_v11_algorithm_unchanged": true,
+    "all_72_hard_physical_branches_verified": true,
+    "hard_confirmation_gate_verified": true,
+    "strong_hard_confirmation_gate_verified": true,
+    "publication_evidence_package_authorized": true,
+    "official_test_not_authorized": true,
+    "whole_benchmark_leaderboard_claim_not_authorized": true
+  },
+  "claim_boundary": "Independent validation of prospective all-hard generated-seed PatternLock confirmation; not official-test, cross-task, leaderboard, real-robot, or SOTA evidence."
+}

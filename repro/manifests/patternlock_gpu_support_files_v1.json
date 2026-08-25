@@ -1,0 +1,28 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_gpu_support_files.v1",
+  "purpose": "import-time dependency closure required by the frozen V1R1 runner; these files do not alter the PatternLock specialist, compiler, schedule or thresholds",
+  "source_repository_commit": "bfb80071dda8c04a8f47e3ffe94874cc4166db73",
+  "source_worktree_disclosure": "the five files were untracked in the source repository, so their exact bytes are bundled and content-addressed here",
+  "files": [
+    {
+      "path": "rosclaw/memory_research/content/robomme_blind_v5_boundary.py",
+      "sha256": "df5a70f02c68bddb3e4b034995fa040bce87af8efa3c415d7056b2e2b661fcd8"
+    },
+    {
+      "path": "rosclaw/memory_research/content/blind_writer_source_split_adapter_bound_v1.py",
+      "sha256": "aec5ebf2ff7dbed341f28814b9540682c9262f24824c41c69f9cd04255639199"
+    },
+    {
+      "path": "rosclaw/memory_research/content/robomme_blind_source_runtime_bound_v1.py",
+      "sha256": "7e5f1904fa7a6857d9a0e46923ef69237f672358581f0839e0e2ed272933479f"
+    },
+    {
+      "path": "rosclaw/memory_research/intervention/visual_history_capsule_v2.py",
+      "sha256": "3a09d129e82d7f0307216e9312dd81094bbcd7ca7aee518cd804d83ae61fd6c2"
+    },
+    {
+      "path": "rosclaw/memory_research/intervention/grounded_history_capsule.py",
+      "sha256": "8ad5f07b9203055498745581626dc80ded24b5b13017a4c26b47c84de1f8ae14"
+    }
+  ]
+}

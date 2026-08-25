@@ -1,0 +1,11 @@
+{
+  "schema_version": "rosclaw.validation_seal.v1r1",
+  "protocol_id": "patternlock_official_test_selective_v1r1",
+  "validation_path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_VALIDATION.json",
+  "validation_sha256": "224d94a3390f29fdff9e10b700b8d1b1de91c4568dc4decbb457223be22751ef",
+  "valid": true,
+  "decision": "STRONG_PATTERNLOCK_PUBLIC_TEST_TASK_LEVEL_CANDIDATE",
+  "leaderboard_submission_authorized": false,
+  "sota_claim_authorized": false,
+  "v1_adapter_failure_disclosed": true
+}

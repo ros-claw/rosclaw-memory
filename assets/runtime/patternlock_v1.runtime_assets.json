@@ -1,0 +1,18 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_runtime_assets.v1",
+  "asset_set_id": "patternlock_v1r1_policy_runtime_assets",
+  "file_count": 1,
+  "total_bytes": 4264023,
+  "files": [
+    {
+      "name": "paligemma_tokenizer",
+      "source_uri": "gs://big_vision/paligemma_tokenizer.model",
+      "staged_relative_path": "big_vision/paligemma_tokenizer.model",
+      "runtime_path": "/opt/rosclaw-repro/runtime-assets/big_vision/paligemma_tokenizer.model",
+      "size_bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+    }
+  ],
+  "execution_gate": "The exact file must be present and pass SHA-256 verification before policy-server startup; network fallback is forbidden during R2/R3 execution.",
+  "redistribution": "The binary is staged from an independently obtained local cache and is not tracked in the release source repository. External operators must retrieve it independently or consume the content-addressed OCI image."
+}

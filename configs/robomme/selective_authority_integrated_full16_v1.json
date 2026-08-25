@@ -1,0 +1,70 @@
+{
+  "schema_version": "rosclaw_memory.selective_authority_integrated_full16.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "frozen_at": "2026-08-24T15:24:52+08:00",
+  "status": "FROZEN_BEFORE_INTEGRATED_OUTCOMES",
+  "research_question": "Does a single frozen ROSClaw-Memory Authority Plane preserve the qualified PatternLock benefit while bypassing to the existing frozen task-majority capability on all other RoboMME tasks?",
+  "dimensions": {
+    "tasks": [
+      "BinFill",
+      "ButtonUnmask",
+      "ButtonUnmaskSwap",
+      "InsertPeg",
+      "MoveCube",
+      "PatternLock",
+      "PickHighlight",
+      "PickXtimes",
+      "RouteStick",
+      "StopCube",
+      "SwingXtimes",
+      "VideoPlaceButton",
+      "VideoPlaceOrder",
+      "VideoRepick",
+      "VideoUnmask",
+      "VideoUnmaskSwap"
+    ],
+    "episodes_per_task": 50,
+    "rollout_seeds": [7, 42, 123],
+    "expected_branches": 2400
+  },
+  "routing": {
+    "PatternLock": {
+      "decision": "AUGMENT",
+      "specialist_id": "structured_trajectory_patternlock_v12",
+      "runtime": "frozen V1R1 public RGB closed-loop runtime"
+    },
+    "other_15_tasks": {
+      "decision": "BYPASS",
+      "runtime": "configs/robomme/task_majority_v1_frozen.json"
+    },
+    "abstain": "runtime safety or receipt validation failure"
+  },
+  "execution_contract": {
+    "single_system_runner": true,
+    "authority_evaluated_at_episode_start": true,
+    "post_hoc_table_composition_forbidden": true,
+    "branch_retry_forbidden": true,
+    "branch_replacement_forbidden": true,
+    "test_outcome_routing_forbidden": true,
+    "target_score_for_tuning": null,
+    "patternlock_v1r1_modification_forbidden": true,
+    "videounmask_specialist_enabled": false
+  },
+  "primary_endpoints": [
+    "overall_success_rate",
+    "per_seed_success_rate",
+    "per_task_success_rate",
+    "per_suite_success_rate",
+    "authority_bypass_count",
+    "authority_augment_count",
+    "authority_abstain_count",
+    "technical_error_rate",
+    "runtime_harm"
+  ],
+  "comparators": {
+    "frozen_task_majority": "1225/2400 = 51.0416666667%",
+    "matched_framesamp": "1079/2400 = 44.9583333333%",
+    "exact_composition_projection_not_target": "1283/2400 = 53.4583333333%"
+  },
+  "claim_boundary": "Until all 2400 branches are executed through one runner and independently audited, 53.458% remains a projection and no integrated score exists."
+}

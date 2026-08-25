@@ -1,0 +1,17 @@
+ROSClaw-Memory
+Copyright 2026 ROSClaw-Memory Contributors
+
+This product includes or derives portions of PowerMem, originally developed by
+OceanBase and distributed under the Apache License 2.0. Historical PowerMem
+source remains under src/powermem for provenance-preserving migration but is
+excluded from the rosclaw-memory Python distribution.
+
+Upstream project: https://github.com/oceanbase/powermem
+Recorded release-repository base commit: 7584c4a528e6448e967fe265e715a8c1645f2aa5
+
+RoboMME is an external benchmark and is not redistributed by this package.
+RoboMME project: https://github.com/RoboMME/robomme_benchmark
+
+Model checkpoints and benchmark datasets are not bundled. Users must obtain
+them under their respective upstream licenses and verify them against the
+provided manifests.

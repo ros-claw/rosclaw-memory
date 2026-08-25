@@ -1,0 +1,106 @@
+{
+  "schema_version": "rosclaw_memory.model_manifest.v1",
+  "asset_id": "patternlock_policy_checkpoint_79999",
+  "source": "RoboMME MME-VLA policy-learning checkpoint; user-supplied asset",
+  "revision": "symbolic-grounded-subgoal/79999",
+  "redistribution": "not bundled; configure ROSCLAW_PATTERNLOCK_CHECKPOINT",
+  "expected_file_count": 19,
+  "files": [
+    {
+      "name": "_CHECKPOINT_METADATA",
+      "size_bytes": 327,
+      "sha256": "cc5a46028484ef2959d965b59180f41c1a2da911a9b5231f38e602cdd1983e14"
+    },
+    {
+      "name": "assets/robomme/norm_stats.json",
+      "size_bytes": 2073,
+      "sha256": "0c3abe8facfb35309b86737ca13f5dbdd16c039611498b305f33b9f3d0ed2175"
+    },
+    {
+      "name": "params/_METADATA",
+      "size_bytes": 23498,
+      "sha256": "2912d15ba42fe0d742b5ac46e88804dacce69644369b4cf9b7405cf7d8fe7247"
+    },
+    {
+      "name": "params/_sharding",
+      "size_bytes": 15300,
+      "sha256": "1e9d1ab166a3644c567742d374d6ff2bf61bfa33ec505c36e24a3b34ebf700f3"
+    },
+    {
+      "name": "params/array_metadatas/process_0",
+      "size_bytes": 9072,
+      "sha256": "4841ac8c8e3cde2cd592513ceb3fd02594646be0ad08d5d4b83b6807db128d82"
+    },
+    {
+      "name": "params/d/a18afd66373e7e0829d4dd988a588209",
+      "size_bytes": 20596,
+      "sha256": "d0f337dcb2d71c2e1cafcd59f6495261c82580c6b1aa34297d62b8d4b2d8d6cd"
+    },
+    {
+      "name": "params/manifest.ocdbt",
+      "size_bytes": 120,
+      "sha256": "a1111335119227ab416a207c2fd57b0d463b7fd130962b48c5c8c537fc2c514f"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/02f7ef1a8408dfcccaf331327f25a695",
+      "size_bytes": 3305,
+      "sha256": "5acf64b3074aee5b5524d6873a786e856eebb89714733cfea68c5780f5b999e7"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/057a39c2d04a34e50168cebf4e9677c1",
+      "size_bytes": 2239753494,
+      "sha256": "f2579d379fc9e408a6a0ee8fe99505b79725c39f47f179a31d24b063668b6611"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/093a5beb9f7d6ceda298ae0aedc25836",
+      "size_bytes": 687618767,
+      "sha256": "1687daa93676ba69d825e82b6a4096c4d33056f0e98d714384890d3755d4c0aa"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/3947ed80d5a894b03ec86608575deaf6",
+      "size_bytes": 1114,
+      "sha256": "d1c63bb4c4d881d3376220d123e630ba9b1d80e93210e5938e966298e09c5cc5"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/39eb3f50cf878d140a8360f8d29861d6",
+      "size_bytes": 220,
+      "sha256": "034c510b6b4a7b7a01bff53cd076593b5f8e993f6497015f311517b1feced6d7"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/3b1ea5e4f31b116623f5ce21c9b8e1b7",
+      "size_bytes": 76873828,
+      "sha256": "cc2cb33ad934a8db8d7fce5ebe4f36ee4bef94c5089587d1945d82b5e2968f9a"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/8e8252f8fe34bf8b41b96e93df9b1b35",
+      "size_bytes": 2239755828,
+      "sha256": "ef09f969af476ffe81df5973a4b9dd84c525aef5c5210ab3c713dc46be77b160"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/bf2f0d01defd163a663c8469b3832e76",
+      "size_bytes": 20580,
+      "sha256": "cdbf0ecd6eb7722873755fea3be3847e31d9378da55e2af394b449b303ada600"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/da22af778dbf1065e01ab07f2808dc39",
+      "size_bytes": 2169128278,
+      "sha256": "dfe1513c8917530dd648f9861e0e842ad736f82dfa998633b3105f788c7d56de"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/f59238511b013f4bab513c4b0ea372a4",
+      "size_bytes": 1968840930,
+      "sha256": "150b71c2fc2bc2c53517be38a508634e8a0077f1a8c44108f6c468ce85537e19"
+    },
+    {
+      "name": "params/ocdbt.process_0/d/ffd3b817f8226da418776c40109d022d",
+      "size_bytes": 2167606860,
+      "sha256": "eeed2fc15af3920edd6b28a4f914081ca12beab6d86cd3a74a7924a0dbcf8030"
+    },
+    {
+      "name": "params/ocdbt.process_0/manifest.ocdbt",
+      "size_bytes": 406,
+      "sha256": "9bb721890694c4d62528074f9e20eda3a1bd5df1a01991988855d04059e41d38"
+    }
+  ],
+  "tree_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f"
+}

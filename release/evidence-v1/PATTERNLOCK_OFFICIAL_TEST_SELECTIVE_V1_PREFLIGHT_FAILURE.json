@@ -1,0 +1,39 @@
+{
+  "schema_version": "rosclaw.patternlock_official_test_selective_preflight_failure.v1",
+  "protocol_id": "patternlock_official_test_selective_v1",
+  "recorded_at": "2026-08-24T12:44:08+08:00",
+  "status": "TERMINAL_PREFLIGHT_ADAPTER_FAILURE_NO_POLICY_OUTCOMES",
+  "protocol": {
+    "path": "configs/robomme/patternlock_official_test_selective_v1.json",
+    "sha256": "263b662cebbb78779a1717103338ee7837efd7d6d043e6b9ec5c21efb3a322ff"
+  },
+  "freeze": {
+    "path": "configs/robomme/patternlock_official_test_selective_v1.FROZEN.json",
+    "sha256": "a6123dac65d10a927a4188ad78d15c1d08229b93c5c681b9ea51c8de3852ba7c"
+  },
+  "failure": {
+    "stage": "episode_000_post_source_capture_structured_memory_compile",
+    "type": "KeyError",
+    "message": "evidence_bindings",
+    "cause": "The new protocol adapter omitted the provenance-only evidence_bindings.public_camera_source field required by the unchanged V9 compile_events adapter.",
+    "algorithm_or_threshold_failure": false,
+    "policy_server_started": false,
+    "policy_model_loaded": false,
+    "policy_actions_observed": 0,
+    "policy_outcomes_observed": 0,
+    "oracle_or_hidden_state_access": 0
+  },
+  "exposure": {
+    "official_test_source_resets_after_freeze": 1,
+    "episodes_exposed": [0],
+    "source_manifest": {
+      "path": "runs/memory_research/patternlock_official_test_selective_v1_source/episode_000/source.json",
+      "sha256": "676133fe97c078eb901bd422a76f2e0e6b673c2507f748f31a7fda773c8c992c"
+    },
+    "source_arrays": {
+      "path": "runs/memory_research/patternlock_official_test_selective_v1_source/episode_000/source.npz",
+      "sha256": "58001007945c60c073d034b3730aefeb055d6aac45de790393a5a08aee160ac3"
+    }
+  },
+  "terminal_boundary": "V1 is not retried, replaced, backfilled, or used for a score. A corrected protocol must retain this exposure and may claim only frozen-algorithm, pre-outcome evidence."
+}

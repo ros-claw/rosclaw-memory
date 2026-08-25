@@ -1,0 +1,9 @@
+{
+  "schema_version": "rosclaw.robomme_memory_final_v1_official_test_result_seal.v1",
+  "protocol_id": "robomme_memory_final_v1_official_test_formal_v2",
+  "result_path": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_RESULT.json",
+  "result_sha256": "84ccc7b838341b7935810de8bc576165bb22f814dbec9f142406bcf725e462e4",
+  "passed": true,
+  "branch_count": 150,
+  "statistics_sha256": "e2f9f4016d5df02ac773d80530999490d4368595466c9cee747d1d2763c79802"
+}

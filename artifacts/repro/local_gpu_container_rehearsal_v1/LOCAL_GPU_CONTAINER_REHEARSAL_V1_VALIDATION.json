@@ -1,0 +1,348 @@
+{
+  "schema_version": "rosclaw_memory.local_gpu_container_rehearsal_validation.v1",
+  "status": "PASS",
+  "reproduction_level": "R2_SAME_HOST_GPU_CONTAINER_REHEARSAL",
+  "external_clean_room_claimed": false,
+  "health_checks": {
+    "all_150_terminal_records": true,
+    "zero_forbidden_access": true,
+    "zero_retry_replacement_backfill": true,
+    "overall_success_rate_at_least_0_85": true,
+    "each_seed_success_rate_at_least_0_80": true
+  },
+  "observed_metrics": {
+    "complete": true,
+    "zero_forbidden_model_input_access": true,
+    "successes": 142,
+    "branches": 150,
+    "branch_success_rate": 0.9466666666666667,
+    "successes_by_seed": {
+      "7": 49,
+      "42": 48,
+      "123": 45
+    },
+    "episode_majority_successes": 49,
+    "effective_episode_clusters": 50,
+    "episode_majority_success_rate": 0.98,
+    "episode_majority_wilson_95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "seed_invariant_episode_count": 43,
+    "clusters": [
+      {
+        "episode": 0,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 1,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 2,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 3,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 4,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 5,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 6,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 7,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 8,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 9,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 10,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 11,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 12,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 13,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 14,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 15,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 16,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 17,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 18,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 19,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 20,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 21,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 22,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 23,
+        "seed_successes": 1,
+        "majority_success": false,
+        "seed_invariant": false
+      },
+      {
+        "episode": 24,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 25,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 26,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 27,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 28,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 29,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 30,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 31,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 32,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 33,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 34,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 35,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 36,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 37,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 38,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 39,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 40,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 41,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 42,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 43,
+        "seed_successes": 2,
+        "majority_success": true,
+        "seed_invariant": false
+      },
+      {
+        "episode": 44,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 45,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 46,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 47,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 48,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      },
+      {
+        "episode": 49,
+        "seed_successes": 3,
+        "majority_success": true,
+        "seed_invariant": true
+      }
+    ],
+    "checks": {
+      "S0_ALL_150_BRANCHES_TECHNICALLY_COMPLETE": true,
+      "S1_ZERO_FORBIDDEN_MODEL_INPUT_ACCESS": true,
+      "S2_BRANCH_SUCCESS_RATE_AT_LEAST_0_60": true,
+      "S3_EPISODE_MAJORITY_SUCCESS_RATE_AT_LEAST_0_60": true
+    },
+    "candidate_gate_passed": true,
+    "strong_candidate_gate_passed": true,
+    "decision": "STRONG_PATTERNLOCK_PUBLIC_TEST_TASK_LEVEL_CANDIDATE",
+    "leaderboard_submission_authorized": false,
+    "sota_claim_authorized": false
+  },
+  "original_frozen_public_result_not_overwritten": true,
+  "algorithm_retuning_after_result_authorized": false
+}

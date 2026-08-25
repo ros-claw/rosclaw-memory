@@ -1,0 +1,1515 @@
+{
+  "claim_boundary": "Local R2 trace/video integrity receipt; it is not an external clean-room certificate.",
+  "content_tree_sha256": "18dc25bd802d2bb4d78e31305b013b11bb09b0d117dbff48a6e0a24f185d442b",
+  "file_count": 300,
+  "files": [
+    {
+      "path": "seed_123/episode_000/PatternLock_ep0_trace.jsonl",
+      "sha256": "3f57598ed7341b1c539fac3bcccb2f55491dca824c9d04ab7669d2f98e2f4be7",
+      "size_bytes": 17862
+    },
+    {
+      "path": "seed_123/episode_000/videos/PatternLock_ep0_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "3eddba14ee93918d319a799c36d12402b5eac4e2ede0e1cd93a5be99b0625269",
+      "size_bytes": 498306
+    },
+    {
+      "path": "seed_123/episode_001/PatternLock_ep1_trace.jsonl",
+      "sha256": "794f6432cbf6141aa8bb7ca16190c3738f992cbe937d14a68f1d8fb7f093a6c2",
+      "size_bytes": 21577
+    },
+    {
+      "path": "seed_123/episode_001/videos/PatternLock_ep1_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "4d5e69983ca556dfd672cee90f5be458472d0979d58fd92f3eb953eac61669e4",
+      "size_bytes": 562276
+    },
+    {
+      "path": "seed_123/episode_002/PatternLock_ep2_trace.jsonl",
+      "sha256": "ac6f12e58a655404e83085538bddadfdc6929e033c306212168f0d061a7cf0d0",
+      "size_bytes": 27046
+    },
+    {
+      "path": "seed_123/episode_002/videos/PatternLock_ep2_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "df291523d9ceed4f4973b2d5752b84b5cc1ccda7c2f08454481e87af3a9cfddf",
+      "size_bytes": 740530
+    },
+    {
+      "path": "seed_123/episode_003/PatternLock_ep3_trace.jsonl",
+      "sha256": "1a53478de7d7e4faeb87baf92a913041be688d6670ade6c7b3ee473b83faff38",
+      "size_bytes": 36746
+    },
+    {
+      "path": "seed_123/episode_003/videos/PatternLock_ep3_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "b2abe1410d45b6d851dee625393a55f76a47abb048c6755424a668be7f4e1385",
+      "size_bytes": 1040736
+    },
+    {
+      "path": "seed_123/episode_004/PatternLock_ep4_trace.jsonl",
+      "sha256": "f8afb474770d1961c6cb6b99a45d376227068de7bfeed7599e63f915184ccf4b",
+      "size_bytes": 24556
+    },
+    {
+      "path": "seed_123/episode_004/videos/PatternLock_ep4_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "90cc57d5f59fe5be16e41f6a57ca92e3613cdbf40b653e9d619583565850b9b7",
+      "size_bytes": 579652
+    },
+    {
+      "path": "seed_123/episode_005/PatternLock_ep5_trace.jsonl",
+      "sha256": "b5eae6548307383313aca64300d6bdee09e13185a80fddcafff7dbbde38765cc",
+      "size_bytes": 5828
+    },
+    {
+      "path": "seed_123/episode_005/videos/PatternLock_ep5_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "ecf08e91a2f6da4ed000d56ed338dd9533d7b84fc0d02cb51d337c85e4866cab",
+      "size_bytes": 213286
+    },
+    {
+      "path": "seed_123/episode_006/PatternLock_ep6_trace.jsonl",
+      "sha256": "010dcfe7a635c8db7b06529e0732f37114482a778241a3ce29f70cf0b7bb3124",
+      "size_bytes": 32036
+    },
+    {
+      "path": "seed_123/episode_006/videos/PatternLock_ep6_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "9b7e7c4bd824888717c1ad6799fc3fe20eac1b63d81e8fa50055d29726eb6a3c",
+      "size_bytes": 869526
+    },
+    {
+      "path": "seed_123/episode_007/PatternLock_ep7_trace.jsonl",
+      "sha256": "3225e3b9b2553145e524cddc3a1ee9550134731c1a39fac076b7fa2ca315fdaa",
+      "size_bytes": 17872
+    },
+    {
+      "path": "seed_123/episode_007/videos/PatternLock_ep7_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "2f3938277cf8fb5e0ef1790593343d7898718fd282d1c13a6d05ba5001e80ea3",
+      "size_bytes": 507723
+    },
+    {
+      "path": "seed_123/episode_008/PatternLock_ep8_trace.jsonl",
+      "sha256": "be1c8b5cb534f663908e7de24f644dee5342e8ededcd23335a60a03681b1581c",
+      "size_bytes": 23076
+    },
+    {
+      "path": "seed_123/episode_008/videos/PatternLock_ep8_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "8be9b9a7e4d1dbf2ac66fe211a874b26b79d02c53f1b5f7c5b4a30b2cb49949a",
+      "size_bytes": 530668
+    },
+    {
+      "path": "seed_123/episode_009/PatternLock_ep9_trace.jsonl",
+      "sha256": "241b319189cde6dcc8ab5656402a1aec61fb767726c3af7eb81d5092e37742ad",
+      "size_bytes": 16955
+    },
+    {
+      "path": "seed_123/episode_009/videos/PatternLock_ep9_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "3a637ca7d1e2cf6ef72948e2090c3735b62fb32be139846d870998ff83b8ea13",
+      "size_bytes": 468849
+    },
+    {
+      "path": "seed_123/episode_010/PatternLock_ep10_trace.jsonl",
+      "sha256": "0f0a01ed4bb3d1b0da4781c684710fa1d526802ff1aafff1c45c810a8328c09d",
+      "size_bytes": 19854
+    },
+    {
+      "path": "seed_123/episode_010/videos/PatternLock_ep10_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "1c54af124d2e96a4db3455460d60e0f4add49a72a709791b43a020b20c561bcb",
+      "size_bytes": 495210
+    },
+    {
+      "path": "seed_123/episode_011/PatternLock_ep11_trace.jsonl",
+      "sha256": "4cf7c049d46da9bc178b02f216aadf01738fd6d2d740cbe7c047debd8921062d",
+      "size_bytes": 25335
+    },
+    {
+      "path": "seed_123/episode_011/videos/PatternLock_ep11_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "cf9448eaf1a5db87be6fb9515ae89245c9e41bce7d66b71aec38ea2c6b1029ec",
+      "size_bytes": 675609
+    },
+    {
+      "path": "seed_123/episode_012/PatternLock_ep12_trace.jsonl",
+      "sha256": "29fe0da26ea84baf80898a71a979acb1ca12a7e047669c8c624704f74da30caa",
+      "size_bytes": 21543
+    },
+    {
+      "path": "seed_123/episode_012/videos/PatternLock_ep12_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "a791819292d3fedeaaa8e8785ac370a7acea74ead3e24fd051ec1fdf6da2ff13",
+      "size_bytes": 553384
+    },
+    {
+      "path": "seed_123/episode_013/PatternLock_ep13_trace.jsonl",
+      "sha256": "c75c393430a5b700ff635f804724902f674d266b3d572279662203b1a68ef28e",
+      "size_bytes": 21110
+    },
+    {
+      "path": "seed_123/episode_013/videos/PatternLock_ep13_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "e4b8bb2869a0a85993af0439acb9de4b69c3e12ada00a5c090f205eb610f50f5",
+      "size_bytes": 583895
+    },
+    {
+      "path": "seed_123/episode_014/PatternLock_ep14_trace.jsonl",
+      "sha256": "0d9ec6c794819a1224f36f577766f888ec7aae71fc9ff07c546ce6dcff393c7f",
+      "size_bytes": 18120
+    },
+    {
+      "path": "seed_123/episode_014/videos/PatternLock_ep14_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "cc195229594afe102c95aaa827fd2d6aa88f258c91912647219a32f506f02374",
+      "size_bytes": 477104
+    },
+    {
+      "path": "seed_123/episode_015/PatternLock_ep15_trace.jsonl",
+      "sha256": "122f510307ed6e340fa4cc3d9291df2b4eb9afa1caf1afd366458c8aafe22873",
+      "size_bytes": 38684
+    },
+    {
+      "path": "seed_123/episode_015/videos/PatternLock_ep15_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "a8f0e6565e3f067929264dc92912adabc4a12983ad8406e571126c841a3ac97f",
+      "size_bytes": 1224872
+    },
+    {
+      "path": "seed_123/episode_016/PatternLock_ep16_trace.jsonl",
+      "sha256": "33bf7a5024a3b69cd1098303fe071aaa1943f16cfa626dbd56827fe23ed81a41",
+      "size_bytes": 27393
+    },
+    {
+      "path": "seed_123/episode_016/videos/PatternLock_ep16_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "80af7b6872730997351a332493397b4d2fddee18440ad381c0ba52d75e0681d0",
+      "size_bytes": 645691
+    },
+    {
+      "path": "seed_123/episode_017/PatternLock_ep17_trace.jsonl",
+      "sha256": "7fe3e68d6659ce5200dc28fc0c726a7b06c5d42e9de20fb7aafa157b3fd36aa5",
+      "size_bytes": 15354
+    },
+    {
+      "path": "seed_123/episode_017/videos/PatternLock_ep17_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "9d76baf907084f1e8f6233c8e4f49f1f60719b0881353736f7c23743090f53cd",
+      "size_bytes": 403944
+    },
+    {
+      "path": "seed_123/episode_018/PatternLock_ep18_trace.jsonl",
+      "sha256": "c486ee99158715ad29f64df22da6004258f78210fe8fb179ead4dc1393c924c5",
+      "size_bytes": 12587
+    },
+    {
+      "path": "seed_123/episode_018/videos/PatternLock_ep18_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "068c2dec98f0167532b8e94d27360ced8329b43297673f6b1bbd5ea37ed0ad33",
+      "size_bytes": 349564
+    },
+    {
+      "path": "seed_123/episode_019/PatternLock_ep19_trace.jsonl",
+      "sha256": "b9e10c599edd453cb3203ea9e40b366e9d6b808007a06cedccf6080d50914ccc",
+      "size_bytes": 49306
+    },
+    {
+      "path": "seed_123/episode_019/videos/PatternLock_ep19_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "5d6b6e42966506cfd050c088999c31f2e5d9b9130b309ff33e528b7bcc3957d5",
+      "size_bytes": 1225894
+    },
+    {
+      "path": "seed_123/episode_020/PatternLock_ep20_trace.jsonl",
+      "sha256": "28494128681827367eb2d44a8b697b95864d920e308acfbce18d284801255f40",
+      "size_bytes": 4797
+    },
+    {
+      "path": "seed_123/episode_020/videos/PatternLock_ep20_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "695a53a64fb0e421a3392a2ec9387c8dbcae753121c0446986f1d5a5e946abcf",
+      "size_bytes": 162816
+    },
+    {
+      "path": "seed_123/episode_021/PatternLock_ep21_trace.jsonl",
+      "sha256": "efb53e6ebbf198e110478b21e1dada3014f9a81d2269953355a8520b0fa17a2a",
+      "size_bytes": 19588
+    },
+    {
+      "path": "seed_123/episode_021/videos/PatternLock_ep21_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "c699ebbd111d30cc3640e4fe0b0d655e700edb767de475cb2c3c966c2dbd744a",
+      "size_bytes": 538636
+    },
+    {
+      "path": "seed_123/episode_022/PatternLock_ep22_trace.jsonl",
+      "sha256": "d8762a187a3f31e979940ca912498507cc41bf56ef54f58944d6c16a7c152b80",
+      "size_bytes": 33706
+    },
+    {
+      "path": "seed_123/episode_022/videos/PatternLock_ep22_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "0154ddffa0c43e08959a714d104e33270b9184655e38dacf4ead85d3f99e4c23",
+      "size_bytes": 893467
+    },
+    {
+      "path": "seed_123/episode_023/PatternLock_ep23_trace.jsonl",
+      "sha256": "257b97843481b815e7485aa47edfb06fb4998e5d8635a5d3a3a94f38d5e67ce6",
+      "size_bytes": 38973
+    },
+    {
+      "path": "seed_123/episode_023/videos/PatternLock_ep23_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "8c19220a2e98cbce22f1bfab5c75d1b88bdccfe0f02fed2cfe80ca9f9aff51fd",
+      "size_bytes": 1074744
+    },
+    {
+      "path": "seed_123/episode_024/PatternLock_ep24_trace.jsonl",
+      "sha256": "d211fc31c8f5272adddc1c3ba26d775c49ec2c1f85906addbc4f32297d42fc59",
+      "size_bytes": 12360
+    },
+    {
+      "path": "seed_123/episode_024/videos/PatternLock_ep24_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "02069853d0b2d9c3c2bcfa9ab5d9376158d9ddc14e1eeb35ac95b45917a26cc3",
+      "size_bytes": 376721
+    },
+    {
+      "path": "seed_123/episode_025/PatternLock_ep25_trace.jsonl",
+      "sha256": "9375dba9b972bc8806cc369cdc3f39637019a9539307eb86774e354b93c989a2",
+      "size_bytes": 3916
+    },
+    {
+      "path": "seed_123/episode_025/videos/PatternLock_ep25_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "c6951231b6fd3c5ace08760f806072ea1c53b5bee8cf06239ddff3a989fd4847",
+      "size_bytes": 145412
+    },
+    {
+      "path": "seed_123/episode_026/PatternLock_ep26_trace.jsonl",
+      "sha256": "6a257777a9d50146ef3b6f6254f2de357273a28d43ed8480a3ead1c46543f9d2",
+      "size_bytes": 22004
+    },
+    {
+      "path": "seed_123/episode_026/videos/PatternLock_ep26_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "90ed117e008e54b8ae0777e6eddb192318b22016dbae042ea96708a67c8eca29",
+      "size_bytes": 584281
+    },
+    {
+      "path": "seed_123/episode_027/PatternLock_ep27_trace.jsonl",
+      "sha256": "cda6e77f2c74a3e60f7d72e7f9ef64f828189d947f257cc40cef4275aa28a302",
+      "size_bytes": 53116
+    },
+    {
+      "path": "seed_123/episode_027/videos/PatternLock_ep27_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "638b6548214041876f01861929aaca1b759c1a5ba62313ba54d62a793dca589c",
+      "size_bytes": 1348471
+    },
+    {
+      "path": "seed_123/episode_028/PatternLock_ep28_trace.jsonl",
+      "sha256": "b5eae6548307383313aca64300d6bdee09e13185a80fddcafff7dbbde38765cc",
+      "size_bytes": 5828
+    },
+    {
+      "path": "seed_123/episode_028/videos/PatternLock_ep28_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "ecf08e91a2f6da4ed000d56ed338dd9533d7b84fc0d02cb51d337c85e4866cab",
+      "size_bytes": 213286
+    },
+    {
+      "path": "seed_123/episode_029/PatternLock_ep29_trace.jsonl",
+      "sha256": "84f861df2b2d0875090986daeccc09a6df9ec51aa80b5435a976565cd6e9904e",
+      "size_bytes": 6528
+    },
+    {
+      "path": "seed_123/episode_029/videos/PatternLock_ep29_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "b4e6c759b6d74388ee0affb9f51639ea2ad675ffc3c63825394f9de875243bc4",
+      "size_bytes": 180815
+    },
+    {
+      "path": "seed_123/episode_030/PatternLock_ep30_trace.jsonl",
+      "sha256": "97bc4e2c772f7ff8cc4c85014bbdf797f0783605ca2489b36742242bbdfd256f",
+      "size_bytes": 16682
+    },
+    {
+      "path": "seed_123/episode_030/videos/PatternLock_ep30_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "689ba1b39fbfe8db528c453a0db51d6fe22f0d9994bb17c1936d408ac4b3f113",
+      "size_bytes": 414285
+    },
+    {
+      "path": "seed_123/episode_031/PatternLock_ep31_trace.jsonl",
+      "sha256": "3dc9548c66b09ae5d29ede2653b876c2dac99a5b0d7e559d45f188308fb67d2f",
+      "size_bytes": 27029
+    },
+    {
+      "path": "seed_123/episode_031/videos/PatternLock_ep31_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "2452da11f4df5cefb7ba4c3cec308cfb17364b87157fc4c65b05421bc5c4846e",
+      "size_bytes": 737802
+    },
+    {
+      "path": "seed_123/episode_032/PatternLock_ep32_trace.jsonl",
+      "sha256": "63679f4f3305971d97ad0fb145d5f324e834a61d073081751c4e878426877a36",
+      "size_bytes": 6129
+    },
+    {
+      "path": "seed_123/episode_032/videos/PatternLock_ep32_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "f971bd7611a40a6d37dc7cba640aa24dcaf05be6f33eff40d8151e48fd192855",
+      "size_bytes": 190104
+    },
+    {
+      "path": "seed_123/episode_033/PatternLock_ep33_trace.jsonl",
+      "sha256": "e945b2a29f535e1c9f0f59cb70039f67ad903e8567902e92e8d8ad2233628b4c",
+      "size_bytes": 12126
+    },
+    {
+      "path": "seed_123/episode_033/videos/PatternLock_ep33_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "9c722d1f189838487e04c409386850c9d2f412e802d83a1e08b8ea318e550ef1",
+      "size_bytes": 335468
+    },
+    {
+      "path": "seed_123/episode_034/PatternLock_ep34_trace.jsonl",
+      "sha256": "fb3393515292cce202057aa8693a14d89c120796054faa37be6645d9c7679221",
+      "size_bytes": 19126
+    },
+    {
+      "path": "seed_123/episode_034/videos/PatternLock_ep34_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "586552efbfc496abe3b7a85f798cf305c657595a70beaea0f76ea7eca9de43f1",
+      "size_bytes": 532798
+    },
+    {
+      "path": "seed_123/episode_035/PatternLock_ep35_trace.jsonl",
+      "sha256": "cd166da87be3efafaf79c3358800370a289cc9569d36dea0fdcf6dfee834a6b9",
+      "size_bytes": 14669
+    },
+    {
+      "path": "seed_123/episode_035/videos/PatternLock_ep35_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "ac79f4ca6561440a2a74e1285c9cd3c68e3b95d501e1cd5b7265db1cc196630d",
+      "size_bytes": 868489
+    },
+    {
+      "path": "seed_123/episode_036/PatternLock_ep36_trace.jsonl",
+      "sha256": "a54ce44b9f1edd6329572dd7136ad4247ac92046130d5c7d52faaf9b117dea46",
+      "size_bytes": 22007
+    },
+    {
+      "path": "seed_123/episode_036/videos/PatternLock_ep36_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "2865bce6b935446441fe3fddc0033a93765870a396754a882f81d344d8e2088c",
+      "size_bytes": 548024
+    },
+    {
+      "path": "seed_123/episode_037/PatternLock_ep37_trace.jsonl",
+      "sha256": "58aac34e72ca52d9c918b644e2813d952f534d611ee0586857de2f9a0ebc0da3",
+      "size_bytes": 16307
+    },
+    {
+      "path": "seed_123/episode_037/videos/PatternLock_ep37_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "dbd3c09c0ca861a4df62d1e9dbf27316532646d0e0f341284544b4fb2d3cdd48",
+      "size_bytes": 442104
+    },
+    {
+      "path": "seed_123/episode_038/PatternLock_ep38_trace.jsonl",
+      "sha256": "10e08085afa65db2f76fae2def31e70e4ffa97be6c5688d70c375a9c39e12b15",
+      "size_bytes": 30847
+    },
+    {
+      "path": "seed_123/episode_038/videos/PatternLock_ep38_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "d39c265413f9ddeb1883d6e8c538326663c1a4eeb7129e333e905a0d1603b60c",
+      "size_bytes": 853232
+    },
+    {
+      "path": "seed_123/episode_039/PatternLock_ep39_trace.jsonl",
+      "sha256": "3b5434f3812cbd739dba6e31d668f550f7de06d1cd699021cb9bc809a8322da2",
+      "size_bytes": 32340
+    },
+    {
+      "path": "seed_123/episode_039/videos/PatternLock_ep39_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "6f73d571bf978dd0088d16ce050532bd607c35eccee01f9c1a0d48cc5c88b956",
+      "size_bytes": 915029
+    },
+    {
+      "path": "seed_123/episode_040/PatternLock_ep40_trace.jsonl",
+      "sha256": "8b504c7ff75ce8733120ecf2ea299bd960d68cb898c676631627ff82248dd53b",
+      "size_bytes": 21539
+    },
+    {
+      "path": "seed_123/episode_040/videos/PatternLock_ep40_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "55df5478ec88c93a79e896ff1f650e81b9209926aff1cb68a8aadae64bfadbf7",
+      "size_bytes": 534529
+    },
+    {
+      "path": "seed_123/episode_041/PatternLock_ep41_trace.jsonl",
+      "sha256": "33bf7a5024a3b69cd1098303fe071aaa1943f16cfa626dbd56827fe23ed81a41",
+      "size_bytes": 27393
+    },
+    {
+      "path": "seed_123/episode_041/videos/PatternLock_ep41_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "80af7b6872730997351a332493397b4d2fddee18440ad381c0ba52d75e0681d0",
+      "size_bytes": 645691
+    },
+    {
+      "path": "seed_123/episode_042/PatternLock_ep42_trace.jsonl",
+      "sha256": "48eefe94534af999f30346aeb1058302457b99b7c4d45c87e7241b08de58f07f",
+      "size_bytes": 37509
+    },
+    {
+      "path": "seed_123/episode_042/videos/PatternLock_ep42_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "738434a6558bd81b23ef8beccd68bd78d5fbfd282908485445c017c292336277",
+      "size_bytes": 970241
+    },
+    {
+      "path": "seed_123/episode_043/PatternLock_ep43_trace.jsonl",
+      "sha256": "9a6140571d79c1a2cfd028722e267a516055da50e2a5b1876af7ac4f9c23e177",
+      "size_bytes": 21965
+    },
+    {
+      "path": "seed_123/episode_043/videos/PatternLock_ep43_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "e0ce82f4a16321c9573cf66e3f02c0c3b4cb7a029f7c30fb945e30bfadb54e00",
+      "size_bytes": 538247
+    },
+    {
+      "path": "seed_123/episode_044/PatternLock_ep44_trace.jsonl",
+      "sha256": "53518b0572c159ac1b129a94f8ec0c4b2880a748585ecbef8c48159dc1888f5f",
+      "size_bytes": 4330
+    },
+    {
+      "path": "seed_123/episode_044/videos/PatternLock_ep44_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "cc15482ac1ffb7922c0c634fdd71ac38acc71f905aafc1fec734a1e0076765b1",
+      "size_bytes": 161263
+    },
+    {
+      "path": "seed_123/episode_045/PatternLock_ep45_trace.jsonl",
+      "sha256": "a5c4d5cfa9dc157c2f9ca9069ba4bf26d1f9c4d402541347b7da39093e213946",
+      "size_bytes": 26445
+    },
+    {
+      "path": "seed_123/episode_045/videos/PatternLock_ep45_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "7b457d853e72961868908bb1866b65ca7008ec01212902bcc21cf59dc216f964",
+      "size_bytes": 640307
+    },
+    {
+      "path": "seed_123/episode_046/PatternLock_ep46_trace.jsonl",
+      "sha256": "33e3768d82ffaaede8b0f93a801eed6e37a5d95cb4f7a23d8ac46d7fa905d8e8",
+      "size_bytes": 24547
+    },
+    {
+      "path": "seed_123/episode_046/videos/PatternLock_ep46_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "c090bbccc9cdb3947326258316115f120e03341dffc9104143d80679b3eb1d6e",
+      "size_bytes": 761353
+    },
+    {
+      "path": "seed_123/episode_047/PatternLock_ep47_trace.jsonl",
+      "sha256": "f6e5878a091ad8bee4f829ca1cdef940fc6b69d35ab2611b9b25cf17f6dd6b73",
+      "size_bytes": 50012
+    },
+    {
+      "path": "seed_123/episode_047/videos/PatternLock_ep47_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "cf82f04d1071e0313a6ff7521b36c7a96240df636346829d758fea7e01f93943",
+      "size_bytes": 1262439
+    },
+    {
+      "path": "seed_123/episode_048/PatternLock_ep48_trace.jsonl",
+      "sha256": "aa621fdf4900fdd1ea6e2ef54d40777d7d7b911f398cf84cb62e4a700091eff3",
+      "size_bytes": 4983
+    },
+    {
+      "path": "seed_123/episode_048/videos/PatternLock_ep48_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "b95b8e2eefc55abf59bc77f50e77500247ad2eb319bffffd70591c908207a81e",
+      "size_bytes": 168959
+    },
+    {
+      "path": "seed_123/episode_049/PatternLock_ep49_trace.jsonl",
+      "sha256": "7f13c847a9e5054fe24f7791b2a78411ae843c38ca080ba71781a7ca16eda71a",
+      "size_bytes": 12545
+    },
+    {
+      "path": "seed_123/episode_049/videos/PatternLock_ep49_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "0e93d1bef63054c11b28c4e4b1820a3394406765296bd8b2e9ea7b22657730c0",
+      "size_bytes": 365310
+    },
+    {
+      "path": "seed_42/episode_000/PatternLock_ep0_trace.jsonl",
+      "sha256": "beaf6120f5f84011b371fe263a36f759b1d16fc3bb0f88a189679fed9e33fd3a",
+      "size_bytes": 20352
+    },
+    {
+      "path": "seed_42/episode_000/videos/PatternLock_ep0_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "7672314ed11f89af27c4b4e22c9c8e90f89bf3131ba7a4035f30cc35c91c77a3",
+      "size_bytes": 518645
+    },
+    {
+      "path": "seed_42/episode_001/PatternLock_ep1_trace.jsonl",
+      "sha256": "759876742fe30de9042d005ea43d9c530969b31a0af247ff93e391a823c9b3bb",
+      "size_bytes": 25213
+    },
+    {
+      "path": "seed_42/episode_001/videos/PatternLock_ep1_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "6879f220eccd052e001c506aa6c47df1d502a5f66004d2b910979580863fbd21",
+      "size_bytes": 592603
+    },
+    {
+      "path": "seed_42/episode_002/PatternLock_ep2_trace.jsonl",
+      "sha256": "98dba0cb43b84e53e602e30384a668783f9bd89ec7f31303f659dfc413e5c464",
+      "size_bytes": 32845
+    },
+    {
+      "path": "seed_42/episode_002/videos/PatternLock_ep2_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "b49e30fce913ac9334137271701babe3476565926bd9cdfd536bab025d98e53e",
+      "size_bytes": 822805
+    },
+    {
+      "path": "seed_42/episode_003/PatternLock_ep3_trace.jsonl",
+      "sha256": "1713d144e89293dd5a298540bcbb1eea63736b3d9346bd0254750c5e3174327b",
+      "size_bytes": 50684
+    },
+    {
+      "path": "seed_42/episode_003/videos/PatternLock_ep3_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "279bc99d6e2502693d71e4be5fb02b9e20f7f8b3c73bc690f8876e3c8185091c",
+      "size_bytes": 1186141
+    },
+    {
+      "path": "seed_42/episode_004/PatternLock_ep4_trace.jsonl",
+      "sha256": "40e6f83ec86860152283314804ae8b4f98098a7927f8cfc7998e369464e2de3a",
+      "size_bytes": 15921
+    },
+    {
+      "path": "seed_42/episode_004/videos/PatternLock_ep4_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "63e52117a5dbe9624962c311961d05299ff322a6f2d5177dc2a9a93408d0b6db",
+      "size_bytes": 495984
+    },
+    {
+      "path": "seed_42/episode_005/PatternLock_ep5_trace.jsonl",
+      "sha256": "4e944925f50243e76bb86cfb7f4a1e1faeb33e973151a13d3f1b5c756fa6b6ca",
+      "size_bytes": 6258
+    },
+    {
+      "path": "seed_42/episode_005/videos/PatternLock_ep5_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "31e264bed207fabda7537ba1c94e5c68b5b60ec797f16e1f843dca1063e7c361",
+      "size_bytes": 217418
+    },
+    {
+      "path": "seed_42/episode_006/PatternLock_ep6_trace.jsonl",
+      "sha256": "14327a8d15996a32c187ca3f99624e44ce31e682559eb3c75704e35aa71c4b6f",
+      "size_bytes": 33859
+    },
+    {
+      "path": "seed_42/episode_006/videos/PatternLock_ep6_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "cddaf315bc9e1bb7b188bce1506cbddd79b3e88419136f17f13d8930b94b9acc",
+      "size_bytes": 881339
+    },
+    {
+      "path": "seed_42/episode_007/PatternLock_ep7_trace.jsonl",
+      "sha256": "6eaec62c3b9de41fbde1ea15acfa28411b89b3d5f97b307f0779d9d4d950e26e",
+      "size_bytes": 19160
+    },
+    {
+      "path": "seed_42/episode_007/videos/PatternLock_ep7_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "a1600cf61c39f26b71b77c2ae99d11c9bf347e66a91b53cfe215027691e3ac70",
+      "size_bytes": 526354
+    },
+    {
+      "path": "seed_42/episode_008/PatternLock_ep8_trace.jsonl",
+      "sha256": "4668b6c1592ac04d04728814acdfd8d27c94f8a4db4d22c537a1471b527c0dc9",
+      "size_bytes": 19140
+    },
+    {
+      "path": "seed_42/episode_008/videos/PatternLock_ep8_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "1ce4ed947d73e016e7b480a6f94468ed54c9a9518882b3fb610a4842e7acb7d9",
+      "size_bytes": 483213
+    },
+    {
+      "path": "seed_42/episode_009/PatternLock_ep9_trace.jsonl",
+      "sha256": "192c4539293efe55c60155fed21593a8f3fe2a1ca2d69562e70b9c68d0867384",
+      "size_bytes": 17144
+    },
+    {
+      "path": "seed_42/episode_009/videos/PatternLock_ep9_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "a148e9ed7e842f4eeffceaed31735d8c88d881043d09e85cbbaf034e4c487080",
+      "size_bytes": 470345
+    },
+    {
+      "path": "seed_42/episode_010/PatternLock_ep10_trace.jsonl",
+      "sha256": "70421061aea393f671eeff0221303b1c7223a8c753cf69c07cf52b436243d5e8",
+      "size_bytes": 14705
+    },
+    {
+      "path": "seed_42/episode_010/videos/PatternLock_ep10_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "f36a805ea91d0372d05140e4f3d39cf4f0402d8ee086ff9c522e6810a227cf90",
+      "size_bytes": 441997
+    },
+    {
+      "path": "seed_42/episode_011/PatternLock_ep11_trace.jsonl",
+      "sha256": "11c27d6bd92155daca281498d4b83c719445a7d1d200a4b4313f8a576675b882",
+      "size_bytes": 20857
+    },
+    {
+      "path": "seed_42/episode_011/videos/PatternLock_ep11_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "83f174c1ad05a4ea3cce796468360f6a2ad89a574966b0c416c72bf7da2901c9",
+      "size_bytes": 623094
+    },
+    {
+      "path": "seed_42/episode_012/PatternLock_ep12_trace.jsonl",
+      "sha256": "28a5765335bb4d6c27c867dcd361fc2ff49ba1972f279f4e69c4a60238123f08",
+      "size_bytes": 20434
+    },
+    {
+      "path": "seed_42/episode_012/videos/PatternLock_ep12_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "331cd0e6ae0a85d94e698381306a768163c8f873232eda867eb2ad711e14a1a0",
+      "size_bytes": 546423
+    },
+    {
+      "path": "seed_42/episode_013/PatternLock_ep13_trace.jsonl",
+      "sha256": "b5309372e68114b522838b4366706ea335e5e4691511aeb17194224a2a8f0f29",
+      "size_bytes": 23684
+    },
+    {
+      "path": "seed_42/episode_013/videos/PatternLock_ep13_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "945b2ec828211b438b989c1740c1bbd13e0579ccda5a0a5214272c6cce4ab148",
+      "size_bytes": 600414
+    },
+    {
+      "path": "seed_42/episode_014/PatternLock_ep14_trace.jsonl",
+      "sha256": "a2071081f5a26014d1ee7dca9aec707fc644a65fb33f89067ceb75d2e403512f",
+      "size_bytes": 21407
+    },
+    {
+      "path": "seed_42/episode_014/videos/PatternLock_ep14_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "58087007077e6900618185e607aca692cf8b63a06b0f2e86a91cec7bf28cbf97",
+      "size_bytes": 498679
+    },
+    {
+      "path": "seed_42/episode_015/PatternLock_ep15_trace.jsonl",
+      "sha256": "18d732f621afbed0e0fb513c8e1e1c08230ae21ac304a734f7a07cb5333fa284",
+      "size_bytes": 64367
+    },
+    {
+      "path": "seed_42/episode_015/videos/PatternLock_ep15_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "5e098d613ccd57758d9d81a2d0b5ce7cd5a87328ac74ad10d988311b074d8f3b",
+      "size_bytes": 1626502
+    },
+    {
+      "path": "seed_42/episode_016/PatternLock_ep16_trace.jsonl",
+      "sha256": "73a77d2b4056accd3d1c3be30721ae31671c839b6cb59b9b9f7c7ed90ece33f3",
+      "size_bytes": 24512
+    },
+    {
+      "path": "seed_42/episode_016/videos/PatternLock_ep16_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "44132aea3c2a559db4fdea0a68428f9a57cf30a9070beb025663900007e9c24e",
+      "size_bytes": 621544
+    },
+    {
+      "path": "seed_42/episode_017/PatternLock_ep17_trace.jsonl",
+      "sha256": "7193cacc1c7c1429caea2741c099d7e416bffa37e85ec3f1bc54cab0ac7d60d0",
+      "size_bytes": 13557
+    },
+    {
+      "path": "seed_42/episode_017/videos/PatternLock_ep17_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "9ff8a1269477ef5abbc4d005c5e461b95bc22bd7b1e69f4c62bf3edfd2101645",
+      "size_bytes": 389152
+    },
+    {
+      "path": "seed_42/episode_018/PatternLock_ep18_trace.jsonl",
+      "sha256": "87724ad256c23ca95238bf1bdf98eb183b0620516df7eb9a601fd26fa52eaa2b",
+      "size_bytes": 13898
+    },
+    {
+      "path": "seed_42/episode_018/videos/PatternLock_ep18_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "65229b8f3f95e6ddd04914ee915d51bdcca5535d45a7020982f52e7fb0be28e0",
+      "size_bytes": 357347
+    },
+    {
+      "path": "seed_42/episode_019/PatternLock_ep19_trace.jsonl",
+      "sha256": "15664474371022de833e79099360f2632b4671e869caf89524fad952e90949cb",
+      "size_bytes": 46362
+    },
+    {
+      "path": "seed_42/episode_019/videos/PatternLock_ep19_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "abb3ed179c73febee483181ad4404b021b819ab2a5a7ff40453324a3e0e96ce1",
+      "size_bytes": 1183931
+    },
+    {
+      "path": "seed_42/episode_020/PatternLock_ep20_trace.jsonl",
+      "sha256": "4608785c2d1278a5fece7bc626d2b444bb1487ecdbc8663c478e5e77ab1e93ba",
+      "size_bytes": 5469
+    },
+    {
+      "path": "seed_42/episode_020/videos/PatternLock_ep20_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "a3655bb53d1d1063b068bb23bb789157629294b9d29345ad6b3ebd46af248b2a",
+      "size_bytes": 168732
+    },
+    {
+      "path": "seed_42/episode_021/PatternLock_ep21_trace.jsonl",
+      "sha256": "4a207d36c178b9dd537f9ca707c102d3f17b24de52b590c1e7c52bdc53bbafde",
+      "size_bytes": 20488
+    },
+    {
+      "path": "seed_42/episode_021/videos/PatternLock_ep21_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "e17ff295f8954f1178a6e011e7f71397dd4d3d56641a1be2c55292100c3d52c1",
+      "size_bytes": 548250
+    },
+    {
+      "path": "seed_42/episode_022/PatternLock_ep22_trace.jsonl",
+      "sha256": "895efcee151aa6915f94e28c69f521cc0dd71ada514fd8b03189b31e7a6168ba",
+      "size_bytes": 34132
+    },
+    {
+      "path": "seed_42/episode_022/videos/PatternLock_ep22_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "7d418d7a8a65279db62484604fb2fb0dfb4c91a65bcf3ab004540a271af8e613",
+      "size_bytes": 901948
+    },
+    {
+      "path": "seed_42/episode_023/PatternLock_ep23_trace.jsonl",
+      "sha256": "568141b2d44825a495d9a1aa3e6d4884c3d4d03d304cd1de7bd42a8d288abaf9",
+      "size_bytes": 47265
+    },
+    {
+      "path": "seed_42/episode_023/videos/PatternLock_ep23_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "37d0ecf5a435a687882efadda984f858ff63bc4a448c415f1d46e73cf8d7ac8f",
+      "size_bytes": 1210026
+    },
+    {
+      "path": "seed_42/episode_024/PatternLock_ep24_trace.jsonl",
+      "sha256": "19fcbf1eeb692dd867347f6f8a9af4e302b3637ff387c3ba449c5fef234aa989",
+      "size_bytes": 16072
+    },
+    {
+      "path": "seed_42/episode_024/videos/PatternLock_ep24_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "11c28bd0c729ef8466f1dbbf3fdfbcbe16e04895c0280e992e675cd055aa31bc",
+      "size_bytes": 412569
+    },
+    {
+      "path": "seed_42/episode_025/PatternLock_ep25_trace.jsonl",
+      "sha256": "7f096e4f133b17ce5dc6f5cdc3589898f176a68cbf495c32d0c9e78908cb8b0b",
+      "size_bytes": 4572
+    },
+    {
+      "path": "seed_42/episode_025/videos/PatternLock_ep25_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "6e082420ea1c8b2ceff3d7ae96b78b078d21f464a1ac52281f90bfe136fce7b1",
+      "size_bytes": 152292
+    },
+    {
+      "path": "seed_42/episode_026/PatternLock_ep26_trace.jsonl",
+      "sha256": "f8d9e1384ad0b6bcad1e9d7f28a7194c2554cd29fa5f01c7879ee428eadbf5e4",
+      "size_bytes": 23014
+    },
+    {
+      "path": "seed_42/episode_026/videos/PatternLock_ep26_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "11a34c8ee211599f8eb4a2b0baed00382b73fd021d7d984c25332122b4a8aead",
+      "size_bytes": 598051
+    },
+    {
+      "path": "seed_42/episode_027/PatternLock_ep27_trace.jsonl",
+      "sha256": "5db187d6759e0f1be20facddba14b72cdb208fafbdb4751d129570fb942bbfa2",
+      "size_bytes": 53633
+    },
+    {
+      "path": "seed_42/episode_027/videos/PatternLock_ep27_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "1c31d4292de9eb03d7113a783b400d038334285887ac236a11d8c5b29963bc2d",
+      "size_bytes": 1362015
+    },
+    {
+      "path": "seed_42/episode_028/PatternLock_ep28_trace.jsonl",
+      "sha256": "4e944925f50243e76bb86cfb7f4a1e1faeb33e973151a13d3f1b5c756fa6b6ca",
+      "size_bytes": 6258
+    },
+    {
+      "path": "seed_42/episode_028/videos/PatternLock_ep28_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "31e264bed207fabda7537ba1c94e5c68b5b60ec797f16e1f843dca1063e7c361",
+      "size_bytes": 217418
+    },
+    {
+      "path": "seed_42/episode_029/PatternLock_ep29_trace.jsonl",
+      "sha256": "19e0c17eb18750fb2247022b234b6483de1f6c00219ac19f31813b490341f077",
+      "size_bytes": 6120
+    },
+    {
+      "path": "seed_42/episode_029/videos/PatternLock_ep29_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "3572f7ab3cea41379d36070468f666c3520b78e9fdedc2cdd7bf3c0e8e95c929",
+      "size_bytes": 177246
+    },
+    {
+      "path": "seed_42/episode_030/PatternLock_ep30_trace.jsonl",
+      "sha256": "268a1d0fa772aeda3652a8c21b7c937ba556d715d4057f85b39b28f4c5006000",
+      "size_bytes": 12419
+    },
+    {
+      "path": "seed_42/episode_030/videos/PatternLock_ep30_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "19facc3767552f1c895fb0e98dd6b04760b9370c90bd6fa47301d255a1c606f1",
+      "size_bytes": 383561
+    },
+    {
+      "path": "seed_42/episode_031/PatternLock_ep31_trace.jsonl",
+      "sha256": "f05efea42da9ffa9614e0c15d539aeafd59aea4d3a4acb346b24a020227e3741",
+      "size_bytes": 29417
+    },
+    {
+      "path": "seed_42/episode_031/videos/PatternLock_ep31_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "118e34f65638588c2e94b974d53e00534cdb945938e5eb7c301cd4178669b400",
+      "size_bytes": 766052
+    },
+    {
+      "path": "seed_42/episode_032/PatternLock_ep32_trace.jsonl",
+      "sha256": "5ca93cc59d89b275cd37f45e6d53694935ba3b5ce659ac5925766b1234232bdd",
+      "size_bytes": 5254
+    },
+    {
+      "path": "seed_42/episode_032/videos/PatternLock_ep32_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "ce1cf8c50ebbdf9846bfd9622c72a71ea1db258f45783cea037a9aa14c72f92c",
+      "size_bytes": 182521
+    },
+    {
+      "path": "seed_42/episode_033/PatternLock_ep33_trace.jsonl",
+      "sha256": "e263a61033959cc43d1aacf82050fa0d263b366161ee59c93296464ef8e4c2df",
+      "size_bytes": 14303
+    },
+    {
+      "path": "seed_42/episode_033/videos/PatternLock_ep33_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "066a594119be4e99cd73051b74693eb19538b32887bcc4d8e4a8d5f099605484",
+      "size_bytes": 355341
+    },
+    {
+      "path": "seed_42/episode_034/PatternLock_ep34_trace.jsonl",
+      "sha256": "3e3a138f59a82d501634f8306917c52438cdb72da2976f71ffa5a3acc97d89cb",
+      "size_bytes": 22245
+    },
+    {
+      "path": "seed_42/episode_034/videos/PatternLock_ep34_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "e43937e0fd3c9d4506ef0d6fb5272f25c9ffcd54c3bfd50b7e1d3c86589c29a5",
+      "size_bytes": 562789
+    },
+    {
+      "path": "seed_42/episode_035/PatternLock_ep35_trace.jsonl",
+      "sha256": "9e503b7e86ccba01a60cb2fa02dd128d96ed9e0ba9da2f93df29a4558423fe74",
+      "size_bytes": 58083
+    },
+    {
+      "path": "seed_42/episode_035/videos/PatternLock_ep35_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "0c0c4cae1c29a9a24dc895ecdf6bcc663636cbe1fe00c8ef8737fb95f5288981",
+      "size_bytes": 1478412
+    },
+    {
+      "path": "seed_42/episode_036/PatternLock_ep36_trace.jsonl",
+      "sha256": "2dab4757abf3c93db62bf22eb20961d3840ade51cfedea9644bd0fb8b3cb85b2",
+      "size_bytes": 17006
+    },
+    {
+      "path": "seed_42/episode_036/videos/PatternLock_ep36_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "fad71f849fcd00bf225285fb966180d96639461fe75eee0cc83030f2a877e17e",
+      "size_bytes": 479582
+    },
+    {
+      "path": "seed_42/episode_037/PatternLock_ep37_trace.jsonl",
+      "sha256": "964a18464860a40da5abc7e4e3ebc7e365f162e480995731d0960d3542efbb1c",
+      "size_bytes": 15172
+    },
+    {
+      "path": "seed_42/episode_037/videos/PatternLock_ep37_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "88b6b1f5f295afdd28ed57a0bfc7e37f3af886fc57a72b50241e161101c51700",
+      "size_bytes": 430764
+    },
+    {
+      "path": "seed_42/episode_038/PatternLock_ep38_trace.jsonl",
+      "sha256": "7da167a6144606f02670df16826048bcb7e01b26f6fe8759b63c6fb131f8ca6a",
+      "size_bytes": 38998
+    },
+    {
+      "path": "seed_42/episode_038/videos/PatternLock_ep38_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "6b6a0acf78ca27f5f0b79d041ceab48d5da30ddfd16a67fb43d0dff20656da74",
+      "size_bytes": 938489
+    },
+    {
+      "path": "seed_42/episode_039/PatternLock_ep39_trace.jsonl",
+      "sha256": "8fc69dd4eea389b2f6dd7631505d5ce79d2c54bb97e08b4cf7eb193a7c28624e",
+      "size_bytes": 33598
+    },
+    {
+      "path": "seed_42/episode_039/videos/PatternLock_ep39_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "9742edefd8ffdff2106f50f8af23fe716870ea3fef8f395986933fb6a6ac5616",
+      "size_bytes": 939747
+    },
+    {
+      "path": "seed_42/episode_040/PatternLock_ep40_trace.jsonl",
+      "sha256": "e7a442a07f95b75f4fd7ddf61f9d1a9e3c81e9656e04ac1768872e6da76bdec4",
+      "size_bytes": 19550
+    },
+    {
+      "path": "seed_42/episode_040/videos/PatternLock_ep40_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "97de186bc7a3bdc89b50ddca8c86790fdd34726af81327e49776d4e005451e8e",
+      "size_bytes": 512264
+    },
+    {
+      "path": "seed_42/episode_041/PatternLock_ep41_trace.jsonl",
+      "sha256": "73a77d2b4056accd3d1c3be30721ae31671c839b6cb59b9b9f7c7ed90ece33f3",
+      "size_bytes": 24512
+    },
+    {
+      "path": "seed_42/episode_041/videos/PatternLock_ep41_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "44132aea3c2a559db4fdea0a68428f9a57cf30a9070beb025663900007e9c24e",
+      "size_bytes": 621544
+    },
+    {
+      "path": "seed_42/episode_042/PatternLock_ep42_trace.jsonl",
+      "sha256": "defe4f5d84e07df1556cda5841f7fdddad026f81540fc4bdc002e412a41066e9",
+      "size_bytes": 35827
+    },
+    {
+      "path": "seed_42/episode_042/videos/PatternLock_ep42_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "04b6a9248636577e936cf09271b4b6185995e7e27411f263d459b5544250576c",
+      "size_bytes": 943699
+    },
+    {
+      "path": "seed_42/episode_043/PatternLock_ep43_trace.jsonl",
+      "sha256": "5aeb629977469368791d1699281da30818b39320cfecef9921028992662331ce",
+      "size_bytes": 29644
+    },
+    {
+      "path": "seed_42/episode_043/videos/PatternLock_ep43_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "5f068181232e31d4a50b5049d49e545e7ee5f41511759d047b8d89de6aec7f00",
+      "size_bytes": 639491
+    },
+    {
+      "path": "seed_42/episode_044/PatternLock_ep44_trace.jsonl",
+      "sha256": "2df7d9329239dbba935f855ffa451ef169ea4a20e0ba1bf2940be2fa2e5b18a9",
+      "size_bytes": 4340
+    },
+    {
+      "path": "seed_42/episode_044/videos/PatternLock_ep44_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "13f2a8797e07a23c7892860d4e22920e83391fc08cb185f0b268a29f79bf71df",
+      "size_bytes": 160513
+    },
+    {
+      "path": "seed_42/episode_045/PatternLock_ep45_trace.jsonl",
+      "sha256": "33a5eec769b3e898ff85cf16883aed722ca43db2da2dce7840623cbcf2788470",
+      "size_bytes": 21695
+    },
+    {
+      "path": "seed_42/episode_045/videos/PatternLock_ep45_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "790fae158d88c90e01fe7bf4e45fd2522ad8d93e9f4820a6ace9720866d145e5",
+      "size_bytes": 587863
+    },
+    {
+      "path": "seed_42/episode_046/PatternLock_ep46_trace.jsonl",
+      "sha256": "8b1ba971ed4f2ca4e12ce0dc4f575adc69c56c0ef5f0a0b7d72a5a78220875fc",
+      "size_bytes": 27843
+    },
+    {
+      "path": "seed_42/episode_046/videos/PatternLock_ep46_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "349e2e819e77c51f0ab42506e2306e31b832a4228bca0f39cc8424cb47517def",
+      "size_bytes": 801877
+    },
+    {
+      "path": "seed_42/episode_047/PatternLock_ep47_trace.jsonl",
+      "sha256": "56d01cd4885a94e38c7f2e089465e1d5ae8d358511c4497298696c50a0599e8f",
+      "size_bytes": 44121
+    },
+    {
+      "path": "seed_42/episode_047/videos/PatternLock_ep47_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "d6cbcf8a74094b2d7e3999b74a5b6fd2bc725c48d15afb0a849067f5442cbb31",
+      "size_bytes": 1192367
+    },
+    {
+      "path": "seed_42/episode_048/PatternLock_ep48_trace.jsonl",
+      "sha256": "15fcb9a49931ab92701af273ea9ac3277669ed719e9218d46b8db324f1533d0d",
+      "size_bytes": 5210
+    },
+    {
+      "path": "seed_42/episode_048/videos/PatternLock_ep48_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "e4cbea95237160f8e899dc0f4712b5656128d83a903d2ad59f6dd079448d4246",
+      "size_bytes": 171182
+    },
+    {
+      "path": "seed_42/episode_049/PatternLock_ep49_trace.jsonl",
+      "sha256": "341f87199224bda0424ba75f2ba68cc36c18f46f61dee03ca538c179196ce79d",
+      "size_bytes": 13012
+    },
+    {
+      "path": "seed_42/episode_049/videos/PatternLock_ep49_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "5f69f4ba10f8b7662ce5bde643c3f2e7d89ca91ad08a7a2ed8a3473ab88d5753",
+      "size_bytes": 358925
+    },
+    {
+      "path": "seed_7/episode_000/PatternLock_ep0_trace.jsonl",
+      "sha256": "818ff2038de487f2f6df0e1eeda15135a9175311d74e61825ce6fd2f5cc0760e",
+      "size_bytes": 17826
+    },
+    {
+      "path": "seed_7/episode_000/videos/PatternLock_ep0_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "a2c191ea9b2bb502b58ea377383d43b8205770d668601de1a568fc49b0421959",
+      "size_bytes": 498194
+    },
+    {
+      "path": "seed_7/episode_001/PatternLock_ep1_trace.jsonl",
+      "sha256": "323c66bc5e6fa9a8970fc7aea699c7a23850b41b1497f6803bdf0862852677c0",
+      "size_bytes": 20696
+    },
+    {
+      "path": "seed_7/episode_001/videos/PatternLock_ep1_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "37b27a7b56c18e276ebd4182655363bafd8334c640cce39cd5dc47c99de746cf",
+      "size_bytes": 555852
+    },
+    {
+      "path": "seed_7/episode_002/PatternLock_ep2_trace.jsonl",
+      "sha256": "590ee20a21f7e9c817b994aa7776b78090266a6f488bc3019fe7701af519320c",
+      "size_bytes": 26180
+    },
+    {
+      "path": "seed_7/episode_002/videos/PatternLock_ep2_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "f250171c7e7dde425bbc1e79075c8c1ae8145066ffa41b948e2bef536a5d926a",
+      "size_bytes": 727360
+    },
+    {
+      "path": "seed_7/episode_003/PatternLock_ep3_trace.jsonl",
+      "sha256": "8b4c1a5a82b45afd0ad66c6a3b94f49ea2bec4e03465cff9e0718cd56058ddbc",
+      "size_bytes": 44211
+    },
+    {
+      "path": "seed_7/episode_003/videos/PatternLock_ep3_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "54ab9f0b6f44cc1b545a1aeb1c928fe6cf54c0a7202f4bb16fc754da05bc1081",
+      "size_bytes": 1124820
+    },
+    {
+      "path": "seed_7/episode_004/PatternLock_ep4_trace.jsonl",
+      "sha256": "09a4bec6712aff833a027c90fe7edc33874c42a76d9d94a683f15def2734cfe0",
+      "size_bytes": 22453
+    },
+    {
+      "path": "seed_7/episode_004/videos/PatternLock_ep4_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "64d4e2e553db8cc9f6a6f104cd6dcfbaa7a18a4798d45eaf550a18cf3101082b",
+      "size_bytes": 563312
+    },
+    {
+      "path": "seed_7/episode_005/PatternLock_ep5_trace.jsonl",
+      "sha256": "3daf541952ece603451168c2abb3d17e2fcdeafa41ae783590b76008a436b9f4",
+      "size_bytes": 6276
+    },
+    {
+      "path": "seed_7/episode_005/videos/PatternLock_ep5_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "72791486b2034673cfd1b67cb748e25b3db87132f43bb173d283e3fdb029befb",
+      "size_bytes": 216206
+    },
+    {
+      "path": "seed_7/episode_006/PatternLock_ep6_trace.jsonl",
+      "sha256": "fc557243410eca61682f655c860b885eb3f28886629183ab976c55c6c2d8ca55",
+      "size_bytes": 33185
+    },
+    {
+      "path": "seed_7/episode_006/videos/PatternLock_ep6_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "7b2066391dfdf8303b638e647dff3a959f9bcd4978580c1ad503c8cb7363d8a4",
+      "size_bytes": 874260
+    },
+    {
+      "path": "seed_7/episode_007/PatternLock_ep7_trace.jsonl",
+      "sha256": "42e294ff69541c7e3d3be590192cf88ac81620293654e19460702ed9fe70c5fa",
+      "size_bytes": 18072
+    },
+    {
+      "path": "seed_7/episode_007/videos/PatternLock_ep7_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "567dc45c284c48f2905652daff2f03bb6bf2c75bb41be2a8dee88dfe5b430086",
+      "size_bytes": 510369
+    },
+    {
+      "path": "seed_7/episode_008/PatternLock_ep8_trace.jsonl",
+      "sha256": "5cc37de3123ea2df9568f1903c10f1ba9a4bdc15f45b371b863fe1e77f472884",
+      "size_bytes": 19605
+    },
+    {
+      "path": "seed_7/episode_008/videos/PatternLock_ep8_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "2eeb063062d067746b1e476ecdd1a074bd4e619e052162186dcf234e03fac209",
+      "size_bytes": 487964
+    },
+    {
+      "path": "seed_7/episode_009/PatternLock_ep9_trace.jsonl",
+      "sha256": "afcbcd75677070aa4b1dd28444e3df5f642d89f0d2ebe7c94a68408695e6ee8c",
+      "size_bytes": 16906
+    },
+    {
+      "path": "seed_7/episode_009/videos/PatternLock_ep9_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "cc7b8bfa1c3e19886a6116e01a9b5d0614ae60c7fa6ad1f67274c7446382c6e2",
+      "size_bytes": 466764
+    },
+    {
+      "path": "seed_7/episode_010/PatternLock_ep10_trace.jsonl",
+      "sha256": "debb5c248a693f66736b55dbd5e996a27764a1ae7b3bb8f14ceef19b5e1440e2",
+      "size_bytes": 18572
+    },
+    {
+      "path": "seed_7/episode_010/videos/PatternLock_ep10_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "3cfba1943a04bcb7d00a6589c180181e6496a7166b9058bd60bcc35a1aff2339",
+      "size_bytes": 487127
+    },
+    {
+      "path": "seed_7/episode_011/PatternLock_ep11_trace.jsonl",
+      "sha256": "c10971ea666ee9d2f06858c77309842b35a2c6f69a161af9306235d35592f215",
+      "size_bytes": 22429
+    },
+    {
+      "path": "seed_7/episode_011/videos/PatternLock_ep11_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "46270eddcb911edc198d3e47cb01e531022f972120e961b41263445a09835b04",
+      "size_bytes": 638972
+    },
+    {
+      "path": "seed_7/episode_012/PatternLock_ep12_trace.jsonl",
+      "sha256": "900e93082fa48a73cb6e427f0a97c2ad91d1d3184f943554df2fe6590a86352e",
+      "size_bytes": 20633
+    },
+    {
+      "path": "seed_7/episode_012/videos/PatternLock_ep12_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "bbc457d50a172fb2a99cf4c3c365f2b56f30d021d01ec01682bb3edf4dcdb4bf",
+      "size_bytes": 550387
+    },
+    {
+      "path": "seed_7/episode_013/PatternLock_ep13_trace.jsonl",
+      "sha256": "0c89068ee6a315214de61c460c683c2b90ff57d5875316e3774f0c81a297e117",
+      "size_bytes": 19531
+    },
+    {
+      "path": "seed_7/episode_013/videos/PatternLock_ep13_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "2927586f3eb3f5bc9ea26bca4f16c8dae5064bf7d1cb151696aceaabd1fd875d",
+      "size_bytes": 561386
+    },
+    {
+      "path": "seed_7/episode_014/PatternLock_ep14_trace.jsonl",
+      "sha256": "639ada9ee36b7339ec9c6ff25daf89f0a49f7dda8777ec829d0f7621fb7a6fa1",
+      "size_bytes": 17905
+    },
+    {
+      "path": "seed_7/episode_014/videos/PatternLock_ep14_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "c89a45f9a0690bd512ffb5fa89afb499f04a67bd1b9fc68b49b7187b0729c25e",
+      "size_bytes": 470049
+    },
+    {
+      "path": "seed_7/episode_015/PatternLock_ep15_trace.jsonl",
+      "sha256": "c6f580ece9345e2a1aa1252b9523ca51daa39f0e0ebf5c065f08c36bf8d67183",
+      "size_bytes": 57502
+    },
+    {
+      "path": "seed_7/episode_015/videos/PatternLock_ep15_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "9d109ebea1b2c41cfad65e8ca98725f5f8b467028371b5f7c4cf1b78320a128b",
+      "size_bytes": 1560509
+    },
+    {
+      "path": "seed_7/episode_016/PatternLock_ep16_trace.jsonl",
+      "sha256": "3d53e7b96f44b5b2d235683bb1c80d1e322224f735e7a61283391eb682716170",
+      "size_bytes": 24624
+    },
+    {
+      "path": "seed_7/episode_016/videos/PatternLock_ep16_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "b12bb8db156171e847b162251d929ce97a95ff5fa4876a987f09f6a4ba18ac13",
+      "size_bytes": 619414
+    },
+    {
+      "path": "seed_7/episode_017/PatternLock_ep17_trace.jsonl",
+      "sha256": "10e3e4a5ed001c4fea92da1dc04502823dfe43e8666862e8cccee0b9006966a0",
+      "size_bytes": 14000
+    },
+    {
+      "path": "seed_7/episode_017/videos/PatternLock_ep17_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "5d32fa9e4b9362ef3f7c85752170de0eb28c7ac361018b25659590d56eb313c6",
+      "size_bytes": 391057
+    },
+    {
+      "path": "seed_7/episode_018/PatternLock_ep18_trace.jsonl",
+      "sha256": "ad43302e3d08a31c1bbe9e53a0d2a14846cbb0c3cd6278f4f1da1e6aef81afb7",
+      "size_bytes": 13237
+    },
+    {
+      "path": "seed_7/episode_018/videos/PatternLock_ep18_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "d2fd35bd67be5c9527827137470c74eb079e94f048ae201ebe130428af94acf4",
+      "size_bytes": 348718
+    },
+    {
+      "path": "seed_7/episode_019/PatternLock_ep19_trace.jsonl",
+      "sha256": "655c2bfc1e49bf6717b2928f6d5b88a73952c63ea32b2ec001ea7a7a343ab845",
+      "size_bytes": 47418
+    },
+    {
+      "path": "seed_7/episode_019/videos/PatternLock_ep19_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "7f97dbf351627971730e90183fda9b9f07db161bfdd64dd6ec8d3ac7df60654b",
+      "size_bytes": 1188281
+    },
+    {
+      "path": "seed_7/episode_020/PatternLock_ep20_trace.jsonl",
+      "sha256": "86946efea48c554eaff07c36830609a7195931dd340bb9141abda6aa3456fe57",
+      "size_bytes": 4590
+    },
+    {
+      "path": "seed_7/episode_020/videos/PatternLock_ep20_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "cd9735ef8b940cecc83e7f9a5973bec69d5713d99962514887e35834e1b8cb54",
+      "size_bytes": 159083
+    },
+    {
+      "path": "seed_7/episode_021/PatternLock_ep21_trace.jsonl",
+      "sha256": "e3dd9ae761ece9ccfa1ac744fdc61fb964e308b6f585278bab88032e6f5bb422",
+      "size_bytes": 21440
+    },
+    {
+      "path": "seed_7/episode_021/videos/PatternLock_ep21_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "78abeea1f5a42d53b4ce6b067d1643b6ca96c4abbbea3499df5286ff6e090f2f",
+      "size_bytes": 557573
+    },
+    {
+      "path": "seed_7/episode_022/PatternLock_ep22_trace.jsonl",
+      "sha256": "f75a0a0d2b9771dde63522381c57bbb993806f797f9425b1ed0d556e7561e34f",
+      "size_bytes": 33721
+    },
+    {
+      "path": "seed_7/episode_022/videos/PatternLock_ep22_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "ef27cdb30ccd0bdbff3311ddad9cebe40cad1a075434f29b38a83a8481777244",
+      "size_bytes": 895443
+    },
+    {
+      "path": "seed_7/episode_023/PatternLock_ep23_trace.jsonl",
+      "sha256": "9b448192da28c519f9b5e795cf77d9fda2cc79d2532bdd5164f1f871cbaccde4",
+      "size_bytes": 95179
+    },
+    {
+      "path": "seed_7/episode_023/videos/PatternLock_ep23_fail_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "c6b03b0eb44b4e5eb92c425d5c2f9d09e1e2721114f664bd0b68b86868c91d2d",
+      "size_bytes": 1824553
+    },
+    {
+      "path": "seed_7/episode_024/PatternLock_ep24_trace.jsonl",
+      "sha256": "c55358b1ad8e1c1d3463e927bf774e87ae96e3757b441287076b5edf00ae5fc6",
+      "size_bytes": 16074
+    },
+    {
+      "path": "seed_7/episode_024/videos/PatternLock_ep24_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "222c6cde8c2488ed49c2f038e0d03faaebc3ddb1f3ca9aff27599ad4b39c5804",
+      "size_bytes": 405153
+    },
+    {
+      "path": "seed_7/episode_025/PatternLock_ep25_trace.jsonl",
+      "sha256": "128a3d35ba743b4b00a4cb0ec4eb734d5f8265bb32192c86bdee335d359f9965",
+      "size_bytes": 3706
+    },
+    {
+      "path": "seed_7/episode_025/videos/PatternLock_ep25_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "98c2e2a4ef4cd9035f55d411372829b051c73eadba38dfb5585f6550b9c8aaed",
+      "size_bytes": 141155
+    },
+    {
+      "path": "seed_7/episode_026/PatternLock_ep26_trace.jsonl",
+      "sha256": "cf6a06759d13a9243c4ed775ae03526b840f5cc6b35f13b4650c441c76da8b6d",
+      "size_bytes": 21248
+    },
+    {
+      "path": "seed_7/episode_026/videos/PatternLock_ep26_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "26c26c3ebf12e9915b43609ce6ff0a2f0765112369ec0d56d06a914eb2d12d6b",
+      "size_bytes": 579464
+    },
+    {
+      "path": "seed_7/episode_027/PatternLock_ep27_trace.jsonl",
+      "sha256": "fc4c3ffd25dc9aa357991a4980bb59a27d4a177fb230c7fe94d4702a2301779f",
+      "size_bytes": 45070
+    },
+    {
+      "path": "seed_7/episode_027/videos/PatternLock_ep27_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "5f630029c4709ea8215a5431ce41baa1b13808bc59d1e09c2bd54f157dbad00d",
+      "size_bytes": 1263075
+    },
+    {
+      "path": "seed_7/episode_028/PatternLock_ep28_trace.jsonl",
+      "sha256": "3daf541952ece603451168c2abb3d17e2fcdeafa41ae783590b76008a436b9f4",
+      "size_bytes": 6276
+    },
+    {
+      "path": "seed_7/episode_028/videos/PatternLock_ep28_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "72791486b2034673cfd1b67cb748e25b3db87132f43bb173d283e3fdb029befb",
+      "size_bytes": 216206
+    },
+    {
+      "path": "seed_7/episode_029/PatternLock_ep29_trace.jsonl",
+      "sha256": "01a0795eca5f8821d5000e34db8b97d48ba19e2e4c52f769df112cdcd65a9db5",
+      "size_bytes": 6313
+    },
+    {
+      "path": "seed_7/episode_029/videos/PatternLock_ep29_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "3e29da43f197b1a0e7a88c8421b5a2d63f802015cc26e254f09835625e9a46a9",
+      "size_bytes": 177773
+    },
+    {
+      "path": "seed_7/episode_030/PatternLock_ep30_trace.jsonl",
+      "sha256": "61bdcc8f43a3efc6164b73c549292f3b3af1ffc3949444e6af9346fb798fead8",
+      "size_bytes": 12656
+    },
+    {
+      "path": "seed_7/episode_030/videos/PatternLock_ep30_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "9ba6e8e7f81a771f577226e28858057d246f8d72b3424ac6f42a9443df628184",
+      "size_bytes": 386493
+    },
+    {
+      "path": "seed_7/episode_031/PatternLock_ep31_trace.jsonl",
+      "sha256": "2317d1851b39c5da2566b586589d3cd60291998ff826b80b086baef3228ff15d",
+      "size_bytes": 30114
+    },
+    {
+      "path": "seed_7/episode_031/videos/PatternLock_ep31_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "47ffeec35bbe06c22b015684a7e896991f19f4a9de644078e2d8010adfe716e7",
+      "size_bytes": 780393
+    },
+    {
+      "path": "seed_7/episode_032/PatternLock_ep32_trace.jsonl",
+      "sha256": "b866663806fa799d1ec895a886e78badc91b9d8c3d7809d2bc3708f62bff94f8",
+      "size_bytes": 5470
+    },
+    {
+      "path": "seed_7/episode_032/videos/PatternLock_ep32_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "b0274980fcccf340f874d6081ba463c3ade2db3f2397137ea7958afd69e21521",
+      "size_bytes": 184700
+    },
+    {
+      "path": "seed_7/episode_033/PatternLock_ep33_trace.jsonl",
+      "sha256": "4dbae5b9ccc39d74b2490d6c3647c31576d10ececeb8329bede6049811c0a00b",
+      "size_bytes": 13869
+    },
+    {
+      "path": "seed_7/episode_033/videos/PatternLock_ep33_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "600e8b6a12923225c6910b71a99caf4e6ac2feaa5bde0eb428f5279561dc26dc",
+      "size_bytes": 353970
+    },
+    {
+      "path": "seed_7/episode_034/PatternLock_ep34_trace.jsonl",
+      "sha256": "56844863664dcf08264d6334a40888fafe6c6612566c671e26c0461d6db9c688",
+      "size_bytes": 20109
+    },
+    {
+      "path": "seed_7/episode_034/videos/PatternLock_ep34_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "4b4ed37dcc6d62c0d335aa3db5edc76c0758ef57f3cc85f09be24ea56ee4ef29",
+      "size_bytes": 537323
+    },
+    {
+      "path": "seed_7/episode_035/PatternLock_ep35_trace.jsonl",
+      "sha256": "718190fd4716fa6e203b26c6ab7d3b5aca316ac8bcda72f669a1fac202aca261",
+      "size_bytes": 54366
+    },
+    {
+      "path": "seed_7/episode_035/videos/PatternLock_ep35_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "2f4fc786d7527377b53b348ce848373db710aba08a61aa905a8b29978bb6ceb8",
+      "size_bytes": 1422379
+    },
+    {
+      "path": "seed_7/episode_036/PatternLock_ep36_trace.jsonl",
+      "sha256": "0cc5d2a107449b5a70fead040568dbcdaccdd9c9f056d79abc27a973f762c69c",
+      "size_bytes": 17842
+    },
+    {
+      "path": "seed_7/episode_036/videos/PatternLock_ep36_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "f9c0abc795570af388a34b243c1bd75694452a140ca16039729557d7b2952d7f",
+      "size_bytes": 481993
+    },
+    {
+      "path": "seed_7/episode_037/PatternLock_ep37_trace.jsonl",
+      "sha256": "13a6c223748696b42991832b2a58e2eba57cdc4086b1033d2abed26128db5956",
+      "size_bytes": 15626
+    },
+    {
+      "path": "seed_7/episode_037/videos/PatternLock_ep37_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "82c36eda6241d1e005553019f6479e2d96353932da1182d5b2bb7203bbf2b38a",
+      "size_bytes": 434991
+    },
+    {
+      "path": "seed_7/episode_038/PatternLock_ep38_trace.jsonl",
+      "sha256": "ce32c488761f362251e97f9a57696f60cdaa694073f64e168fa3cf294f1d32c2",
+      "size_bytes": 39260
+    },
+    {
+      "path": "seed_7/episode_038/videos/PatternLock_ep38_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "2d61267a90bb72808123c83d83675f23f0437299d5921787abaad7ed705c444a",
+      "size_bytes": 942442
+    },
+    {
+      "path": "seed_7/episode_039/PatternLock_ep39_trace.jsonl",
+      "sha256": "b1429fa6f3f9f4e35da5a69ea526471d0051490823afeade8e4a11e1cf7879e5",
+      "size_bytes": 30673
+    },
+    {
+      "path": "seed_7/episode_039/videos/PatternLock_ep39_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "81ea145a6da1ec715ef29de4913a37efb5575b2e46db075bebb9f9414fce9642",
+      "size_bytes": 896268
+    },
+    {
+      "path": "seed_7/episode_040/PatternLock_ep40_trace.jsonl",
+      "sha256": "00470405aae4b7c1dcf9f4b6ca3656ae01ad154e171829b7741ad3d3e3a27f86",
+      "size_bytes": 18305
+    },
+    {
+      "path": "seed_7/episode_040/videos/PatternLock_ep40_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "ddd6f45519be9ddb4dcaa8d47883e421fc62d7d1939e59fd29721a3ae66ddac1",
+      "size_bytes": 498289
+    },
+    {
+      "path": "seed_7/episode_041/PatternLock_ep41_trace.jsonl",
+      "sha256": "3d53e7b96f44b5b2d235683bb1c80d1e322224f735e7a61283391eb682716170",
+      "size_bytes": 24624
+    },
+    {
+      "path": "seed_7/episode_041/videos/PatternLock_ep41_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "b12bb8db156171e847b162251d929ce97a95ff5fa4876a987f09f6a4ba18ac13",
+      "size_bytes": 619414
+    },
+    {
+      "path": "seed_7/episode_042/PatternLock_ep42_trace.jsonl",
+      "sha256": "9f4b5a06bf5462d2de3f86466ecb37481aae76f2cd50ca4dc119b60919342252",
+      "size_bytes": 31352
+    },
+    {
+      "path": "seed_7/episode_042/videos/PatternLock_ep42_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "eb30354cd4bdd0159cef225fdbdaba7612a06d8121d31888e1d9fdbe29791841",
+      "size_bytes": 884162
+    },
+    {
+      "path": "seed_7/episode_043/PatternLock_ep43_trace.jsonl",
+      "sha256": "3260e16a356923b5fe0b5662613ed01412f17ac95fc1de22883245b8b6c34b1b",
+      "size_bytes": 25030
+    },
+    {
+      "path": "seed_7/episode_043/videos/PatternLock_ep43_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "f47d3a23ce4f89b2538fc00c83aee2762a6ff3344083779ace85f39d8dfa77da",
+      "size_bytes": 578910
+    },
+    {
+      "path": "seed_7/episode_044/PatternLock_ep44_trace.jsonl",
+      "sha256": "94b437722e413f81b25dc2cd52f3d80e75a2221deb6f184ab5c694fa37449fe5",
+      "size_bytes": 4775
+    },
+    {
+      "path": "seed_7/episode_044/videos/PatternLock_ep44_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "683be3d84b3fad3e0e7f038556353e3a87a30a41bb5f2c2adda7ecaf5b386cde",
+      "size_bytes": 165395
+    },
+    {
+      "path": "seed_7/episode_045/PatternLock_ep45_trace.jsonl",
+      "sha256": "555c50426c636dcf287d6803c338b5ce1c14cc8bc003d2f91c81d0a5431b8428",
+      "size_bytes": 21737
+    },
+    {
+      "path": "seed_7/episode_045/videos/PatternLock_ep45_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "c85fa734433efee0745bb89ff806d271036fdfc5bfbefaae4ae4f000998f0caa",
+      "size_bytes": 587818
+    },
+    {
+      "path": "seed_7/episode_046/PatternLock_ep46_trace.jsonl",
+      "sha256": "7593e7deceffaa57510606b4e0e95f0079030a8fcb02c98e1a2460d9e79f0d18",
+      "size_bytes": 26120
+    },
+    {
+      "path": "seed_7/episode_046/videos/PatternLock_ep46_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_medium.mp4",
+      "sha256": "54f0420dc399ede956945cf3a4e3256a5b80e0598e861a88d244446dbd9baaf5",
+      "size_bytes": 790011
+    },
+    {
+      "path": "seed_7/episode_047/PatternLock_ep47_trace.jsonl",
+      "sha256": "cc8030433a3377a1f99b0be2ce8f9d0eff5b733f4df3fda2c66e5301c9430ef0",
+      "size_bytes": 46542
+    },
+    {
+      "path": "seed_7/episode_047/videos/PatternLock_ep47_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_hard.mp4",
+      "sha256": "723e75de63cf49a240b110f57a858f272a889ad374ff969db1171c50ce34e15f",
+      "size_bytes": 1221755
+    },
+    {
+      "path": "seed_7/episode_048/PatternLock_ep48_trace.jsonl",
+      "sha256": "6179278bcccb828d83842e52a220f443967677f3ed9db39d981de67fd0528299",
+      "size_bytes": 4542
+    },
+    {
+      "path": "seed_7/episode_048/videos/PatternLock_ep48_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "e2b097c76ce92ce896313474aa34500420a1b79db0d38473711aebd2fd472c80",
+      "size_bytes": 163331
+    },
+    {
+      "path": "seed_7/episode_049/PatternLock_ep49_trace.jsonl",
+      "sha256": "0872ab6781489cdc96658e79e9faa45c77d5e20eca4bff6f86e38a3f85f9030a",
+      "size_bytes": 11498
+    },
+    {
+      "path": "seed_7/episode_049/videos/PatternLock_ep49_success_watch the video carefully, then use the stick attached to the robot to retrace the same pattern_easy.mp4",
+      "sha256": "7af5a1db9e46f58568e6d9a56af83aadd7fb1d3c435e50d45d6c3a38c968f6c4",
+      "size_bytes": 344239
+    }
+  ],
+  "kind_counts": {
+    "jsonl": 150,
+    "mp4": 150
+  },
+  "root": "artifacts/repro/local_gpu_container_rehearsal_v1/branches",
+  "schema_version": "rosclaw_memory.runtime_artifact_manifest.v1",
+  "status": "PASS",
+  "total_bytes": 96210462
+}

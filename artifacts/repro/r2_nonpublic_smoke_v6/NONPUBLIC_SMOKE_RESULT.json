@@ -1,0 +1,34 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_gpu_nonpublic_smoke.v1",
+  "status": "PASS",
+  "finished_at": "2026-08-25T11:15:19.898076+00:00",
+  "benchmark_task": "PatternLock",
+  "dataset": "train",
+  "episode": 0,
+  "public_test_episode_executed": false,
+  "policy_seed": 20260825,
+  "checkpoint": "runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+  "server_metadata_keys": [],
+  "initial_history_length": 49,
+  "action_shape": [
+    20,
+    8
+  ],
+  "first_action_finite": true,
+  "post_step_image_shape": [
+    256,
+    256,
+    3
+  ],
+  "post_step_wrist_image_shape": [
+    256,
+    256,
+    3
+  ],
+  "post_step_state_shape": [
+    8
+  ],
+  "post_step_stopped": false,
+  "post_step_status": "ongoing",
+  "scope": "infrastructure_only_no_scientific_score"
+}

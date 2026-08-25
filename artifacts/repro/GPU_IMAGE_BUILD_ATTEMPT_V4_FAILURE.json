@@ -1,0 +1,16 @@
+{
+  "schema_version": "rosclaw_memory.gpu_image_build_failure.v1",
+  "status": "TERMINAL_INFRASTRUCTURE_FAILURE",
+  "candidate_tag": "rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v4",
+  "image_emitted": false,
+  "public_branches_started": 0,
+  "failed_stage": "robomme client frozen lock installation",
+  "failed_distribution": "torch==2.9.1",
+  "failure_reason": "Network timeout while extracting the 858.1 MiB locked wheel.",
+  "observed_uv_http_timeout_seconds": 600,
+  "authorized_fix": "increase only the client build download timeout to 1800 seconds",
+  "package_versions_changed": false,
+  "source_or_algorithm_changed": false,
+  "external_clean_room_claimed": false,
+  "next_candidate": "rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v4a"
+}

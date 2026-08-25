@@ -1,0 +1,58 @@
+{
+  "schema_version": "rosclaw.robomme_memory_final_v1_official_test_validation.v1",
+  "protocol_id": "robomme_memory_final_v1_official_test_formal_v2",
+  "stage": "Stage50C4",
+  "validated_at": "2026-08-20T20:44:09.305065+08:00",
+  "status": "PASS_INDEPENDENT_OFFICIAL_TEST_REPLAY",
+  "passed": true,
+  "checks": {
+    "V0_CONTRACT_FREEZE_AUTHORITY_AND_ALL_BINDINGS_REPLAY": true,
+    "V1_SCHEDULE_COMMITMENT_AND_NATURAL_ARM_DESIGN_REPLAY": true,
+    "V2_ALL_150_CONTENT_ADDRESSED_BRANCHES_REPLAY": true,
+    "V3_TASK_PATCHPROOF_AND_SAFETY_REPLAY": true,
+    "V4_STATISTICS_AND_EPISODE_CLUSTER_BOOTSTRAP_REPLAY": true,
+    "V5_RESULT_SEAL_SCOPE_AND_ZERO_RETRY_REPLAY": true,
+    "V6_CLAIM_BOUNDARY_EXCLUDES_LEADERBOARD_CAUSAL_AND_PRISTINE_CLAIMS": true
+  },
+  "result_sha256": "84ccc7b838341b7935810de8bc576165bb22f814dbec9f142406bcf725e462e4",
+  "seal_sha256": "b17d7fdecf542b9705ab3acdb7395875788c0cf827c669a95c971028303d0c84",
+  "schedule_sha256": "b64f294f5a405716ae067956e0a605c4ccf53f5b4360ffbe05e1c442e52ff103",
+  "replayed_statistics": {
+    "denominator": 150,
+    "task_successes": 117,
+    "task_success_rate": 0.78,
+    "proven_successes": 117,
+    "proven_success_rate": 0.78,
+    "physical_harm_count": 0,
+    "safe_fail_closed_count": 3,
+    "physical_action_count": 49818,
+    "planner_call_count": 3489,
+    "post_terminal_action_count": 0,
+    "simulator_resets": 147,
+    "per_seed": {
+      "7": {
+        "denominator": 50,
+        "task_successes": 39,
+        "task_success_rate": 0.78
+      },
+      "42": {
+        "denominator": 50,
+        "task_successes": 39,
+        "task_success_rate": 0.78
+      },
+      "123": {
+        "denominator": 50,
+        "task_successes": 39,
+        "task_success_rate": 0.78
+      }
+    },
+    "episode_cluster_bootstrap": {
+      "replicates": 10000,
+      "seed": 2026082003,
+      "ci_lower": 0.66,
+      "ci_upper": 0.88
+    }
+  },
+  "new_simulator_resets": 0,
+  "new_physical_actions": 0
+}

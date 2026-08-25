@@ -1,0 +1,37 @@
+{
+  "schema_version": "rosclaw_memory.local_packaging_rehearsal.v1",
+  "status": "PASS",
+  "completed_at": "2026-08-24T15:37:34+08:00",
+  "host_scope": "same development host; fresh uv virtual environment",
+  "commands": [
+    "./repro/bootstrap.sh",
+    "./repro/run.sh patternlock --evidence-only",
+    "uv lock --check",
+    "python3 -m build"
+  ],
+  "checks": {
+    "fresh_virtual_environment": "PASS",
+    "editable_package_install": "PASS",
+    "independent_evidence_recomputation": "PASS",
+    "patternlock_result_byte_identity": "PASS",
+    "patternlock_validation_byte_identity": "PASS",
+    "dependency_lock_resolution": "PASS",
+    "wheel_build": "PASS",
+    "sdist_build": "PASS"
+  },
+  "artifacts": {
+    "wheel": {
+      "path": "dist/rosclaw_memory-0.1.0rc1-py3-none-any.whl",
+      "sha256": "166ab8c258c671c5222454fea1933929b069432d66e6571266bf174b0a857e0b"
+    },
+    "sdist": {
+      "path": "dist/rosclaw_memory-0.1.0rc1.tar.gz",
+      "sha256": "21e9574a37d98ee4f4a718a1c9211310d7b6e5cdf6c99eb35e0dca74b43e9619"
+    },
+    "replayed_result_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+    "replayed_validation_sha256": "224d94a3390f29fdff9e10b700b8d1b1de91c4568dc4decbb457223be22751ef",
+    "uv_lock_sha256": "d516984d3a45b4cd3f57ea36cb404e271cf59cee6aa7b847dbe4eeb75f4fcb6e"
+  },
+  "clean_room_status": "NOT_CLAIMED",
+  "claim_boundary": "This validates local packaging and deterministic evidence recomputation only. It is not an independent GPU rerun, independent operator reproduction, organizer validation, or clean-room PASS."
+}

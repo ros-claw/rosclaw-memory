@@ -122,6 +122,13 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.repro-venv/
+results/
+artifacts/build/patternlock_runtime_assets_*/
+artifacts/repro/images/*.tar
+artifacts/repro/images/*.partial
+artifacts/repro/local_gpu_container_rehearsal_v1/branches/
+artifacts/repro/handoff/*.bundle
 
 # PowerMem backup / local data
 data/
@@ -226,4 +233,3 @@ server_backup/
 apps/vscode-extension/node_modules/
 apps/vscode-extension/out/
 apps/vscode-extension/*.vsix
-

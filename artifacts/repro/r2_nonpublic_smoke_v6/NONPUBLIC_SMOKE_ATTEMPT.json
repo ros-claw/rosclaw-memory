@@ -1,0 +1,11 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_gpu_nonpublic_smoke_attempt.v1",
+  "status": "TERMINAL_PASS",
+  "started_at": "2026-08-25T11:14:44.117288+00:00",
+  "dataset": "train",
+  "episode": 0,
+  "public_test_episode_executed": false,
+  "retry_count": 0,
+  "finished_at": "2026-08-25T11:15:20.711190+00:00",
+  "result": "/repro-output/NONPUBLIC_SMOKE_RESULT.json"
+}

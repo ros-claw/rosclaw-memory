@@ -1,0 +1,8 @@
+{
+  "schema_version": "rosclaw_memory.external_validation_status.v1",
+  "status": "PREPARED_NOT_SENT",
+  "organizer_contact": null,
+  "submission_pr": null,
+  "organizer_response": null,
+  "claim_boundary": "No organizer submission or acceptance is claimed."
+}

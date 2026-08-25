@@ -1,0 +1,86 @@
+{
+  "schema_version": "rosclaw.selective_specialist_registry.v1",
+  "registry_id": "rosclaw_memory_closeout_selective_specialists_v1",
+  "status": "FROZEN_BEFORE_PATTERNLOCK_OFFICIAL_SPECIALIST_OUTCOMES",
+  "frozen_at": "2026-08-24T12:28:57.663405+08:00",
+  "principle": "RELEVANCE_NE_UTILITY_NE_AUTHORITY",
+  "default_decision": "BYPASS",
+  "test_outcomes_available_to_registry_selection": false,
+  "authority_implementation": {
+    "path": "rosclaw/src/rosclaw/memory/policy/authority.py",
+    "sha256": "0132d42722dcae2de623c393bd10241d4bff8d81bd0e499ddd9c472d895a1d27",
+    "class": "MemoryApplicabilityGateV1"
+  },
+  "specialists": [
+    {
+      "specialist_id": "structured_trajectory_patternlock_v12",
+      "provider_id": "structured_trajectory_provider_v1",
+      "policy_id": "rosclaw_patternlock_structured_trajectory_v12",
+      "task_ids": [
+        "PatternLock"
+      ],
+      "algorithm_sha256": "05d8e40ac8d5a27025f7538059e0800084ac2beb4b4f408ec52fd94c8f72d423",
+      "algorithm_bindings": {
+        "event_writer": {
+          "path": "rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+          "sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b"
+        },
+        "structured_compiler": {
+          "path": "rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+          "sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf"
+        },
+        "preflight_engine_v11": {
+          "path": "scripts/memory_research/prepare_structured_trajectory_patternlock_blind_replication_v11.py",
+          "sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0"
+        },
+        "runner_engine_v11": {
+          "path": "scripts/memory_research/run_structured_trajectory_patternlock_blind_replication_v11.py",
+          "sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b"
+        },
+        "public_camera_source": {
+          "path": "robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+          "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+        }
+      },
+      "authority_boundaries": [
+        "episode_start"
+      ],
+      "min_relevance": 1.0,
+      "min_paired_episodes": 20,
+      "max_harm_rate": 0.05,
+      "fail_closed_on_invalid": false,
+      "qualified": true,
+      "qualification_failures": [],
+      "evidence": {
+        "evidence_id": "structured_trajectory_patternlock_hard_confirmation_v12",
+        "source_split": "generated_holdout",
+        "paired_episode_count": 24,
+        "specialist_successes": 18,
+        "control_successes": 0,
+        "rescues": 18,
+        "harms": 0,
+        "harm_rate": 0.0,
+        "net_rescues": 18,
+        "gate_passed": true,
+        "selected_before_outcomes": true,
+        "test_outcomes_used_for_selection": false,
+        "evidence_refs": [
+          "sha256:b06887c6029efd2e4633602567947984721d675c0510f9fb7c7ea539190523c4",
+          "sha256:246fa05c3014b36d850643887ac4b6c9bab56b19ff0c9cb6d596f4ffd72fdf3e",
+          "sha256:4cdffb2ee63c00442153e0001d3bb6fbfaf5ef73547e93a6e0b77780f32de466"
+        ]
+      }
+    }
+  ],
+  "base_policy_mapping": {
+    "path": "configs/robomme/task_majority_v1_frozen.json",
+    "sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044"
+  },
+  "hybrid_v2_terminal_decision": {
+    "path": "reports/memory_research/HYBRID_GROUNDED_SMOKE_V2_COMPLETION.SEAL.json",
+    "sha256": "4cade0ebbcccaa87c09ff2b5dadc3518bb11e2265750ee23a4ba517725834838",
+    "decision": "STOP_HYBRID_AFTER_SMOKE"
+  },
+  "claim_boundary": "This registry freezes one evidence-qualified PatternLock specialist and BYPASS for all other tasks. It does not authorize post-hoc task selection, dynamic test-outcome routing, leaderboard claims, or the retired always-on Hybrid V2 path.",
+  "registry_sha256": "004772e532d07d7a42a5f623c2bea1f1df7d6b807d1de5afd4620568eba936a7"
+}

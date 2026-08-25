@@ -1,0 +1,96 @@
+{
+  "schema_version": "rosclaw_memory.local_container_rehearsal.v1",
+  "status": "PASS_WITH_EXTERNAL_CLEAN_ROOM_NOT_CLAIMED",
+  "completed_at": "2026-08-24T17:17:38+08:00",
+  "host_scope": "same development host; local Docker daemon; CPU evidence replay only",
+  "canonical_build": {
+    "dockerfile": "repro/Dockerfile",
+    "base": "python:3.10.12-slim-bookworm",
+    "status": "BLOCKED_BASE_IMAGE_REGISTRY_TIMEOUT",
+    "failure_stage": "base-image manifest resolution before any project layer",
+    "error_summary": "Docker Hub registry connection timed out over the daemon network path; the canonical base was not locally cached.",
+    "project_failure": false
+  },
+  "local_offline_fallback": {
+    "dockerfile": "repro/Dockerfile.local-offline",
+    "status": "PASS",
+    "build_network": "none",
+    "no_cache": true,
+    "base_image": "osrf/ros:humble-desktop",
+    "base_image_id": "sha256:3aef6022c06792468223fd8d5693af839db637603b1628f6c103d41e0663e4f3",
+    "base_repo_digest": null,
+    "image": "rosclaw-memory:0.1.0rc1-local-offline",
+    "image_id": "sha256:0694d5c822b5d6cb575e4db6c12a1d4780b3a948c8b8b2dc893a5e410d470f84",
+    "image_created_at": "2026-08-24T17:07:37.475596878+08:00",
+    "image_size_bytes": 3488836934,
+    "python": "3.10.12",
+    "numpy": "1.21.5"
+  },
+  "runtime_isolation": {
+    "network": "none (loopback interface only)",
+    "root_filesystem": "read-only",
+    "tmpfs": "/tmp, noexec,nosuid,64 MiB",
+    "uid_gid": "65534:65534",
+    "capabilities": "all dropped; CapEff=0000000000000000",
+    "no_new_privileges": true,
+    "pids_limit": 128,
+    "status": "PASS"
+  },
+  "portability_defect_and_fix": {
+    "initial_image_id": "sha256:f78579ef82bad1c044f249a45161b805782d22c4a23ff6a055964215dd96482a",
+    "observed_failure": "PermissionError when the non-root audit process opened owner-only frozen evidence files",
+    "root_cause": "the build copied locally readable evidence without normalizing read permissions for the runtime UID",
+    "fix": "both audit Dockerfiles now run chmod -R a+rX /opt/rosclaw-memory before switching to UID/GID 65534",
+    "evidence_content_changed": false,
+    "final_retest": "PASS"
+  },
+  "evidence_audit": {
+    "status": "PASS",
+    "manifest_files_checked": 30,
+    "formal_portfolio": "1225/2400 vs 1079/2400; paired delta 0.06083333333333333; cluster-bootstrap 95% CI [0.032916666666666664, 0.08917708333333318]",
+    "patternlock_generated_hard": "18/24 correct vs 0/24 reversed and 0/24 wrong-session",
+    "patternlock_public_test": "140/150 branches; 46/50 episode-majority; 0 technical errors; 0 forbidden access; 0 retry/replacement/backfill",
+    "videounmask": "138/180 val correct-memory vs 0/180 no-memory; 117/150 public test",
+    "generic_hybrid": "9/30 control vs 5/30 rerank and 5/30 fallback",
+    "selective_full16": "1283/2400 exact composition; PROJECTION_ONLY"
+  },
+  "gpu_execution_readiness": {
+    "status": "BLOCKED_MISSING_CHECKPOINT_AND_FROZEN_GPU_IMAGE",
+    "host_gpus": "4 x NVIDIA RTX A6000, 49140 MiB each, driver 595.71.05",
+    "nvidia_container_runtime": "PASS",
+    "hardened_container_gpu_passthrough": "PASS; all four GPUs visible with network disabled, read-only root, dropped capabilities and NoNewPrivs",
+    "frozen_execution_environment": "Ubuntu 22.04, Python 3.10.12, NumPy 2.2.6, Torch 2.12.1, CUDA build 13.0",
+    "full_gpu_container_image": "MISSING",
+    "existing_rosclaw_darwin_image": {
+      "image_id": "sha256:8f11018d0cb4aec2db200db8213170df88762da460991015d3274d48f90a8595",
+      "status": "NOT_SUITABLE",
+      "reason": "Ubuntu 24.04, Python 3.12.3, and no Torch/JAX/NumPy; it does not match the frozen execution environment"
+    },
+    "frozen_launcher": "PASS; /code/rosclaw/rosclaw_memory/scripts/memory_research/launch_patternlock_official_test_selective_v1r1.sh",
+    "checkpoint_expected_files": 19,
+    "checkpoint_expected_bytes": 11549674596,
+    "checkpoint_tree_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+    "checkpoint_verification": "FAIL; all 19 required files absent from the configured/default location and no matching checkpoint found under /code/rosclaw",
+    "execute_gate": "FAIL_CLOSED; ROSCLAW_PATTERNLOCK_CHECKPOINT is unset",
+    "implication": "The local hardware can host the external Docker/GPU procedure, but the frozen full GPU image must be built and the exact 10.756 GiB checkpoint tree supplied and verified first; no 150-branch execution was started."
+  },
+  "file_sha256": {
+    ".dockerignore": "cb3d17ca906b5c3375de7d5a5ad4ce6148d612ef746d0de232c0e29758413efe",
+    "repro/Dockerfile": "85ed93cbfd9754cca5d92fa393f69c19a195b7ee78cd37ec1c3156421ef0c194",
+    "repro/Dockerfile.local-offline": "41d37db3c1af07be02db53b843b9c519334e3f42866c523d08fa2e279b071c3b",
+    "repro/docker-compose.yml": "e4a4681f7ec82e069b9049010e8da97b75d37fcf15b7de8c2b919ce856985e91"
+  },
+  "commands": {
+    "local_build": "docker build --network none --no-cache --pull=false -f repro/Dockerfile.local-offline -t rosclaw-memory:0.1.0rc1-local-offline .",
+    "local_run": "docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=64m --cap-drop ALL --security-opt no-new-privileges:true --pids-limit 128 rosclaw-memory:0.1.0rc1-local-offline"
+  },
+  "clean_room_status": "NOT_CLAIMED",
+  "external_clean_room_gaps": [
+    "same physical host and same operator",
+    "local pre-existing base image cache",
+    "no full GPU simulator image matching the frozen Ubuntu/Python/NumPy/Torch/CUDA environment",
+    "exact 10.756 GiB checkpoint tree is currently absent, so only CPU evidence replay—not a fresh 150-branch GPU simulator execution—was possible",
+    "no independent signature or populated external certificate fields"
+  ],
+  "claim_boundary": "This proves that the frozen release evidence is readable and independently recomputable inside a hardened same-host container. It is not an external clean-room reproduction, a fresh GPU simulator rerun, organizer validation, or an official leaderboard result."
+}

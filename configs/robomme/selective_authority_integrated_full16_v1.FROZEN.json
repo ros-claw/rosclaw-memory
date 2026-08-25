@@ -1,0 +1,49 @@
+{
+  "schema_version": "rosclaw_memory.selective_authority_integrated_full16_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "frozen_at": "2026-08-24T15:24:52+08:00",
+  "status": "FROZEN_BEFORE_INTEGRATED_OUTCOMES",
+  "test_outcomes_available_to_system_selection": false,
+  "bindings": {
+    "protocol": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.json",
+      "sha256": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254"
+    },
+    "authority_registry": {
+      "path": "release/evidence-v1/selective_specialist_registry_v1.FROZEN.json",
+      "sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48"
+    },
+    "task_majority_mapping": {
+      "path": "configs/robomme/task_majority_v1_frozen.json",
+      "sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044"
+    },
+    "single_system_runner": {
+      "path": "src/rosclaw_memory/integrations/robomme/integrated_runner.py",
+      "sha256": "f3343c43862a17428218ef43982abb696e179f7fb20b45a7d1986e8f21fa18aa"
+    },
+    "formal_baseline_seal": {
+      "path": "release/evidence-v1/PRECOMMIT_FULL16_V1_BASELINES.SEALED.json",
+      "sha256": "896e3b1cdd6d86b06818044a924b559e4140313f4150ee5b04cf46c446b798b5"
+    },
+    "patternlock_public_result": {
+      "path": "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+      "sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0"
+    },
+    "model_manifest": {
+      "path": "assets/model_manifest.json",
+      "sha256": "f320dc9786c87056d2ef3c0823b5fe796aa0f3c1513506ff3b8cff17cde966a2"
+    },
+    "migration_map_at_freeze": {
+      "path": "MIGRATION_MAP.json",
+      "sha256": "f520a4e9814954fae65455714b235395f5e4cda1efacead1232be7387db7dd75"
+    },
+    "evidence_audit_at_freeze": {
+      "path": "artifacts/evidence/audit_all.json",
+      "sha256": "b831b51c9214de170d3952d69c1d0b8d976673f90af04dbde00740fd216742e0"
+    }
+  },
+  "second_layer_execution_freeze_required": true,
+  "execution_freeze_path": "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json",
+  "launch_authorized": false,
+  "claim_boundary": "This file freezes the scientific protocol, registry, mapping, and common runner. It does not certify a concrete RoboMME provider bridge, launch authorization, or an integrated result."
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_gpu_nonpublic_smoke_attempt.v1",
+  "status": "TERMINAL_INFRASTRUCTURE_FAILURE",
+  "started_at": "2026-08-25T10:54:33.379974+00:00",
+  "dataset": "train",
+  "episode": 0,
+  "public_test_episode_executed": false,
+  "retry_count": 0,
+  "finished_at": "2026-08-25T10:54:47.386584+00:00",
+  "failure_type": "RuntimeError",
+  "failure_message": "policy server exited before readiness with code 1"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "rosclaw.structured_trajectory_patternlock_hard_confirmation_freeze.v12",
+  "protocol_id": "structured_trajectory_patternlock_hard_confirmation_v12",
+  "status": "FROZEN_BEFORE_SELECTED_SOURCE_PIXELS_OR_POLICY_OUTCOMES",
+  "frozen_at": "2026-08-22T09:41:36.024876+08:00",
+  "protocol_path": "configs/robomme/structured_trajectory_patternlock_hard_confirmation_v12.json",
+  "protocol_sha256": "5bac7a48c4452c67b391b679897d527bf83a49447aafa9ff03709982922d832f",
+  "bindings": {
+    "cohort_contract": {
+      "path": "configs/robomme/patternlock_hard_confirmation_cohort_v12.json",
+      "sha256": "2d134987ef1a2aaf050180d87b0ac825db50b80807399bded9ecb6104ce117ff"
+    },
+    "cohort_freeze": {
+      "path": "configs/robomme/patternlock_hard_confirmation_cohort_v12.FROZEN.json",
+      "sha256": "7ae7084b43bb54e9d75d6e5b6cc30930652bec0e9a2da5601d96a77380f8f580"
+    },
+    "cohort_result": {
+      "path": "reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12.json",
+      "sha256": "fb7ba1b315d77ce6908cb7bb0799b9470941ef948d9c2e1f7b96518d4a63a800"
+    },
+    "cohort_validation": {
+      "path": "reports/memory_research/PATTERNLOCK_HARD_CONFIRMATION_COHORT_V12_VALIDATION.json",
+      "sha256": "183c716446a1fd91ba288f9d590718b1d24de5b74245da19016a99b6726a08c8"
+    },
+    "seed_exposure_ledger": {
+      "path": "reports/memory_research/PATTERNLOCK_SEED_EXPOSURE_LEDGER_V12.json",
+      "sha256": "fc77bfe8889331dd9b6319a794c52b9924ff91eac05e21b343c3bdf5213ed3fe"
+    },
+    "v11_protocol": {
+      "path": "configs/robomme/structured_trajectory_patternlock_blind_replication_v11.json",
+      "sha256": "decc242eb93a1e4b1fa1f5789ea4fe2866330e07b9a94b0dc35669101633383c"
+    },
+    "v11_result": {
+      "path": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11.json",
+      "sha256": "c39da8ec82599b67ab8460e32327f7bc09af679eb52e72dfabc0db6579c9730c"
+    },
+    "v11_validation": {
+      "path": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_BLIND_REPLICATION_V11_VALIDATION.json",
+      "sha256": "3871697db9cc9cafd4280b94f4b9fd790fcf73436e5dcb36c698a4f1d12e8604"
+    },
+    "event_writer": {
+      "path": "rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+      "sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b"
+    },
+    "structured_compiler": {
+      "path": "rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+      "sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf"
+    },
+    "public_camera_source": {
+      "path": "robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+      "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+    },
+    "freeze_builder": {
+      "path": "scripts/memory_research/freeze_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "sha256": "ebc89daeee60e81a85ed9b42702d52af4ca6388c2e2218b9a3bbbb9380bdcff9"
+    },
+    "preflight_adapter": {
+      "path": "scripts/memory_research/prepare_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "sha256": "32298f11f88e614d92515ac0ad6d813144e3f122f3d05963c9ecc5f974cf08b3"
+    },
+    "preflight_engine_v11": {
+      "path": "scripts/memory_research/prepare_structured_trajectory_patternlock_blind_replication_v11.py",
+      "sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0"
+    },
+    "runner_adapter": {
+      "path": "scripts/memory_research/run_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "sha256": "e862e4a6570e262151104e3b57f77e7f52b883d0dba04554dcc7afa86318e698"
+    },
+    "runner_engine_v11": {
+      "path": "scripts/memory_research/run_structured_trajectory_patternlock_blind_replication_v11.py",
+      "sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b"
+    },
+    "launcher": {
+      "path": "scripts/memory_research/launch_structured_trajectory_patternlock_hard_confirmation_v12.sh",
+      "sha256": "a7928cdfd4540e9617646ff30198387377a94871752084acbfa2baff0b33e373"
+    },
+    "validator_adapter": {
+      "path": "scripts/memory_research/validate_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "sha256": "4cba35b1b6d872765cd67e21a623121ed6082f89c52aca03d91632150e3c4639"
+    },
+    "validator_engine_v11": {
+      "path": "scripts/memory_research/validate_structured_trajectory_patternlock_blind_replication_v11.py",
+      "sha256": "630af8fef2a5dea0afd1678bc46bbde0c09244c91fe9ea2d023856cf568591ff"
+    },
+    "metrics_test": {
+      "path": "rosclaw/tests/memory_research/test_structured_trajectory_patternlock_hard_confirmation_v12_metrics.py",
+      "sha256": "c0ac00d271b9b778ffb9b59ef0da0edab2b335edbe8c20c8733a16bb0f1dc7b7"
+    },
+    "cohort_module": {
+      "path": "rosclaw/src/rosclaw/memory_research/content/patternlock_hard_confirmation_cohort_v12.py",
+      "sha256": "fd60408b79bb0387185d52f724b03cb3c8635578c91e77b989ff3cce5c749a85"
+    },
+    "metadata_runtime": {
+      "path": "rosclaw/src/rosclaw/memory_research/content/patternlock_hard_runtime_bound_v12.py",
+      "sha256": "31c6d041877251c97d520bc342e75e9402c9137c25918f2bfb8fb755ebd2ae57"
+    }
+  },
+  "selected_source_resets_before_freeze": 0,
+  "selected_source_pixels_before_freeze": 0,
+  "selected_policy_actions_before_freeze": 0,
+  "exact_v11_policy_outcomes_before_freeze": 0,
+  "exact_v12_policy_outcomes_before_freeze": 0,
+  "scheduled_branch_count": 72,
+  "post_v10_algorithm_or_threshold_changes": 0,
+  "post_v11_algorithm_or_threshold_changes": 0,
+  "retry_replacement_backfill_authorized": false,
+  "source_or_compiler_collision_exclusion_authorized": false,
+  "official_test_access_before_freeze": 0,
+  "whole_benchmark_leaderboard_claim_authorized": false
+}

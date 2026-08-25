@@ -1,0 +1,13 @@
+{
+  "baseline_path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PRECOMMIT_FULL16_V1_BASELINES.json",
+  "baseline_sha256": "0eca0337c3e0b268841c9aa95dd1d4641223dd498e6670d4dc750b23630a2d0e",
+  "execution_authorized": false,
+  "formal_audit_sha256": "d05d23189ac45d681c2c80ab47cb71cfc84bab0354573befc84de0ad6ee5f59d",
+  "rows": 2400,
+  "rows_sha256": "e1bec3970373e13baa271d4dd8fe45e9c2c406ddb8a209c0d177f96dd339893b",
+  "schema_version": "rosclaw.precommit_full16_baseline_seal_pointer.v1",
+  "semantic_protocol_sha256": "9dc052482aa5cd3dc88a4b69a4d8b4a0702e93786d3f26d89f3d5133a3247dee",
+  "status": "sealed",
+  "trace_evidence_rows": 7200,
+  "trace_evidence_sha256": "c6a6b90f0970e051292ab9d62443cef241f512da3fcae4286f4caed89a051b64"
+}

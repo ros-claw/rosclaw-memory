@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use ROSClaw-Memory, cite this software release and its evidence manifest."
+title: "ROSClaw-Memory: Evidence-Grounded Selective Memory for Physical AI"
+type: software
+version: 0.1.0-rc1
+date-released: 2026-08-24
+license: Apache-2.0
+repository-code: "https://github.com/ros-claw/rosclaw-memory"
+authors:
+  - name: "ROSClaw-Memory Contributors"
+keywords:
+  - embodied memory
+  - robotics
+  - selective authority
+  - RoboMME

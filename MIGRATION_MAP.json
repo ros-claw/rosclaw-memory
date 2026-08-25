@@ -1,0 +1,233 @@
+{
+  "schema_version": "rosclaw_memory.migration_map.v1",
+  "status": "PASS",
+  "exact_copy_entry_count": 31,
+  "errors": [],
+  "entries": {
+    "rosclaw/src/rosclaw/memory/policy/authority.py": {
+      "original_sha256": "0132d42722dcae2de623c393bd10241d4bff8d81bd0e499ddd9c472d895a1d27",
+      "release_path": "repro/frozen_source/rosclaw/src/rosclaw/memory/policy/authority.py",
+      "release_sha256": "0132d42722dcae2de623c393bd10241d4bff8d81bd0e499ddd9c472d895a1d27",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/src/rosclaw/memory/policy/branch_replay.py": {
+      "original_sha256": "f4088f805f7c25f52ab03bc226b8f51a0789719d936a17e078bca133752d8658",
+      "release_path": "repro/frozen_source/rosclaw/src/rosclaw/memory/policy/branch_replay.py",
+      "release_sha256": "f4088f805f7c25f52ab03bc226b8f51a0789719d936a17e078bca133752d8658",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/src/rosclaw/memory_research/content/robomme_multitask_source_runtime_bound_v1.py": {
+      "original_sha256": "781a18a869bccaf53d62c9b3f40e54fda414a1f680a6f144a8f050eb627c9c7f",
+      "release_path": "repro/frozen_source/rosclaw/src/rosclaw/memory_research/content/robomme_multitask_source_runtime_bound_v1.py",
+      "release_sha256": "781a18a869bccaf53d62c9b3f40e54fda414a1f680a6f144a8f050eb627c9c7f",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py": {
+      "original_sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b",
+      "release_path": "repro/frozen_source/rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+      "release_sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py": {
+      "original_sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf",
+      "release_path": "repro/frozen_source/rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+      "release_sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/tests/memory_research/test_patternlock_official_test_selective_v1.py": {
+      "original_sha256": "57018e0074295684d9c6572349874a0a55cc67cb1d40c5a765d8ae3bc99f7934",
+      "release_path": "repro/frozen_source/rosclaw/tests/memory_research/test_patternlock_official_test_selective_v1.py",
+      "release_sha256": "57018e0074295684d9c6572349874a0a55cc67cb1d40c5a765d8ae3bc99f7934",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/tests/memory_research/test_patternlock_official_test_selective_v1r1.py": {
+      "original_sha256": "72219f4ed85673bbf457073fe3c3ee233edbeca6c2556f4d5e244ad01fb305ee",
+      "release_path": "repro/frozen_source/rosclaw/tests/memory_research/test_patternlock_official_test_selective_v1r1.py",
+      "release_sha256": "72219f4ed85673bbf457073fe3c3ee233edbeca6c2556f4d5e244ad01fb305ee",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/tests/memory_research/test_structured_trajectory_patternlock_hard_confirmation_v12_metrics.py": {
+      "original_sha256": "c0ac00d271b9b778ffb9b59ef0da0edab2b335edbe8c20c8733a16bb0f1dc7b7",
+      "release_path": "repro/frozen_source/rosclaw/tests/memory_research/test_structured_trajectory_patternlock_hard_confirmation_v12_metrics.py",
+      "release_sha256": "c0ac00d271b9b778ffb9b59ef0da0edab2b335edbe8c20c8733a16bb0f1dc7b7",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/freeze_patternlock_official_test_selective_v1.py": {
+      "original_sha256": "389020ab5159c589ef510f4a972b218969fd35afcb9a9bb97ef04e2e1def6859",
+      "release_path": "repro/frozen_source/scripts/memory_research/freeze_patternlock_official_test_selective_v1.py",
+      "release_sha256": "389020ab5159c589ef510f4a972b218969fd35afcb9a9bb97ef04e2e1def6859",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/freeze_patternlock_official_test_selective_v1r1.py": {
+      "original_sha256": "c01d612e4764181a708e88861adcfc516b643bfb0468f6b16daa022c7ad72619",
+      "release_path": "repro/frozen_source/scripts/memory_research/freeze_patternlock_official_test_selective_v1r1.py",
+      "release_sha256": "c01d612e4764181a708e88861adcfc516b643bfb0468f6b16daa022c7ad72619",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/freeze_selective_specialist_registry_v1.py": {
+      "original_sha256": "d11a787061e830eba545073196d721e8ad41a39a214996220cfd803a9894e73d",
+      "release_path": "repro/frozen_source/scripts/memory_research/freeze_selective_specialist_registry_v1.py",
+      "release_sha256": "d11a787061e830eba545073196d721e8ad41a39a214996220cfd803a9894e73d",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/launch_patternlock_official_test_selective_v1.sh": {
+      "original_sha256": "7f5440dad365663ba35d5f5f688d62f910f2a38e2699428d075bc16c7bbfb641",
+      "release_path": "repro/frozen_source/scripts/memory_research/launch_patternlock_official_test_selective_v1.sh",
+      "release_sha256": "7f5440dad365663ba35d5f5f688d62f910f2a38e2699428d075bc16c7bbfb641",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/launch_patternlock_official_test_selective_v1r1.sh": {
+      "original_sha256": "7e2160f1288bfae1182f9e5f325b4520c6b2b413ba661c380725dd7681534639",
+      "release_path": "repro/frozen_source/scripts/memory_research/launch_patternlock_official_test_selective_v1r1.sh",
+      "release_sha256": "7e2160f1288bfae1182f9e5f325b4520c6b2b413ba661c380725dd7681534639",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/patternlock_official_test_selective_v1_contract.py": {
+      "original_sha256": "48f79e35b8bc397c1e0dd2682bc1fed6f1de82c94ac61646459fb75b20e1b04e",
+      "release_path": "repro/frozen_source/scripts/memory_research/patternlock_official_test_selective_v1_contract.py",
+      "release_sha256": "48f79e35b8bc397c1e0dd2682bc1fed6f1de82c94ac61646459fb75b20e1b04e",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/patternlock_official_test_selective_v1r1_contract.py": {
+      "original_sha256": "0dbcda0cede1e5320d98e5c1c2061e8a43c2fdc074b0ca22f5473e6b6f673321",
+      "release_path": "repro/frozen_source/scripts/memory_research/patternlock_official_test_selective_v1r1_contract.py",
+      "release_sha256": "0dbcda0cede1e5320d98e5c1c2061e8a43c2fdc074b0ca22f5473e6b6f673321",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/prepare_patternlock_official_test_selective_v1.py": {
+      "original_sha256": "e5c55e29bb84f8aac621d47f2bf5cdd321e71804b8cb37cec3258930a56e2cc6",
+      "release_path": "repro/frozen_source/scripts/memory_research/prepare_patternlock_official_test_selective_v1.py",
+      "release_sha256": "e5c55e29bb84f8aac621d47f2bf5cdd321e71804b8cb37cec3258930a56e2cc6",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/prepare_patternlock_official_test_selective_v1r1.py": {
+      "original_sha256": "c1eb149b91415afb14133a5d398125bbb13b9f65ac7d97eeabf54201a03c1937",
+      "release_path": "repro/frozen_source/scripts/memory_research/prepare_patternlock_official_test_selective_v1r1.py",
+      "release_sha256": "c1eb149b91415afb14133a5d398125bbb13b9f65ac7d97eeabf54201a03c1937",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/prepare_structured_trajectory_closed_loop_patternlock_screen_v9.py": {
+      "original_sha256": "194e6dcab019e9944333f00ee8a074c8f0b0ea47a545ea6125c21b9a5468bcf7",
+      "release_path": "repro/frozen_source/scripts/memory_research/prepare_structured_trajectory_closed_loop_patternlock_screen_v9.py",
+      "release_sha256": "194e6dcab019e9944333f00ee8a074c8f0b0ea47a545ea6125c21b9a5468bcf7",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/prepare_structured_trajectory_patternlock_blind_replication_v11.py": {
+      "original_sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0",
+      "release_path": "repro/frozen_source/scripts/memory_research/prepare_structured_trajectory_patternlock_blind_replication_v11.py",
+      "release_sha256": "6acd330c6debdb8a36fa629c49241c009226e7a0c9012d56d88fa445b92a67c0",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/prepare_structured_trajectory_patternlock_hard_confirmation_v12.py": {
+      "original_sha256": "32298f11f88e614d92515ac0ad6d813144e3f122f3d05963c9ecc5f974cf08b3",
+      "release_path": "repro/frozen_source/scripts/memory_research/prepare_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "release_sha256": "32298f11f88e614d92515ac0ad6d813144e3f122f3d05963c9ecc5f974cf08b3",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_grounded_history_capsule_paired_pilot_v1.py": {
+      "original_sha256": "133510f626d34792f24e71a12de08870e0bc0a0f46bc3582b82abe6c53db956c",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_grounded_history_capsule_paired_pilot_v1.py",
+      "release_sha256": "133510f626d34792f24e71a12de08870e0bc0a0f46bc3582b82abe6c53db956c",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_patternlock_official_test_selective_v1.py": {
+      "original_sha256": "5e1219e2c8e05c6e405370c9c3634b20c51468e78c927a921fffe646b8e428a2",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_patternlock_official_test_selective_v1.py",
+      "release_sha256": "5e1219e2c8e05c6e405370c9c3634b20c51468e78c927a921fffe646b8e428a2",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_patternlock_official_test_selective_v1r1.py": {
+      "original_sha256": "ea160c9958b98ddba5d6f3e41281217c455a30704522dd3b7f9243f8ee4fabab",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_patternlock_official_test_selective_v1r1.py",
+      "release_sha256": "ea160c9958b98ddba5d6f3e41281217c455a30704522dd3b7f9243f8ee4fabab",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_structured_trajectory_closed_loop_patternlock_screen_v9.py": {
+      "original_sha256": "590becd60ff16cbd96f03b04f50705f47c4a1e6ef239a7c7094eb21b9a62ac38",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_structured_trajectory_closed_loop_patternlock_screen_v9.py",
+      "release_sha256": "590becd60ff16cbd96f03b04f50705f47c4a1e6ef239a7c7094eb21b9a62ac38",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_structured_trajectory_patternlock_blind_replication_v11.py": {
+      "original_sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_structured_trajectory_patternlock_blind_replication_v11.py",
+      "release_sha256": "823f8c074717676f730498811d3453ecfb2b952ba01ea4c0ea01705cc2cfe70b",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_structured_trajectory_patternlock_hard_confirmation_v12.py": {
+      "original_sha256": "e862e4a6570e262151104e3b57f77e7f52b883d0dba04554dcc7afa86318e698",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "release_sha256": "e862e4a6570e262151104e3b57f77e7f52b883d0dba04554dcc7afa86318e698",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/run_visual_history_capsule_auto_retrieval_v2.py": {
+      "original_sha256": "71fbbeb4acc6796ba2d488bd4c48266e13e0b42c75268944e0b9c55ce95ad5c7",
+      "release_path": "repro/frozen_source/scripts/memory_research/run_visual_history_capsule_auto_retrieval_v2.py",
+      "release_sha256": "71fbbeb4acc6796ba2d488bd4c48266e13e0b42c75268944e0b9c55ce95ad5c7",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/validate_patternlock_official_test_selective_v1.py": {
+      "original_sha256": "68e287c9ce5ee43e26356ef4f378b599351e7f71a85ef68e09df03a4f35885ec",
+      "release_path": "repro/frozen_source/scripts/memory_research/validate_patternlock_official_test_selective_v1.py",
+      "release_sha256": "68e287c9ce5ee43e26356ef4f378b599351e7f71a85ef68e09df03a4f35885ec",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/validate_patternlock_official_test_selective_v1r1.py": {
+      "original_sha256": "7cd723771dd783768e71cf4e5974aa12819f474070a254f527cbafd1beff1d34",
+      "release_path": "repro/frozen_source/scripts/memory_research/validate_patternlock_official_test_selective_v1r1.py",
+      "release_sha256": "7cd723771dd783768e71cf4e5974aa12819f474070a254f527cbafd1beff1d34",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "scripts/memory_research/validate_structured_trajectory_patternlock_hard_confirmation_v12.py": {
+      "original_sha256": "4cba35b1b6d872765cd67e21a623121ed6082f89c52aca03d91632150e3c4639",
+      "release_path": "repro/frozen_source/scripts/memory_research/validate_structured_trajectory_patternlock_hard_confirmation_v12.py",
+      "release_sha256": "4cba35b1b6d872765cd67e21a623121ed6082f89c52aca03d91632150e3c4639",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "configs/robomme/task_majority_v1_frozen.json": {
+      "original_sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044",
+      "release_path": "configs/robomme/task_majority_v1_frozen.json",
+      "release_sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044",
+      "change_type": "copy_exact",
+      "semantic_change": false
+    },
+    "rosclaw/src/rosclaw/memory/policy/authority.py::product_api": {
+      "original_sha256": "0132d42722dcae2de623c393bd10241d4bff8d81bd0e499ddd9c472d895a1d27",
+      "release_path": "src/rosclaw_memory/authority/plane.py",
+      "release_sha256": "cc78609f01408e91edb4db64a9368a5bc3e68030e50ff62504bd35f21e1e6788",
+      "change_type": "semantic_refactor_not_experiment_identity",
+      "semantic_change": true
+    }
+  },
+  "claim_boundary": "Only copy_exact entries with semantic_change=false may be cited as the source that produced the frozen result."
+}

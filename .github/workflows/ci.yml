@@ -1,0 +1,23 @@
+name: ROSClaw-Memory release CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  release-contracts:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10.12"
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      - run: ruff check scripts src/rosclaw_memory tests/authority tests/contracts tests/repro
+      - run: python -m compileall -q src/rosclaw_memory scripts
+      - run: pytest -q tests/authority tests/contracts tests/repro
+      - run: python -m rosclaw_memory.repro.audit_all >/dev/null

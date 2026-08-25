@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "mapping_id": "task_majority_v1_train20_label_plurality",
+  "frozen_at": "2026-07-26",
+  "source_split": "train",
+  "source_labels": "data/memory_research/portfolio/labels_train20.json",
+  "source_labels_sha256": "f01e2db793a0762e46ef38bcdf86e4877bd5a83ea841dc4179ed2f4ac08d4577",
+  "source_episode_count": 320,
+  "source_expert_outcomes": {
+    "framesamp": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/matched_framesamp_train/ckpt79999/seed11/progress.json",
+      "sha256": "ba1890387060a45b18e77323e4cf683605673aa3dfbd5278406bbc344a2fb4aa"
+    },
+    "memer": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/matched_memer_train_merged/ckpt79999/seed11/memer/progress.json",
+      "sha256": "77e04becfdbdf1bb5960c62353ba410849a9134fc2b0d92457476ddfd22830fb"
+    },
+    "groundsg": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/matched_groundsg_train/ckpt79999/seed11/qwenvl/progress.json",
+      "sha256": "9c0d412aa13b23c404d13ab7a43f30dce3c69516a93624e07d044df111150c6e"
+    }
+  },
+  "derivation": {
+    "unit": "per-task plurality of per-episode best_expert labels",
+    "label_rule": "success first; among equal outcomes prefer fewer successful steps or longer failed progress proxy",
+    "expert_order_tie_break": [
+      "framesamp",
+      "memer",
+      "groundsg"
+    ]
+  },
+  "mapping": {
+    "BinFill": "memer",
+    "ButtonUnmask": "memer",
+    "ButtonUnmaskSwap": "framesamp",
+    "InsertPeg": "framesamp",
+    "MoveCube": "memer",
+    "PatternLock": "framesamp",
+    "PickHighlight": "memer",
+    "PickXtimes": "memer",
+    "RouteStick": "framesamp",
+    "StopCube": "framesamp",
+    "SwingXtimes": "memer",
+    "VideoPlaceButton": "memer",
+    "VideoPlaceOrder": "memer",
+    "VideoRepick": "framesamp",
+    "VideoUnmask": "memer",
+    "VideoUnmaskSwap": "framesamp"
+  },
+  "label_counts": {
+    "BinFill": {"framesamp": 6, "memer": 12, "groundsg": 2},
+    "ButtonUnmask": {"framesamp": 3, "memer": 16, "groundsg": 1},
+    "ButtonUnmaskSwap": {"framesamp": 13, "memer": 6, "groundsg": 1},
+    "InsertPeg": {"framesamp": 14, "memer": 6, "groundsg": 0},
+    "MoveCube": {"framesamp": 2, "memer": 18, "groundsg": 0},
+    "PatternLock": {"framesamp": 16, "memer": 3, "groundsg": 1},
+    "PickHighlight": {"framesamp": 6, "memer": 14, "groundsg": 0},
+    "PickXtimes": {"framesamp": 1, "memer": 19, "groundsg": 0},
+    "RouteStick": {"framesamp": 15, "memer": 2, "groundsg": 3},
+    "StopCube": {"framesamp": 16, "memer": 0, "groundsg": 4},
+    "SwingXtimes": {"framesamp": 7, "memer": 13, "groundsg": 0},
+    "VideoPlaceButton": {"framesamp": 7, "memer": 10, "groundsg": 3},
+    "VideoPlaceOrder": {"framesamp": 6, "memer": 12, "groundsg": 2},
+    "VideoRepick": {"framesamp": 11, "memer": 5, "groundsg": 4},
+    "VideoUnmask": {"framesamp": 0, "memer": 19, "groundsg": 1},
+    "VideoUnmaskSwap": {"framesamp": 16, "memer": 4, "groundsg": 0}
+  },
+  "reproduction_check": {
+    "evaluation_split": "test",
+    "episode_ids": [20, 39],
+    "episode_range_semantics": "inclusive",
+    "seed": 7,
+    "task_majority_sr": 0.534375,
+    "framesamp_sr": 0.440625,
+    "delta": 0.09375
+  },
+  "notes": [
+    "This is the mapping that exactly reproduces the reported 53.4% validation result.",
+    "The prose mapping in HANDOVER.md is inconsistent with the machine-readable labels and is not authoritative.",
+    "A router derived from per-task raw success rates is a different experimental arm and must not replace this frozen baseline."
+  ]
+}

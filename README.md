@@ -1,292 +1,163 @@
-# RosClaw Memory
+# ROSClaw-Memory
 
-**Embodied Intelligence Memory for Physical AI Robots**
+**Evidence-Grounded Selective Memory for Physical AI**
 
-Built on top of [PowerMem](https://github.com/oceanbase/powermem) + embedded SeekDB (OceanBase). Not a replacement — an extension layer that gives robots a brain-like memory system for physical world experiences.
+ROSClaw-Memory is a memory runtime for embodied agents that governs when
+historical evidence is allowed to influence future physical action.
 
----
+> **Relevance ≠ Utility ≠ Authority**
 
-## Design Philosophy
+| Frozen evidence | Result | Status |
+|---|---:|---|
+| RoboMME PatternLock public official-test | **140/150 = 93.33%** | Verified local task result |
+| PatternLock same-host GPU Docker R2 | **142/150 = 94.67%** | Verified rehearsal; not external clean-room |
+| Published descriptive non-oracle reference | 53.56% | Comparison only |
+| Frozen Full16 task-majority portfolio | **1225/2400 = 51.04%** | Verified |
+| Selective Full16 | **1283/2400 = 53.46%** | Exact projection only |
 
-- **Brain-like architecture** — Memory is not a database table. It is a spatial-temporal-causal graph with predictive state, surprise detection, and associative retrieval.
-- **Zero ROS dependency** — Robot stacks should not be forced into a specific middleware. gRPC + plain Python SDK. Use it from C++, Rust, Go, or Python.
-- **First principles** — Every feature starts from "how does a physical agent remember?" rather than "how does a web app cache?"
-- **Build ON TOP of PowerMem** — We inherit vector search, full-text retrieval, graph edges, LLM-driven extraction, and Ebbinghaus decay from PowerMem. We add the *embodied* dimension: space, time, physics, and body.
+These are not organizer-heldout or official leaderboard scores. The selective
+Full16 number is a matched frozen composition, not an integrated Full16 run.
+See [CLAIMS.md](docs/CLAIMS.md) before citing any number.
 
----
+## Selective Memory Authority
 
-## What It Does
-
-RosClaw Memory turns raw robot experiences — sensor frames, trajectories, collisions, constraints, causal outcomes — into queryable, generalizable memory atoms.
-
-```
-Sensor Stream → Surprisal Gate → Memory Atom → Spatial Index
-                                                    ↓
-                                           Temporal Index → Causal Graph
-                                                    ↓
-                                              EmbodiedMemory (gRPC / Python)
-```
-
----
-
-## Core Capabilities
-
-### 1. Embodied Memory Atom
-
-A unified memory primitive with six facets:
-
-| Facet | Field | Example |
-|-------|-------|---------|
-| **Spatial** | `Vec3(x, y, z)` + frame_id | Where did this happen? |
-| **Temporal** | `TemporalInterval(start, end)` + frame_id | When did this happen? |
-| **Perceptual** | `Modality` (RGB, depth, lidar, tactile, audio, proprioception) | What was sensed? |
-| **Physical** | `CollisionBody`, `JointLimit`, `PhysicalConstraint` | What body state was involved? |
-| **Uncertainty** | `prediction_error`, `information_gain` | How surprising was this? |
-| **Affective** | `affective_tags` (curiosity, pain, satisfaction) | What was the valence? |
-
-```python
-from powermem.embodied import MemoryAtom, Vec3, TemporalInterval, Modality
-
-atom = MemoryAtom(
-    content="grasped the red cube",
-    spatial=Vec3(0.5, -0.2, 0.1),
-    temporal=TemporalInterval(12.5, 14.0, frame_id="session_01"),
-    modality=Modality.TACTILE,
-    prediction_error=0.85,  # high surprise → strong memory encoding
-)
+```text
+                    ┌──────────── BYPASS ─────────→ Base Policy
+                    │
+Physical History
+      ↓
+Evidence Memory
+      ↓
+Retrieval
+      ↓
+Applicability
+      ↓
+Utility Evidence
+      ↓
+Authority Gate ─────┼──────────── AUGMENT ───────→ Specialist
+                    │
+                    └──────────── ABSTAIN ───────→ Safe Stop
 ```
 
-### 2. Multi-Format Robot Model Parsing
+Retrieval similarity does not authorize physical intervention. A specialist
+may produce policy conditioning, but it cannot issue motor commands. The
+Authority Plane grants `AUGMENT` only when task identity, memory identity,
+applicability, independently established utility, runtime safety and frozen
+specialist hashes all agree. The default is `BYPASS`.
 
-Load robot descriptions without ROS:
+## Memory can hurt
 
-```python
-from powermem.embodied.parsers import parse_model
+The Authority Plane is motivated by a retained negative result, not by a
+post-hoc software story.
 
-result = parse_model(open("franka.urdf").read())   # URDF
-result = parse_model(open("anymal.xml").read())    # MJCF
-result = parse_model(open("scene.usda").read())    # OpenUSD
-```
+| Generic Hybrid smoke | Success | Paired effect vs control |
+|---|---:|---:|
+| Control | **9/30 = 30.0%** | — |
+| Memory rerank | **5/30 = 16.7%** | 1 rescue / 5 harms |
+| Memory fallback | **5/30 = 16.7%** | 1 rescue / 5 harms |
 
-Supported formats: **URDF, MJCF, SDF, Xacro, OpenUSD** (lazy-loaded modules).
+Always-on generic memory injection was terminated. PatternLock is the only
+specialist qualified in `AuthorityRegistryV1`; the other 15 RoboMME tasks use
+the frozen base portfolio through `BYPASS`.
 
-### 3. Collision Detection & Kinematics
+## Evidence highlights
 
-```python
-from powermem.embodied.embodied_memory import EmbodiedMemory
+- **Memory content and order matter:** on a generated hard PatternLock holdout,
+  Correct Memory completed 18/24, while Reversed and Wrong-session Memory each
+  completed 0/24.
+- **The qualified specialist remains strong:** PatternLock public official-test
+  completed 140/150 across seeds 7, 42 and 123; episode-majority was 46/50 with
+  Wilson 95% interval 81.16%–96.85%.
+- **The frozen recipe now regenerates the task:** a no-network, read-only,
+  non-root same-host GPU Docker rehearsal completed 150/150 scheduled branches
+  at 142/150; episode-majority was 49/50. It agreed with the original outcome
+  on 146/150 paired branch keys. This is R2 evidence, not external clean-room.
+- **Entity/spatial memory is a second system case:** VideoUnmask official-val
+  completed 138/180 with Correct Memory versus 0/180 with No Memory; its local
+  public-test result was 117/150. It is not registered as a v1 specialist.
+- **Portfolio diversity matters:** the frozen task-majority portfolio exceeded
+  matched FrameSamp by 6.08 percentage points, clustered bootstrap 95% interval
+  +3.29 to +8.92 points.
 
-em = EmbodiedMemory(memory=pmem, db_conn=conn)
+All values above are recomputed by one CPU-only command from committed branch
+artifacts; the command fails on changed denominators, hashes or claim status.
 
-# Forward kinematics
-fk = em.forward_kinematics("panda", joint_angles=[0, -0.5, 0, -1.8, 0, 1.5, 0])
-
-# Self-collision check
-pairs = em.check_self_collision("panda")
-# → [CollisionPair(link_a="panda_link4", link_b="panda_link6", distance=-0.012)]
-```
-
-Collision geometry: Sphere, Capsule, AABB. Broad-phase AABB tree + analytical narrow-phase.
-
-### 4. Temporal Reasoning (Allen Interval Algebra)
-
-13 interval relations for causal and temporal queries:
-
-```python
-from powermem.embodied.types import TemporalInterval, IntervalRelation
-
-# Find all memories that happened DURING a specific session
-results = em.search_temporal(
-    interval=TemporalInterval(10.0, 20.0),
-    relation=IntervalRelation.DURING,
-)
-```
-
-### 5. Spatial Indexing (Voxel Hash)
-
-O(1) spatial lookup for memory atoms:
-
-```python
-# Query all memories within 0.5m of a point
-neighbors = em.search_near(center=Vec3(1.0, 0.0, 0.0), radius=0.5)
-```
-
-### 6. Trajectory Similarity Search (DTW)
-
-Find historically similar trajectories — essential for "have I done this grasp before?"
-
-```python
-waypoints = [
-    (Vec3(0, 0, 0), 0.0),
-    (Vec3(0.1, 0.2, 0.3), 1.0),
-    (Vec3(0.2, 0.4, 0.5), 2.0),
-]
-
-# Record and later retrieve by shape similarity
-mid = em.record_trajectory("approach from left", waypoints)
-
-similar = em.search_similar_trajectories(
-    query_waypoints=new_waypoints,
-    top_k=5,
-    max_dtw_distance=0.3,
-)
-# → [(MemoryAtom, dtw_distance), ...]
-```
-
-- **Coarse filter** — trajectory feature signature (duration, length, bounding box, principal direction)
-- **Fine ranking** — Dynamic Time Warping (DTW) with optional Sakoe-Chiba bandwidth
-- **Normalized distance** — comparable across different-length trajectories
-
-### 7. Causal Graph
-
-Link actions to outcomes:
-
-```python
-cause_id = em.add_atom(MemoryAtom(content="motor overheated"))
-effect_id = em.add_atom(MemoryAtom(content="gripper slipped", causal_parents=[cause_id]))
-
-causes = em.get_causes(effect_id)   # → ["motor overheated"]
-effects = em.get_effects(cause_id)  # → ["gripper slipped"]
-```
-
-### 8. Predictive State & Surprisal Gate
-
-Only surprising experiences become long-term memory. A sliding Welford window computes a 3-sigma dynamic threshold.
-
-```python
-from powermem.embodied.ingest_pipeline import SensorFrame, Modality
-
-frame = SensorFrame(
-    modality=Modality.PROPRICEPTION,
-    timestamp_sec=10.5,
-    data=[0.12, 0.34, 0.56],
-)
-mid = em.ingest(frame, content="joint torque anomaly")
-# If prediction_error > 3σ, it stores; otherwise it is gated out.
-```
-
-### 9. Physical Constraints as Memory
-
-```python
-constraint = PhysicalConstraint(
-    constraint_type="no_fly_zone",
-    region=AABB(min=Vec3(0,0,0), max=Vec3(1,1,1)),
-)
-em.add_constraint(constraint)
-```
-
-Constraints are stored as MemoryAtoms and indexed by spatial region.
-
-### 10. gRPC Service
-
-Expose the full `EmbodiedMemory` API to C++, Rust, Go, or any gRPC-capable stack:
-
-```python
-from powermem.embodied.grpc.server import serve
-
-server = serve(memory=pmem, db_conn=conn, port=50051)
-server.wait_for_termination()
-```
-
-Python client helper:
-
-```python
-from powermem.embodied.grpc.client import EmbodiedMemoryClient
-
-with EmbodiedMemoryClient("localhost:50051") as client:
-    mid = client.add_atom(atom)
-    results = client.search_similar_trajectories(waypoints, top_k=5)
-```
-
-Supported RPCs: `AddAtom`, `GetAtom`, `DeleteAtom`, `Search`, `SearchNear`, `SearchTemporal`, `RecordTrajectory`, `SearchSimilarTrajectories`, `IngestSensorFrame`, `SaveModel`, `CheckSelfCollision`, `GetCauses`, `GetEffects`, `GetStats`.
-
----
-
-## Quick Start
+## Verify the science without a GPU
 
 ```bash
-pip install powermem
+python -m pip install -e .
+python -m rosclaw_memory.repro.audit_all
 ```
 
-```python
-import sqlite3
-from powermem.core.memory import Memory, auto_config
-from powermem.embodied.embodied_memory import EmbodiedMemory
-from powermem.embodied.schema import initialize_embodied_schema
+Expected terminal status:
 
-# 1. PowerMem core
-pmem = Memory(config=auto_config())
-
-# 2. SQLite-backed embodied layer
-conn = sqlite3.connect("embodied.db")
-initialize_embodied_schema(conn)
-
-# 3. Embodied memory
-em = EmbodiedMemory(memory=pmem, db_conn=conn)
-
-# 4. Add an experience
-atom = MemoryAtom(
-    content="object fell from table",
-    spatial=Vec3(1.0, 0.5, 0.0),
-    temporal=TemporalInterval(5.0, 6.5),
-    prediction_error=2.1,
-)
-mid = em.add_atom(atom)
-
-# 5. Query spatially
-for atom in em.search_near(Vec3(1.0, 0.5, 0.0), radius=1.0):
-    print(atom.content)
+```text
+"status": "PASS"
 ```
 
-See [`docs/`](docs/) and [`tests/unit/`](tests/unit/) for full examples.
+The canonical machine-readable experiment ledger is
+[`artifacts/evidence/experiment_ledger.json`](artifacts/evidence/experiment_ledger.json).
+The human-readable index is
+[`docs/evidence/EXPERIMENT_LEDGER.md`](docs/evidence/EXPERIMENT_LEDGER.md).
 
----
+## Reproduce PatternLock
 
-## Architecture
+CPU evidence replay:
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                     RosClaw Memory                           │
-├─────────────────────────────────────────────────────────────┤
-│  gRPC / Python SDK                                          │
-├─────────────────────────────────────────────────────────────┤
-│  EmbodiedMemory                                              │
-│  ├── MemoryAtom (spatial · temporal · perceptual · physical)│
-│  ├── SpatialIndex (VoxelHash)                               │
-│  ├── TemporalIndex (Allen Interval Algebra)                 │
-│  ├── CausalGraph (action → outcome edges)                   │
-│  ├── TrajectoryStore (DTW similarity)                       │
-│  ├── IngestPipeline (Surprisal Gate)                        │
-│  ├── PhysicalModel (FK, collision, constraints)             │
-│  └── PredictiveState (Welford sliding window)               │
-├─────────────────────────────────────────────────────────────┤
-│  PowerMem Core                                               │
-│  ├── Vector + Full-text + Graph retrieval                   │
-│  ├── LLM-driven extraction & distillation                   │
-│  └── Ebbinghaus time decay                                  │
-├─────────────────────────────────────────────────────────────┤
-│  Storage                                                     │
-│  ├── SeekDB (embedded OceanBase)  ←  default                │
-│  ├── PostgreSQL / pgvector                                   │
-│  └── SQLite                                                  │
-└─────────────────────────────────────────────────────────────┘
+```bash
+./repro/bootstrap.sh
+./repro/run.sh patternlock --evidence-only
 ```
 
----
+GPU execution additionally requires the exact RoboMME checkout and MME-VLA
+checkpoint described in [`release/evidence-v1/MANIFEST.json`](release/evidence-v1/MANIFEST.json)
+and [`assets/model_manifest.json`](assets/model_manifest.json):
 
-## Project Context
+```bash
+export ROSCLAW_PATTERNLOCK_CHECKPOINT=/path/to/checkpoint/79999
+make verify-assets
+./repro/run.sh patternlock --execute
+```
 
-- **Upstream:** [oceanbase/powermem](https://github.com/oceanbase/powermem) — general-purpose persistent memory for AI agents.
-- **This repo:** The embodied extension — everything needed for physical AI (robots, embodied agents, sim-to-real) to remember, reason, and generalize from real-world interaction.
-- **License:** Apache 2.0 (same as PowerMem).
+The completed canonical same-host R2 result and validation are under
+[`artifacts/repro/local_gpu_container_rehearsal_v1`](artifacts/repro/local_gpu_container_rehearsal_v1).
+The full technical report is
+[`ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html`](reports/r2_gpu_rehearsal_v1_20260825/ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html).
 
----
+The current `v0.1.0rc1` package does not claim a clean-room pass. A final
+`v0.1.0` release requires a new clone, independent host/operator, exact code
+and asset hashes, 150 scheduled branches, zero retry/replacement, and a signed
+[`REPRODUCIBILITY_CERTIFICATE.json`](REPRODUCIBILITY_CERTIFICATE.json).
 
-## Why "RosClaw"?
+## Package boundary
 
-A claw is a physical end-effector. ROS is the lingua franca of robotics. RosClaw Memory is the *memory layer* that physical agents carry with them — no middleware required, just a brain-like store of what the body has done and felt.
+The distribution name is `rosclaw-memory` and its Python package is
+`rosclaw_memory`. PowerMem is an optional integration provider; ROSClaw-Memory
+does not publish the `powermem` namespace. Historical PowerMem-derived embodied
+infrastructure remains in this repository for license-preserving migration and
+is documented in [`NOTICE`](NOTICE).
 
----
+- **Core runtime research:** evidence contracts, applicability, authority,
+  specialists and PatchProof.
+- **Supporting embodied infrastructure:** spatial, temporal, object,
+  trajectory and PowerMem integration.
+- **Frozen reproduction track:** exact evidence, source identities, protocols,
+  hashes and execution adapters under `release/` and `repro/`.
 
-## License
+## Documentation
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+- [Architecture](docs/ARCHITECTURE.md)
+- [Theory](docs/THEORY.md)
+- [Authority Plane](docs/AUTHORITY_PLANE.md)
+- [Experiments](docs/EXPERIMENTS.md)
+- [Reproducibility](docs/REPRODUCIBILITY.md)
+- [R2 GPU rehearsal report](reports/r2_gpu_rehearsal_v1_20260825/ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html)
+- [Claims](docs/CLAIMS.md)
+- [Limitations](docs/LIMITATIONS.md)
+- [RoboMME](docs/ROBOMME.md)
+- [RoboMME submission note](docs/submission/ROBOMME_SUBMISSION_NOTE.md)
+
+## License and citation
+
+Apache-2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE), and
+[CITATION.cff](CITATION.cff).

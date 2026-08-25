@@ -1,0 +1,16 @@
+{
+  "schema_version": "rosclaw_memory.gpu_repro_image_export.v1",
+  "status": "PASS_LOCAL_EXPORT",
+  "recorded_at": "2026-08-25T19:44:11.406491+08:00",
+  "image_reference": "rosclaw-memory:0.1.0rc1-patternlock-gpu-r2",
+  "image_content_id": "sha256:9d20b7bfe87074fbd8126d4f934ae6028a55988c3de95cab14a2421100659500",
+  "image_size_bytes": 27492907748,
+  "archive": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/repro/images/rosclaw-memory_0.1.0rc1_patternlock_gpu_r2_v7.tar",
+  "archive_size_bytes": 27639148032,
+  "archive_sha256": "200522c8abe029746cacea3108440eac6bc7b549428847a277ea66169d6081a0",
+  "environment_manifest_sha256": "234216ad9a0d770f24fe170efdfac5554ccac304e690a9091ddf8093b5faed3b",
+  "runtime_asset_manifest_sha256": "76fe1484e7cb892881300934ff720381d89652e799a26270c327dfe1075147bb",
+  "policy_source_tree_sha256": "c856feaffa82e1e649813ee797481799e4d9cef017458d58bdab4c6433372cf9",
+  "external_clean_room_claimed": false,
+  "claim_boundary": "This is a same-host export receipt. External status requires loading and executing it on a different clean host under the R3 protocol."
+}

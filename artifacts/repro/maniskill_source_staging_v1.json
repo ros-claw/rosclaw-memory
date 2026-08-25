@@ -1,0 +1,11 @@
+{
+  "schema_version": "rosclaw_memory.maniskill_source_staging_receipt.v1",
+  "status": "PASS",
+  "source_commit": "07be6fbc66350ddca200abfb0a11b692f078f7fd",
+  "source_git_tree": "bf14f4abfa735dbdb8c6c7ed3f3ece37a20d1b1e",
+  "staged_file_count": 1486,
+  "staged_total_bytes": 388589109,
+  "staged_tree_sha256": "806522381682ce60f6ff1993ec2528e4e2836857744660e3d84bfdaa91c9cb09",
+  "untracked_checkout_files_included": false,
+  "network_required_at_image_build": false
+}

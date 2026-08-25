@@ -1,0 +1,31 @@
+# Local-container fallback for hosts that cannot pull the canonical Python image.
+#
+# Expected pre-existing base identity on the 2026-08-24 rehearsal host:
+# sha256:3aef6022c06792468223fd8d5693af839db637603b1628f6c103d41e0663e4f3
+# Ubuntu 22.04.5, Python 3.10.12, NumPy 1.21.5.
+#
+# This image is a same-host CPU evidence rehearsal, never an external clean-room
+# or GPU simulator reproduction.
+FROM osrf/ros:humble-desktop
+
+ARG ROSCLAW_MEMORY_RELEASE=0.1.0rc1
+ARG EXPECTED_BASE_IMAGE_ID=sha256:3aef6022c06792468223fd8d5693af839db637603b1628f6c103d41e0663e4f3
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/opt/rosclaw-memory/src \
+    ROSCLAW_MEMORY_RELEASE=${ROSCLAW_MEMORY_RELEASE} \
+    ROSCLAW_CONTAINER_SCOPE=LOCAL_OFFLINE_CPU_EVIDENCE_REHEARSAL \
+    EXPECTED_BASE_IMAGE_ID=${EXPECTED_BASE_IMAGE_ID}
+
+LABEL org.opencontainers.image.title="ROSClaw-Memory local offline evidence audit" \
+      org.opencontainers.image.version="${ROSCLAW_MEMORY_RELEASE}" \
+      org.opencontainers.image.description="Same-host CPU evidence replay; never an external clean-room result"
+
+WORKDIR /opt/rosclaw-memory
+COPY . .
+RUN python3 -c "import platform, numpy; assert platform.python_version() == '3.10.12'; assert numpy.__version__ == '1.21.5'" \
+    && chmod -R a+rX /opt/rosclaw-memory
+
+USER 65534:65534
+ENTRYPOINT ["python3", "-m", "rosclaw_memory.repro.audit_all", "--repo-root", "/opt/rosclaw-memory"]

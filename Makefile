@@ -1,10 +1,48 @@
-.PHONY: help install install-dev test test-unit test-integration test-e2e test-coverage test-fast test-slow lint format clean build build-package build-check build-dashboard build-claude-hook package-claude-plugin publish-pypi publish-testpypi install-build-tools upload docs bump-version server-start server-stop server-restart server-status server-logs server-dashboard-start docker-build docker-run docker-up docker-down docker-logs docker-stop docker-restart docker-clean docker-ps
+.PHONY: help install install-dev test test-unit test-integration test-e2e test-coverage test-fast test-slow lint format clean build build-package build-check build-dashboard build-claude-hook package-claude-plugin publish-pypi publish-testpypi install-build-tools upload docs bump-version server-start server-stop server-restart server-status server-logs server-dashboard-start docker-build docker-run docker-up docker-down docker-logs docker-stop docker-restart docker-clean docker-ps setup-robomme verify-assets verify-checkpoint reproduce-patternlock reproduce-container-local validate-patternlock audit-evidence migration-audit preflight-selective-full16 test-release
 
 help: ## Show help information
 	@echo "powermem Project Build Tools"
 	@echo ""
 	@echo "Available commands:"
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-20s\033[0m %s\n", $$1, $$2}'
+
+setup-robomme: ## Bootstrap the pinned release-audit environment
+	./repro/bootstrap.sh
+
+verify-assets: ## SHA-256 verify all 19 PatternLock checkpoint files
+	python3 scripts/verify_assets.py
+
+verify-checkpoint: ## Strict checkpoint tree verification; extra files also fail
+	python3 scripts/verify_checkpoint.py
+
+reproduce-patternlock: ## Recompute PatternLock evidence without a GPU
+	./repro/run.sh patternlock --evidence-only
+
+reproduce-container-local: ## Same-host offline hardened-container evidence audit (not clean-room)
+	@test "$$(docker image inspect osrf/ros:humble-desktop --format '{{.Id}}')" = "sha256:3aef6022c06792468223fd8d5693af839db637603b1628f6c103d41e0663e4f3"
+	docker build --network none --no-cache --pull=false \
+		-f repro/Dockerfile.local-offline \
+		-t rosclaw-memory:0.1.0rc1-local-offline .
+	docker run --rm --network none --read-only \
+		--tmpfs /tmp:rw,noexec,nosuid,size=64m \
+		--cap-drop ALL --security-opt no-new-privileges:true \
+		--pids-limit 128 rosclaw-memory:0.1.0rc1-local-offline
+
+validate-patternlock: ## Validate all release-v1 evidence and claim gates
+	python3 -m rosclaw_memory.repro.audit_all
+
+audit-evidence: ## Regenerate and run the independent evidence audit
+	python3 -m rosclaw_memory.repro.audit_all --output artifacts/evidence/audit_all.json
+	python3 scripts/build_experiment_ledger.py
+
+migration-audit: ## Verify frozen source copies are byte-identical
+	python3 scripts/build_migration_map.py
+
+preflight-selective-full16: ## Fail closed unless Integrated Full16 execution is frozen
+	python3 scripts/preflight_selective_full16.py
+
+test-release: ## Run release contracts, anti-leak tests and evidence audit
+	PYTHONPATH=src:. pytest -q tests/authority tests/contracts tests/repro
 
 install: ## Install project dependencies
 	pip install -e .

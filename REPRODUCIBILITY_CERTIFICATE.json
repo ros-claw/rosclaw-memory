@@ -1,0 +1,55 @@
+{
+  "schema_version": "rosclaw_memory.reproducibility_certificate.v1",
+  "status": "PENDING_EXTERNAL_CLEAN_ROOM",
+  "release_commit": null,
+  "robomme_commit": "c2153ac0f2653cb7db8d03d5f8cf57ad70056a34",
+  "robomme_execution_client_commit": "af4d14d5c1eaa4f731706b962d59b0f68a6758e7",
+  "robomme_commit_disclosure": "The historical top-level repository field is retained; the R2 simulator client imported the policy-learning RoboMME submodule at af4d14d5, as bound by the execution environment manifest.",
+  "checkpoint_tree_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+  "environment_hash": "234216ad9a0d770f24fe170efdfac5554ccac304e690a9091ddf8093b5faed3b",
+  "original_result": {"successes": 140, "trials": 150},
+  "clean_room_result": null,
+  "artifact_validation": "PASS",
+  "code_identity": "git_tag:v0.1.0rc1; external operator must resolve and record the commit",
+  "forbidden_access": null,
+  "technical_error": null,
+  "operator": null,
+  "host": null,
+  "signed_at": null,
+  "local_rehearsals": [
+    {
+      "type": "fresh_virtual_environment",
+      "status": "PASS",
+      "evidence": "reports/repro/local_packaging_rehearsal_v1.json",
+      "clean_room_claim": false
+    },
+    {
+      "type": "same_host_hardened_container",
+      "status": "PASS",
+      "evidence": "reports/repro/local_container_rehearsal_v1.json",
+      "image_id": "sha256:0694d5c822b5d6cb575e4db6c12a1d4780b3a948c8b8b2dc893a5e410d470f84",
+      "clean_room_claim": false
+    },
+    {
+      "type": "same_host_gpu_full_execution_rehearsal",
+      "status": "PASS",
+      "evidence": "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_VALIDATION.json",
+      "result": {
+        "successes": 142,
+        "trials": 150,
+        "episode_majority_successes": 49,
+        "episodes": 50
+      },
+      "image_content_id": "sha256:9d20b7bfe87074fbd8126d4f934ae6028a55988c3de95cab14a2421100659500",
+      "image_archive_sha256": "200522c8abe029746cacea3108440eac6bc7b549428847a277ea66169d6081a0",
+      "checkpoint_tree_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+      "retry_count": 0,
+      "replacement_count": 0,
+      "backfill_count": 0,
+      "forbidden_access_count": 0,
+      "technical_error_count": 0,
+      "clean_room_claim": false
+    }
+  ],
+  "claim_boundary": "This template is not a clean-room certificate until status is PASS and all null external fields are populated."
+}

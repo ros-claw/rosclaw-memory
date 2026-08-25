@@ -1,0 +1,485 @@
+{
+  "analysis": {
+    "arms": {
+      "control": {
+        "episodes": 30,
+        "per_task": {
+          "BinFill": {
+            "episodes": 5,
+            "success_rate": 0.6,
+            "successes": 3
+          },
+          "ButtonUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "PickHighlight": {
+            "episodes": 5,
+            "success_rate": 0.4,
+            "successes": 2
+          },
+          "PickXtimes": {
+            "episodes": 5,
+            "success_rate": 0.8,
+            "successes": 4
+          },
+          "VideoRepick": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "VideoUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          }
+        },
+        "success_rate": 0.3,
+        "successes": 9
+      },
+      "fallback": {
+        "episodes": 30,
+        "per_task": {
+          "BinFill": {
+            "episodes": 5,
+            "success_rate": 0.6,
+            "successes": 3
+          },
+          "ButtonUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "PickHighlight": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "PickXtimes": {
+            "episodes": 5,
+            "success_rate": 0.2,
+            "successes": 1
+          },
+          "VideoRepick": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "VideoUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.2,
+            "successes": 1
+          }
+        },
+        "success_rate": 0.16666666666666666,
+        "successes": 5
+      },
+      "rerank": {
+        "episodes": 30,
+        "per_task": {
+          "BinFill": {
+            "episodes": 5,
+            "success_rate": 0.6,
+            "successes": 3
+          },
+          "ButtonUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "PickHighlight": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "PickXtimes": {
+            "episodes": 5,
+            "success_rate": 0.2,
+            "successes": 1
+          },
+          "VideoRepick": {
+            "episodes": 5,
+            "success_rate": 0.0,
+            "successes": 0
+          },
+          "VideoUnmaskSwap": {
+            "episodes": 5,
+            "success_rate": 0.2,
+            "successes": 1
+          }
+        },
+        "success_rate": 0.16666666666666666,
+        "successes": 5
+      }
+    },
+    "comparisons_vs_control": {
+      "fallback": {
+        "gate_passed": false,
+        "harm_keys": [
+          "PickHighlight/ep0",
+          "PickHighlight/ep1",
+          "PickXtimes/ep0",
+          "PickXtimes/ep2",
+          "PickXtimes/ep4"
+        ],
+        "harms": 5,
+        "improved_tasks": [
+          "VideoUnmaskSwap"
+        ],
+        "memory_hurt_rate": 0.16666666666666666,
+        "net_rescues": -4,
+        "paired_delta": -0.13333333333333333,
+        "paired_delta_ci95": {
+          "high": 0.1,
+          "low": -0.4,
+          "method": "hierarchical task then episode paired bootstrap",
+          "samples": 10000,
+          "seed": 20260729
+        },
+        "per_task_delta": {
+          "BinFill": 0.0,
+          "ButtonUnmaskSwap": 0.0,
+          "PickHighlight": -0.4,
+          "PickXtimes": -0.6000000000000001,
+          "VideoRepick": 0.0,
+          "VideoUnmaskSwap": 0.2
+        },
+        "rescue_keys": [
+          "VideoUnmaskSwap/ep1"
+        ],
+        "rescue_rate": 0.03333333333333333,
+        "rescues": 1
+      },
+      "rerank": {
+        "gate_passed": false,
+        "harm_keys": [
+          "PickHighlight/ep0",
+          "PickHighlight/ep1",
+          "PickXtimes/ep0",
+          "PickXtimes/ep2",
+          "PickXtimes/ep4"
+        ],
+        "harms": 5,
+        "improved_tasks": [
+          "VideoUnmaskSwap"
+        ],
+        "memory_hurt_rate": 0.16666666666666666,
+        "net_rescues": -4,
+        "paired_delta": -0.13333333333333333,
+        "paired_delta_ci95": {
+          "high": 0.1,
+          "low": -0.4,
+          "method": "hierarchical task then episode paired bootstrap",
+          "samples": 10000,
+          "seed": 20260728
+        },
+        "per_task_delta": {
+          "BinFill": 0.0,
+          "ButtonUnmaskSwap": 0.0,
+          "PickHighlight": -0.4,
+          "PickXtimes": -0.6000000000000001,
+          "VideoRepick": 0.0,
+          "VideoUnmaskSwap": 0.2
+        },
+        "rescue_keys": [
+          "VideoUnmaskSwap/ep1"
+        ],
+        "rescue_rate": 0.03333333333333333,
+        "rescues": 1
+      }
+    },
+    "complete": true,
+    "gate": {
+      "decision": "STOP_HYBRID_AFTER_SMOKE",
+      "minimum_improved_tasks": 1,
+      "passed": false,
+      "passing_hybrids": [],
+      "require_nonnegative_net_rescues": true,
+      "selected_hybrid": null
+    },
+    "paired_episode_count": 30
+  },
+  "blockers": [],
+  "collection": {
+    "control": {
+      "complete": true,
+      "directory": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/hybrid_grounded_smoke_v2_control/ckpt79999/seed7/rosclaw_memory/qwenvl_grounded",
+      "errors": [],
+      "expected_outcomes": 30,
+      "extra_outcomes": [],
+      "launch": {
+        "checkpoint_id": 79999,
+        "condition_id": "control",
+        "dataset": "test",
+        "episodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gpu_client": 1,
+        "gpu_server": 1,
+        "mode": "qwenvl_grounded",
+        "oracle_enabled": false,
+        "overwrite": false,
+        "policy_name": "hybrid_grounded_smoke_v2_control",
+        "port": 8191,
+        "protocol_sha256": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9",
+        "public_state_enabled": false,
+        "recorded_at": "2026-08-23T14:40:52.483813+08:00",
+        "schema_version": "rosclaw.hybrid_grounded_smoke_launch.v1",
+        "seed": 7,
+        "tasks": [
+          "PickXtimes",
+          "BinFill",
+          "PickHighlight",
+          "VideoRepick",
+          "VideoUnmaskSwap",
+          "ButtonUnmaskSwap"
+        ]
+      },
+      "observed_outcomes": 30
+    },
+    "fallback": {
+      "complete": true,
+      "directory": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/hybrid_grounded_smoke_v2_fallback/ckpt79999/seed7/rosclaw_memory/fallback_grounded",
+      "errors": [],
+      "expected_outcomes": 30,
+      "extra_outcomes": [],
+      "launch": {
+        "checkpoint_id": 79999,
+        "condition_id": "fallback",
+        "dataset": "test",
+        "episodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gpu_client": 1,
+        "gpu_server": 1,
+        "mode": "fallback_grounded",
+        "oracle_enabled": false,
+        "overwrite": false,
+        "policy_name": "hybrid_grounded_smoke_v2_fallback",
+        "port": 8191,
+        "protocol_sha256": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9",
+        "public_state_enabled": false,
+        "recorded_at": "2026-08-23T17:51:54.050487+08:00",
+        "schema_version": "rosclaw.hybrid_grounded_smoke_launch.v1",
+        "seed": 7,
+        "tasks": [
+          "PickXtimes",
+          "BinFill",
+          "PickHighlight",
+          "VideoRepick",
+          "VideoUnmaskSwap",
+          "ButtonUnmaskSwap"
+        ]
+      },
+      "observed_outcomes": 30,
+      "trace_audit": {
+        "decision_rows": 1386,
+        "episode_trace_files": 30,
+        "errors": [],
+        "expected_episode_trace_files": 30,
+        "memory_interventions": 1386,
+        "oracle_safe": true,
+        "source_counts": {
+          "memory_fallback": 1386
+        }
+      }
+    },
+    "rerank": {
+      "complete": true,
+      "directory": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/hybrid_grounded_smoke_v2_rerank/ckpt79999/seed7/rosclaw_memory/rerank_grounded",
+      "errors": [],
+      "expected_outcomes": 30,
+      "extra_outcomes": [],
+      "launch": {
+        "checkpoint_id": 79999,
+        "condition_id": "rerank",
+        "dataset": "test",
+        "episodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gpu_client": 1,
+        "gpu_server": 1,
+        "mode": "rerank_grounded",
+        "oracle_enabled": false,
+        "overwrite": false,
+        "policy_name": "hybrid_grounded_smoke_v2_rerank",
+        "port": 8191,
+        "protocol_sha256": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9",
+        "public_state_enabled": false,
+        "recorded_at": "2026-08-23T15:46:29.534140+08:00",
+        "schema_version": "rosclaw.hybrid_grounded_smoke_launch.v1",
+        "seed": 7,
+        "tasks": [
+          "PickXtimes",
+          "BinFill",
+          "PickHighlight",
+          "VideoRepick",
+          "VideoUnmaskSwap",
+          "ButtonUnmaskSwap"
+        ]
+      },
+      "observed_outcomes": 30,
+      "trace_audit": {
+        "decision_rows": 1386,
+        "episode_trace_files": 30,
+        "errors": [],
+        "expected_episode_trace_files": 30,
+        "memory_interventions": 1386,
+        "oracle_safe": true,
+        "source_counts": {
+          "memory_rerank": 1386
+        }
+      }
+    }
+  },
+  "complete": true,
+  "evidence_valid": true,
+  "generated_at": "2026-08-23T21:50:21.911428+08:00",
+  "protocol": {
+    "checkpoint_id": 79999,
+    "conditions": [
+      {
+        "id": "control",
+        "mode": "qwenvl_grounded",
+        "policy_name": "hybrid_grounded_smoke_v2_control"
+      },
+      {
+        "id": "rerank",
+        "mode": "rerank_grounded",
+        "policy_name": "hybrid_grounded_smoke_v2_rerank"
+      },
+      {
+        "id": "fallback",
+        "mode": "fallback_grounded",
+        "policy_name": "hybrid_grounded_smoke_v2_fallback"
+      }
+    ],
+    "control_condition": "control",
+    "dataset": "test",
+    "episodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "evaluation_root": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation",
+    "hybrid_conditions": [
+      "rerank",
+      "fallback"
+    ],
+    "hybrid_thresholds": {
+      "fallback": 0.6,
+      "rerank": 0.75
+    },
+    "launch_gate": {
+      "critic_v2_must_be_terminal": true,
+      "formal_matrix_must_pass_strict_complete_audit": true,
+      "manual_start_flag_required": true,
+      "selected_gpus_must_have_no_compute_processes": true,
+      "selected_port_must_be_free": true
+    },
+    "objective": "Paired zero-finetune GroundSG comparison of QwenVL control against corrected ROSClaw-Memory rerank and fallback after the V1 pre-action lifecycle abort.",
+    "policy_checkpoint": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+    "prior_result_policy": {
+      "existing_qwenvl_16x5_sr": 0.3125,
+      "reason": "V1 is retained as a technical-abort record. V2 reruns every arm under one corrected, hash-frozen implementation and does not backfill, replace, or import any V1 outcome.",
+      "reuse_as_paired_control": false,
+      "reuse_v1_control": false,
+      "reuse_v1_memory_arms": false
+    },
+    "protocol_id": "hybrid_grounded_smoke_v2",
+    "qwen_base": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+    "qwen_grounded_adapter": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/qwenvl/grounded_subgoal/checkpoint-1200",
+    "safety": {
+      "memory_intervention_trace_required": true,
+      "oracle_enabled": false,
+      "oracle_safety_trace_required": true,
+      "overwrite": false,
+      "public_state_enabled": false,
+      "same_checkpoint": true,
+      "same_task_episode_pairs": true,
+      "trial_level_outcomes_required": true
+    },
+    "schema_version": "rosclaw.hybrid_grounded_smoke_protocol.v1",
+    "seed": 7,
+    "smoke_gate": {
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20260728,
+      "fail_transition": "Stop the superseded hybrid line after causal trace review and retain the mainline Portfolio/Critic result.",
+      "minimum_improved_tasks": 1,
+      "pass_transition": "Run a separately frozen 12-task x 20-episode paired matrix for the selected hybrid.",
+      "require_nonnegative_net_rescues": true
+    },
+    "status": "frozen_before_outcomes",
+    "supersedes": {
+      "disposition": "technical_abort_before_first_memory_action",
+      "incident_report": "reports/memory_research/HYBRID_GROUNDED_SMOKE_V1_TECHNICAL_ABORT_20260823.json",
+      "protocol_id": "hybrid_grounded_smoke_v1"
+    },
+    "tasks": [
+      "PickXtimes",
+      "BinFill",
+      "PickHighlight",
+      "VideoRepick",
+      "VideoUnmaskSwap",
+      "ButtonUnmaskSwap"
+    ]
+  },
+  "provenance": {
+    "artifact_verification": "full",
+    "artifacts": {
+      "policy_checkpoint": {
+        "files_content_verified": 19,
+        "files_in_manifest": 19,
+        "manifest_path": "/code/rosclaw/rosclaw_memory/configs/robomme/manifests/ckpt_symbolic_grounded_subgoal_79999.sha256.json",
+        "manifest_sha256": "4aaba73509277e5c30bf3a936293858227c973b9f7dcd426d3b96dd6e3dc5301",
+        "root_sha256": "ae25c483a41d82b3f07ef6cf05f9267d7a67e88a22ac251903e4ee8e201c5d8e"
+      },
+      "qwen_base": {
+        "files_content_verified": 29,
+        "files_in_manifest": 29,
+        "manifest_path": "/code/rosclaw/rosclaw_memory/configs/robomme/manifests/qwen3_vl_4b_instruct.sha256.json",
+        "manifest_sha256": "010ea25abe1cb8ca1c279418be286bdd580f9aef0949eee4f5467554d731bebf",
+        "root_sha256": "22f6ac20fc1e361ddb6a6e97d0000add4d58cd97850eee0479e3940a35787d01"
+      },
+      "qwen_grounded_adapter": {
+        "files_content_verified": 19,
+        "files_in_manifest": 19,
+        "manifest_path": "/code/rosclaw/rosclaw_memory/configs/robomme/manifests/qwenvl_grounded_subgoal_ckpt1200.sha256.json",
+        "manifest_sha256": "092c971ef19da25d1d807f093719a50813f80b3c19e08aabec439ff22db896c0",
+        "root_sha256": "e695f01195f50689b89b93cf556094c6dc7e9a5c12f5cfa5316eb069e7679c3d"
+      }
+    },
+    "freeze_sha256": "5e9b871919b89221a2bf97b0259bde29926a7fceadbe201e9ab46ea75874b206",
+    "implementation_sha256": {
+      "/code/rosclaw/rosclaw_memory/reports/memory_research/HYBRID_GROUNDED_SMOKE_V1_TECHNICAL_ABORT_20260823.json": "83e3ed60be3fe4a5372bf6102e196e61b38ab60f1c239ec221b5078c388604ac",
+      "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_os/robomme_vla/provider_schema.py": "bca0356f3194737a8715c7a7d91b71b639a0e0b0e594f9736c19d40355e7e988",
+      "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_os/robomme_vla/rosclaw_memory_provider.py": "77b594f202df33235e9aa5963ef769c695b769dc582075d892563819df910216",
+      "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/evaluation/hybrid_smoke.py": "a560c34575bcbe15c02a37cfd006932b3ec4caf69357272d631723fc13b7aae2",
+      "/code/rosclaw/rosclaw_memory/rosclaw/tests/memory_research/test_hybrid_predictor_lifecycle.py": "49eacd9bd1026d97fca712a260d288183ffb32b89203e5a810bc4f638e16100d",
+      "/code/rosclaw/rosclaw_memory/scripts/memory_research/eval_hybrid_grounded_smoke.py": "52e3b03eea7012f9794c189881410fd528838a8114f936a0b2187750729046ae",
+      "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_hybrid_grounded_smoke.sh": "732baff4ab259bef857abb980c17f36ec5107cec2ef1bda25a872169bf0daf42",
+      "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_hybrid_grounded_smoke_v2.sh": "8615866c6a205d0eb067bc79b5768dee9b10d169a6761f60358d3baef71c8d57",
+      "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/eval.py": "12af43697dedea9bcee42e97590b965ce2d55f92b7aa1111e65fe517918fcc47",
+      "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor.py": "621dd6304b63e2aac62540189abbd01dbfbb6cfd101997b8fb07c2c709dc641f",
+      "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor_rosclaw.py": "174f08c1df02062cc397440c185e108f95c8700416e547542f64ad9a6130659f"
+    },
+    "protocol_sha256": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9"
+  },
+  "schema_version": "rosclaw.hybrid_grounded_smoke_report.v1",
+  "status": "STOP_HYBRID_AFTER_SMOKE"
+}

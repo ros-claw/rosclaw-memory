@@ -1,0 +1,32 @@
+ARG RUNTIME_BASE_IMAGE=rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v5b
+FROM ${RUNTIME_BASE_IMAGE}
+
+ARG ENVIRONMENT_MANIFEST_SHA256
+ARG PARENT_IMAGE_CONTENT_ID=sha256:c6a60e716500a52ba7fcdf3cbe892a8e8773dc48f2c929d4f66e848e80e46cf8
+
+USER root
+
+COPY repro/manifests/patternlock_gpu_environment_v1.json /opt/rosclaw-repro/repro/manifests/patternlock_gpu_environment_v1.json
+COPY assets/checkpoints/patternlock_v1r1.manifest.json /opt/rosclaw-repro/assets/checkpoints/patternlock_v1r1.manifest.json
+COPY assets/checkpoints/patternlock_v1r1.execution_companion.json /opt/rosclaw-repro/assets/checkpoints/patternlock_v1r1.execution_companion.json
+COPY scripts/preflight_patternlock_gpu_repro.py /opt/rosclaw-repro/scripts/preflight_patternlock_gpu_repro.py
+
+RUN set -eu; \
+    /opt/python311/bin/python -c \
+      "import hashlib,json,pathlib; m=json.load(open('/opt/rosclaw-repro/assets/checkpoints/patternlock_v1r1.execution_companion.json', encoding='utf-8')); f=m['files'][0]; b=f['content_utf8'].encode(f['encoding']); assert len(b)==f['size_bytes']; assert hashlib.sha256(b).hexdigest()==f['sha256']; p=pathlib.Path(f['runtime_path']); p.parent.mkdir(parents=True, exist_ok=True); (p.parent/'79999').mkdir(exist_ok=True); p.write_bytes(b); assert p.read_bytes()==b"; \
+    chmod a+r /opt/rosclaw-repro/repro/manifests/patternlock_gpu_environment_v1.json \
+      /opt/rosclaw-repro/assets/checkpoints/patternlock_v1r1.manifest.json \
+      /opt/rosclaw-repro/assets/checkpoints/patternlock_v1r1.execution_companion.json \
+      /opt/rosclaw-repro/scripts/preflight_patternlock_gpu_repro.py \
+      /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/history_config.txt; \
+    chmod a+rx /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs \
+      /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts \
+      /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite \
+      /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal \
+      /code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999
+
+LABEL org.rosclaw.environment-manifest-sha256="${ENVIRONMENT_MANIFEST_SHA256}" \
+      org.rosclaw.parent-image-content-id="${PARENT_IMAGE_CONTENT_ID}" \
+      org.rosclaw.build.recipe="runtime-companion-v6"
+
+USER 65532:65532

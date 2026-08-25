@@ -1,0 +1,12 @@
+{
+  "schema_version": "rosclaw.selective_specialist_registry_validation.v1",
+  "generated_at": "2026-08-24T12:28:57.663405+08:00",
+  "valid": true,
+  "errors": [],
+  "registry_sha256": "004772e532d07d7a42a5f623c2bea1f1df7d6b807d1de5afd4620568eba936a7",
+  "algorithm_sha256": "05d8e40ac8d5a27025f7538059e0800084ac2beb4b4f408ec52fd94c8f72d423",
+  "specialist_count": 1,
+  "qualified_specialist_count": 1,
+  "default_decision": "BYPASS",
+  "test_outcomes_used_for_selection": false
+}

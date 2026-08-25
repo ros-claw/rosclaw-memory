@@ -1,0 +1,30 @@
+{
+  "schema_version": "rosclaw_memory.final_closeout_data_validation.v1",
+  "status": "READY_TO_SHARE_WITH_MANDATORY_CAVEATS",
+  "validated_at": "2026-08-24T17:18:00+08:00",
+  "checks": {
+    "independent_evidence_audit": "PASS",
+    "manifest_files_checked": 30,
+    "experiment_ledger": "READY",
+    "migration_audit": "PASS",
+    "local_packaging_rehearsal": "PASS",
+    "local_container_rehearsal": "PASS_WITH_EXTERNAL_CLEAN_ROOM_NOT_CLAIMED",
+    "local_container_audit": "PASS",
+    "local_container_gpu_passthrough": "PASS; all four GPUs visible with network disabled, read-only root, dropped capabilities and NoNewPrivs",
+    "local_gpu_execution": "BLOCKED_MISSING_CHECKPOINT_AND_FROZEN_GPU_IMAGE",
+    "release_commit_present": false,
+    "integrated_result_present": false,
+    "external_clean_room_present": false,
+    "organizer_validation_present": false
+  },
+  "mandatory_caveats": [
+    "PatternLock and VideoUnmask public-test results are local public-test evidence, not organizer-heldout scores.",
+    "Selective Full16 1283/2400 is an exact projection, not an integrated execution.",
+    "The local rehearsal is not an external clean-room reproduction.",
+    "The hardened local Docker rehearsal is same-host CPU evidence replay, not a fresh external GPU execution.",
+    "Local GPU execution is blocked because both the exact manifest-bound checkpoint tree and a matching frozen full simulator image are absent; no branch was started.",
+    "The worktree has no bound release commit/tag yet, so external reproduction cannot cite a final code identity.",
+    "Hybrid Grounded V2 is a negative result and must remain visible.",
+    "No real-robot result exists."
+  ]
+}

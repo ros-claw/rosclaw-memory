@@ -1,0 +1,20 @@
+{
+  "schema_version": "rosclaw_memory.checkpoint_execution_companion.v1",
+  "status": "FROZEN_EXECUTION_COMPANION",
+  "checkpoint_id": "patternlock_v1r1_symbolic_grounded_subgoal_79999",
+  "checkpoint_tree_file_count_unchanged": 19,
+  "files": [
+    {
+      "name": "history_config",
+      "source_relation": "sibling of the 79999 checkpoint directory",
+      "runtime_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/history_config.txt",
+      "encoding": "utf-8",
+      "content_utf8": "symbolic-grounded-subgoal.yaml",
+      "trailing_newline": false,
+      "size_bytes": 30,
+      "sha256": "1b9af4abe83ec1dc4a0bb3d4945dda51e47084256fbace33f95fa6337cefd3a4"
+    }
+  ],
+  "redistribution": "bundled as a 30-byte execution selector; model parameters remain external",
+  "execution_gate": "declared content, size and SHA-256 must match the materialized read-only runtime file"
+}

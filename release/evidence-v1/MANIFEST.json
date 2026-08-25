@@ -1,0 +1,961 @@
+{
+  "schema_version": "rosclaw_memory.evidence_manifest.v1",
+  "status": "FROZEN_RELEASE_CANDIDATE",
+  "generated_at": "2026-08-24T07:09:07.392634+00:00",
+  "freeze_policy": "append-only; never replace original result bytes",
+  "artifacts": [
+    {
+      "file": "HYBRID_GROUNDED_SMOKE_V2_COMPLETION.SEAL.json",
+      "logical_source": "reports/memory_research/HYBRID_GROUNDED_SMOKE_V2_COMPLETION.SEAL.json",
+      "role": "negative_result",
+      "size_bytes": 3333,
+      "sha256": "4cade0ebbcccaa87c09ff2b5dadc3518bb11e2265750ee23a4ba517725834838"
+    },
+    {
+      "file": "HYBRID_GROUNDED_SMOKE_V2_LIVE.json",
+      "logical_source": "reports/memory_research/HYBRID_GROUNDED_SMOKE_V2_LIVE.json",
+      "role": "negative_result",
+      "size_bytes": 16527,
+      "sha256": "32d7af002123ff3ae83f349b75a62e4a4e9328b0c6f464eed2952f23c2baee3c"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.SEAL.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.SEAL.json",
+      "role": "validation_or_seal",
+      "size_bytes": 492,
+      "sha256": "aec4fd628679c5d0176fba354aa191628c3ecf61041b70ca09a5d1fc26bca7e5"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.json",
+      "role": "patternlock_evidence",
+      "size_bytes": 441173,
+      "sha256": "743a7f55948cd640a201927a4cc078c4d64d65ff2377e6e833fac1ae42eac6ce"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+      "role": "patternlock_evidence",
+      "size_bytes": 1255484,
+      "sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_VALIDATION.SEAL.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_VALIDATION.SEAL.json",
+      "role": "validation_or_seal",
+      "size_bytes": 547,
+      "sha256": "e08d7cf2aca9e26de5ce39f90515b81098c4254366bbbd64145617fdce7f9afa"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_VALIDATION.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_VALIDATION.json",
+      "role": "validation_or_seal",
+      "size_bytes": 32577,
+      "sha256": "224d94a3390f29fdff9e10b700b8d1b1de91c4568dc4decbb457223be22751ef"
+    },
+    {
+      "file": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1_PREFLIGHT_FAILURE.json",
+      "logical_source": "reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1_PREFLIGHT_FAILURE.json",
+      "role": "terminal_failure_history",
+      "size_bytes": 1905,
+      "sha256": "e16f3d5425ccf73c6d6aabb4bf0bb3744ee690cb2ad42b2c885e7147c4eba1bf"
+    },
+    {
+      "file": "PORTFOLIO_FORMAL_AUDIT_LIVE.json",
+      "logical_source": "reports/memory_research/PORTFOLIO_FORMAL_AUDIT_LIVE.json",
+      "role": "formal_portfolio",
+      "size_bytes": 42602,
+      "sha256": "9729d4ff40c85f52fa07ce0b351d92c8a18ab702696be4fac1331aa3ffbd0da3"
+    },
+    {
+      "file": "PRECOMMIT_FULL16_V1_BASELINES.SEALED.json",
+      "logical_source": "reports/memory_research/PRECOMMIT_FULL16_V1_BASELINES.SEALED.json",
+      "role": "formal_portfolio",
+      "size_bytes": 748,
+      "sha256": "896e3b1cdd6d86b06818044a924b559e4140313f4150ee5b04cf46c446b798b5"
+    },
+    {
+      "file": "PRECOMMIT_FULL16_V1_BASELINES.json",
+      "logical_source": "reports/memory_research/PRECOMMIT_FULL16_V1_BASELINES.json",
+      "role": "formal_portfolio",
+      "size_bytes": 3816109,
+      "sha256": "0eca0337c3e0b268841c9aa95dd1d4641223dd498e6670d4dc750b23630a2d0e"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_AUTHORITY.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_AUTHORITY.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 1951,
+      "sha256": "351fb76794a4f3787973d8f538453ce0a8717b97d4c975655e0dcce268c58aea"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_RESULT.SEAL.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_RESULT.SEAL.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 478,
+      "sha256": "b17d7fdecf542b9705ab3acdb7395875788c0cf827c669a95c971028303d0c84"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_RESULT.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_RESULT.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 113618,
+      "sha256": "84ccc7b838341b7935810de8bc576165bb22f814dbec9f142406bcf725e462e4"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_VALIDATION.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_OFFICIAL_TEST_FORMAL_V2_VALIDATION.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 1959,
+      "sha256": "ff0bd057a8f2743978d7abfafc193490c6ead0db7b69bac953585a99b2eb0321"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_AUTHORITY.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_AUTHORITY.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 2242,
+      "sha256": "6bc73e9929d42d01cebe012fff11a958944e9d5df6e7a597a0bf3b60553d0c34"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_RESULT.SEAL.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_RESULT.SEAL.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 46137,
+      "sha256": "5846804eaa204f8b3e480eb6d43498078953fafb19fe37ab8a84bd2a9ea102c2"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_RESULT.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_RESULT.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 281826,
+      "sha256": "77a8b8d6a4248c88e7e634e43650485fdd15eee14dd15112a615b66845340fbe"
+    },
+    {
+      "file": "ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_VALIDATION.json",
+      "logical_source": "reports/memory_research/ROBOMME_MEMORY_FINAL_V1_VAL_FORMAL_V4_VALIDATION.json",
+      "role": "videounmask_evidence",
+      "size_bytes": 46945,
+      "sha256": "7f63be9e02ccf9b5f71dbf612eb8b90db0948079b40b3a354b88cff045606c67"
+    },
+    {
+      "file": "SELECTIVE_SPECIALIST_REGISTRY_V1_VALIDATION.json",
+      "logical_source": "reports/memory_research/SELECTIVE_SPECIALIST_REGISTRY_V1_VALIDATION.json",
+      "role": "validation_or_seal",
+      "size_bytes": 481,
+      "sha256": "fe3591c5ebc5762d97960e81cd8c95d69f0423e263be5920275c857a70d9b644"
+    },
+    {
+      "file": "STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.SEAL.json",
+      "logical_source": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.SEAL.json",
+      "role": "validation_or_seal",
+      "size_bytes": 747,
+      "sha256": "b4a7eb7f6a59e77e246f7af97a7e0e7856e37ab21064f71ebb7c7054b46be218"
+    },
+    {
+      "file": "STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.json",
+      "logical_source": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.json",
+      "role": "patternlock_evidence",
+      "size_bytes": 597948,
+      "sha256": "b06887c6029efd2e4633602567947984721d675c0510f9fb7c7ea539190523c4"
+    },
+    {
+      "file": "STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_VALIDATION.SEAL.json",
+      "logical_source": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_VALIDATION.SEAL.json",
+      "role": "validation_or_seal",
+      "size_bytes": 663,
+      "sha256": "a3608a522d7581d55a7fafc4249b61d647791d9f8e383107cb5be89d92c55d8e"
+    },
+    {
+      "file": "STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_VALIDATION.json",
+      "logical_source": "reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12_VALIDATION.json",
+      "role": "validation_or_seal",
+      "size_bytes": 35250,
+      "sha256": "246fa05c3014b36d850643887ac4b6c9bab56b19ff0c9cb6d596f4ffd72fdf3e"
+    },
+    {
+      "file": "patternlock_official_test_selective_v1r1.FROZEN.json",
+      "logical_source": "configs/robomme/patternlock_official_test_selective_v1r1.FROZEN.json",
+      "role": "protocol_or_registry",
+      "size_bytes": 55057,
+      "sha256": "a14db7e16f445e8b1d982585653d16a386b1960bf02b6bcc26ab77c9f91b7435"
+    },
+    {
+      "file": "patternlock_official_test_selective_v1r1.json",
+      "logical_source": "configs/robomme/patternlock_official_test_selective_v1r1.json",
+      "role": "protocol_or_registry",
+      "size_bytes": 32566,
+      "sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b"
+    },
+    {
+      "file": "portfolio_formal_16x50x3_20260727.json",
+      "logical_source": "configs/robomme/portfolio_formal_16x50x3_20260727.json",
+      "role": "formal_portfolio",
+      "size_bytes": 4649,
+      "sha256": "1dad550402a69411e7d61bf603404ecf9dadb1446aeffb47cb5843fd5b3fd8a2"
+    },
+    {
+      "file": "selective_specialist_registry_v1.FROZEN.json",
+      "logical_source": "configs/robomme/selective_specialist_registry_v1.FROZEN.json",
+      "role": "protocol_or_registry",
+      "size_bytes": 3984,
+      "sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48"
+    },
+    {
+      "file": "structured_trajectory_patternlock_hard_confirmation_v12.FROZEN.json",
+      "logical_source": "configs/robomme/structured_trajectory_patternlock_hard_confirmation_v12.FROZEN.json",
+      "role": "protocol_or_registry",
+      "size_bytes": 5808,
+      "sha256": "4cdffb2ee63c00442153e0001d3bb6fbfaf5ef73547e93a6e0b77780f32de466"
+    },
+    {
+      "file": "structured_trajectory_patternlock_hard_confirmation_v12.json",
+      "logical_source": "configs/robomme/structured_trajectory_patternlock_hard_confirmation_v12.json",
+      "role": "protocol_or_registry",
+      "size_bytes": 20923,
+      "sha256": "5bac7a48c4452c67b391b679897d527bf83a49447aafa9ff03709982922d832f"
+    }
+  ],
+  "bindings": {
+    "patternlock_protocol_sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b",
+    "schedule_sha256": "5119a12a712142b8229a696394faf2436f728cc011a40aecd219500ae7e78b84",
+    "rollout_seeds": [
+      7,
+      42,
+      123
+    ],
+    "compiler_source_tree_sha256": "47d4f0a5166b26fd4f5bcae780083602f484df891bb7f3a40d5f9578d7cd55e2",
+    "compiler_bindings": {
+      "contract": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/patternlock_official_test_selective_v1_contract.py",
+        "sha256": "48f79e35b8bc397c1e0dd2682bc1fed6f1de82c94ac61646459fb75b20e1b04e"
+      },
+      "preflight": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/prepare_patternlock_official_test_selective_v1.py",
+        "sha256": "e5c55e29bb84f8aac621d47f2bf5cdd321e71804b8cb37cec3258930a56e2cc6"
+      },
+      "runner": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_patternlock_official_test_selective_v1.py",
+        "sha256": "5e1219e2c8e05c6e405370c9c3634b20c51468e78c927a921fffe646b8e428a2"
+      },
+      "validator": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/validate_patternlock_official_test_selective_v1.py",
+        "sha256": "68e287c9ce5ee43e26356ef4f378b599351e7f71a85ef68e09df03a4f35885ec"
+      },
+      "launcher": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/launch_patternlock_official_test_selective_v1.sh",
+        "sha256": "7f5440dad365663ba35d5f5f688d62f910f2a38e2699428d075bc16c7bbfb641"
+      },
+      "authority": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory/policy/authority.py",
+        "sha256": "0132d42722dcae2de623c393bd10241d4bff8d81bd0e499ddd9c472d895a1d27"
+      },
+      "event_writer": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/intervention/query_conditioned_event_capsule_v1.py",
+        "sha256": "ae9f3c6f57b0bc4eb168c8bf8f0e1ec167a08122d0a49ff9d3f504f63c13571b"
+      },
+      "structured_compiler": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/intervention/structured_trajectory_memory_v1.py",
+        "sha256": "77d0c9b092e6f9021e7eb1e4b2af0cd7e9df6e216c321e7cde6a73d865dad4cf"
+      },
+      "v9_preflight_engine": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/prepare_structured_trajectory_closed_loop_patternlock_screen_v9.py",
+        "sha256": "194e6dcab019e9944333f00ee8a074c8f0b0ea47a545ea6125c21b9a5468bcf7"
+      },
+      "v9_runner_engine": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_structured_trajectory_closed_loop_patternlock_screen_v9.py",
+        "sha256": "590becd60ff16cbd96f03b04f50705f47c4a1e6ef239a7c7094eb21b9a62ac38"
+      },
+      "v9_runner_base": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_visual_history_capsule_auto_retrieval_v2.py",
+        "sha256": "71fbbeb4acc6796ba2d488bd4c48266e13e0b42c75268944e0b9c55ce95ad5c7"
+      },
+      "branch_replay": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory/policy/branch_replay.py",
+        "sha256": "f4088f805f7c25f52ab03bc226b8f51a0789719d936a17e078bca133752d8658"
+      },
+      "source_runtime_boundary": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/content/robomme_multitask_source_runtime_bound_v1.py",
+        "sha256": "781a18a869bccaf53d62c9b3f40e54fda414a1f680a6f144a8f050eb627c9c7f"
+      },
+      "official_env_runner": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/env_runner.py",
+        "sha256": "57ab5cf4e42bdff12c6bd9bff93927f3e097b190e07dfe9622c1969104a4bd18"
+      },
+      "v1r1_contract": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/patternlock_official_test_selective_v1r1_contract.py",
+        "sha256": "0dbcda0cede1e5320d98e5c1c2061e8a43c2fdc074b0ca22f5473e6b6f673321"
+      },
+      "v1r1_preflight": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/prepare_patternlock_official_test_selective_v1r1.py",
+        "sha256": "c1eb149b91415afb14133a5d398125bbb13b9f65ac7d97eeabf54201a03c1937"
+      },
+      "v1r1_runner": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_patternlock_official_test_selective_v1r1.py",
+        "sha256": "ea160c9958b98ddba5d6f3e41281217c455a30704522dd3b7f9243f8ee4fabab"
+      },
+      "v1r1_validator": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/validate_patternlock_official_test_selective_v1r1.py",
+        "sha256": "7cd723771dd783768e71cf4e5974aa12819f474070a254f527cbafd1beff1d34"
+      },
+      "v1r1_launcher": {
+        "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/launch_patternlock_official_test_selective_v1r1.sh",
+        "sha256": "7e2160f1288bfae1182f9e5f325b4520c6b2b413ba661c380725dd7681534639"
+      }
+    },
+    "environment_source_tree_sha256": "70b6c5a82073b3ad94753d82a9145ebc59612f7358b0984ac17fedbcee64c234",
+    "environment_bindings": {
+      "policy_server": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/scripts/serve_policy.py",
+        "sha256": "8174f5ba7dd8a0e84c0ad39315ec6617c1f30a1911b154c590f5d486a620163f"
+      },
+      "official_client": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/eval.py",
+        "sha256": "766224fffeddcbdb7a043e67f8b7e2caca8cc3480e875f4058a073aab800c376"
+      },
+      "official_env_runner": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/env_runner.py",
+        "sha256": "57ab5cf4e42bdff12c6bd9bff93927f3e097b190e07dfe9622c1969104a4bd18"
+      },
+      "official_client_utils": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/utils.py",
+        "sha256": "46adc8118b02a79e40a3cc448b7dac6d418e69699cccf97095e301a8de45fdde"
+      },
+      "official_subgoal_predictor": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor.py",
+        "sha256": "621dd6304b63e2aac62540189abbd01dbfbb6cfd101997b8fb07c2c709dc641f"
+      },
+      "patternlock_environment": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+        "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+      },
+      "policy_implementation": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/policy.py",
+        "sha256": "fd7852a99853908b388363094077b5c6ee550a8eb2779982bc52d61cdd7671c7"
+      },
+      "robomme_policy_implementation": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py",
+        "sha256": "03399267aaded399cc29fdc69d8e4a9d5d34b120b589f9202a79dc2c92ee88cb"
+      },
+      "policy_environment_source_0000": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/__init__.py",
+        "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+      },
+      "policy_environment_source_0001": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/action_chunk_broker.py",
+        "sha256": "019b9d69cb26cc681331a2f95dbe60a2cc7b02d6d309c5d15b6457ab39798234"
+      },
+      "policy_environment_source_0002": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/base_policy.py",
+        "sha256": "88e98e0f06293f3c4767db675061664c4bba12f87242ba1e64377d1b8de8069e"
+      },
+      "policy_environment_source_0003": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/image_tools.py",
+        "sha256": "d48b4bd7f44e79fe6db8a8e07c9161144fa250be686e1245014a8b47e6171977"
+      },
+      "policy_environment_source_0004": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/image_tools_test.py",
+        "sha256": "4df4b0ba0b95ba5e47160039c3e837a64d50c802b419a588211dffbaa732589c"
+      },
+      "policy_environment_source_0005": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/msgpack_numpy.py",
+        "sha256": "c04568948fcee52b691e3be4b6cffb759f7e79ad67530fcd5d23095a0d13c057"
+      },
+      "policy_environment_source_0006": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/msgpack_numpy_test.py",
+        "sha256": "2c6dd236720dae716d7bdf842b7d506a165e9563bf9d4376c95289269adcb973"
+      },
+      "policy_environment_source_0007": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/runtime/agent.py",
+        "sha256": "b559885afd9645a91b9b6ee12a28513295474f987d11b16610fc0479dbe6de5b"
+      },
+      "policy_environment_source_0008": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/runtime/agents/policy_agent.py",
+        "sha256": "c4d63952d1954bd4b72a3122223df36794812fea74cf1c7023433b5a90473c1c"
+      },
+      "policy_environment_source_0009": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/runtime/environment.py",
+        "sha256": "1c12e5054b3401dec5f1f8b71eef0f625cb60e2b50784dcf19afa32c77107a7e"
+      },
+      "policy_environment_source_0010": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/runtime/runtime.py",
+        "sha256": "3daa242a9ce61ffb210789ef3ba6b1e3cade9de757fcd36af7b174c530345ea8"
+      },
+      "policy_environment_source_0011": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/runtime/subscriber.py",
+        "sha256": "d269a2af8ec4056beb310e5c3c97d4468af01549c7ef80dd905652d8ac64f85b"
+      },
+      "policy_environment_source_0012": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/packages/openpi-client/src/openpi_client/websocket_client_policy.py",
+        "sha256": "26b71222912f082d2b98f081d78b48bedd6aba001c40ea19b6ac8f719ca49190"
+      },
+      "policy_environment_source_0013": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "policy_environment_source_0014": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/dataset_builder/build_robomme_dataset.py",
+        "sha256": "fc5157bafd614cb6324c03e2dccb0367f112cea51f36e22ad93da14db8195b2f"
+      },
+      "policy_environment_source_0015": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/dataset_builder/build_vlm_subgoal_dataset_memer.py",
+        "sha256": "40e7943fb7fe2851490da81abf5426df1ab6c0270f504a2362b33978058dd3ac"
+      },
+      "policy_environment_source_0016": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/dataset_builder/build_vlm_subgoal_dataset_qwenvl.py",
+        "sha256": "200dc0821fab521c1b3a6fac2f9c7674b2d4290b865fef8ad33c791fa2556b92"
+      },
+      "policy_environment_source_0017": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/dataset_builder/robomme_h5_utils.py",
+        "sha256": "6b34ca722443c39b8c648e3d3f3303bcf42b059053e68c87d2488e077a718fae"
+      },
+      "policy_environment_source_0018": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/dataset_builder/vlm_subgoal_dataset_base.py",
+        "sha256": "fff856ff2d7107874a3a69210f7877a26fb597756cfcfbaafbeb56f23821c8c5"
+      },
+      "policy_environment_source_0019": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/config/utils.py",
+        "sha256": "bd73f9a79640ffb4d09ef2dd60ce569d616e900082e401f61b0674fe2baa89c7"
+      },
+      "policy_environment_source_0020": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/integration/history_gemma.py",
+        "sha256": "994857234de7c8edbbee72bbcaef21ed47acf0aa0be39755a472fe325984e927"
+      },
+      "policy_environment_source_0021": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/integration/history_observation.py",
+        "sha256": "f51d54a0ea6cb77d1c159abdd8f282b8a7e1292981984cf244c8134ab275e1f8"
+      },
+      "policy_environment_source_0022": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py",
+        "sha256": "3ac2f7a62fea6b4a8cac302ce6ff267d7bb55f0435721e67b7929114d86804d1"
+      },
+      "policy_environment_source_0023": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/integration/utils.py",
+        "sha256": "097941e87e6629f9baaae3d9f54490fce475084948401af7b85d2d880d4a15e9"
+      },
+      "policy_environment_source_0024": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/mem_encoder.py",
+        "sha256": "a353328fdac81b2b47a9ad680463adf63b1f9b16c72e859929a4962f5513c648"
+      },
+      "policy_environment_source_0025": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/percep_mem.py",
+        "sha256": "29dd6c1c0e5dd41551558c6b5b4066b818f0b496aadb9b9b1d96c0d6678024c9"
+      },
+      "policy_environment_source_0026": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/recur_mem.py",
+        "sha256": "2d9da8706c96900a6c2a6777a3550ee7547c5375455ca4e5aba9969aabb9c42a"
+      },
+      "policy_environment_source_0027": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/rmt.py",
+        "sha256": "3d88cac9503dcd1f40e3d9383fd136656dc250326914ff33d7809ce621ed2370"
+      },
+      "policy_environment_source_0028": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/ttt.py",
+        "sha256": "21d10bd7c1b86044923f6d97e64d0bbb34ca518b4b0f6bea3dfadc4e78a32237"
+      },
+      "policy_environment_source_0029": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/models/representation/utils.py",
+        "sha256": "e8fc4f3ad494803afac7b9953d23ecf78affc1b2c41635b53941d947eadbabb3"
+      },
+      "policy_environment_source_0030": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/policy.py",
+        "sha256": "fd7852a99853908b388363094077b5c6ee550a8eb2779982bc52d61cdd7671c7"
+      },
+      "policy_environment_source_0031": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/policy_config.py",
+        "sha256": "2c500e6ea1b42569fb3574994e9b5ca8c8cf7e9825f702744e5e66e2abdedcd1"
+      },
+      "policy_environment_source_0032": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py",
+        "sha256": "03399267aaded399cc29fdc69d8e4a9d5d34b120b589f9202a79dc2c92ee88cb"
+      },
+      "policy_environment_source_0033": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/serving/websocket_policy_server.py",
+        "sha256": "b3f95e4ca5d137338ffe140510d96b73b5fa7c18ccdb54e83b27ab3d242af106"
+      },
+      "policy_environment_source_0034": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/shared/data_utils.py",
+        "sha256": "dda1583743528403aa97a4bde8c0305deacfb5a618c9c61937703e59ae76d27a"
+      },
+      "policy_environment_source_0035": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py",
+        "sha256": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7"
+      },
+      "policy_environment_source_0036": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/shared/posemb_3d.py",
+        "sha256": "65e232935010b0dfebb46288c74da7ce0ce638cc8db508cd56cfb84e72caba0b"
+      },
+      "policy_environment_source_0037": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/shared/siglip_tokenizer.py",
+        "sha256": "72fb842327467a4d7cb0f770a514278d67b20721c84d59c82e6cae25f4ce0858"
+      },
+      "policy_environment_source_0038": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/training/config.py",
+        "sha256": "a0c67b2608a65381f7b920e899781ed010e2a1a2e364293b2c6ee28b7d501df5"
+      },
+      "policy_environment_source_0039": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/training/dataloader.py",
+        "sha256": "c287a0a1389a9ce2e0ef760932d85cc7131da1c2a25e52b412cc44665d5844a0"
+      },
+      "policy_environment_source_0040": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/training/dataset.py",
+        "sha256": "54bdc8c383d4bcbf2c1ab4c9326213dca886f68b5a79805c1471976c819cd155"
+      },
+      "policy_environment_source_0041": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "policy_environment_source_0042": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/conftest.py",
+        "sha256": "626672e385fb276396c119e2220421065c58f8ec602401e8bf2ae509f9fffaf3"
+      },
+      "policy_environment_source_0043": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "policy_environment_source_0044": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/gemma.py",
+        "sha256": "ad2d77d689f33a2908cd062484c83af31041debb79722ee413cc1463c195faa9"
+      },
+      "policy_environment_source_0045": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/gemma_fast.py",
+        "sha256": "563c6e1ffd8afa31c406bcb8894a605e87df88f6c075d398d97a57af6bc3aefa"
+      },
+      "policy_environment_source_0046": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/lora.py",
+        "sha256": "bd98b70ae66eb0bd85976099f9f44c0f2b972e40ed158c6c1bef1047d351a37b"
+      },
+      "policy_environment_source_0047": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/lora_test.py",
+        "sha256": "a0f10525de7773310402b3ffa636e88ffff7035f3179b140aacc6809c122f085"
+      },
+      "policy_environment_source_0048": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/model.py",
+        "sha256": "a555d11c1fc0253a634b2de54f05cd188432227df70de260e63b0bfcdae62b11"
+      },
+      "policy_environment_source_0049": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/model_test.py",
+        "sha256": "f8e71f195045d4e3ef1ddfafb2337fa52e5aa2f89bce1fde62f5cbfb67121f21"
+      },
+      "policy_environment_source_0050": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/pi0.py",
+        "sha256": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342"
+      },
+      "policy_environment_source_0051": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/pi0_config.py",
+        "sha256": "3948022fad7cb16d898e855dd592856ff9d0d202dcea03d1d2c20829b8116804"
+      },
+      "policy_environment_source_0052": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/pi0_fast.py",
+        "sha256": "627332a555046f2744ef144c45f8bd3361a9820cf68854a4528d0fdbba7e9aa3"
+      },
+      "policy_environment_source_0053": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/pi0_test.py",
+        "sha256": "5082873014a7fc45fb8414f517909e1c24cdafea980a1fb612e0aea6058ed0fe"
+      },
+      "policy_environment_source_0054": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/siglip.py",
+        "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32"
+      },
+      "policy_environment_source_0055": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/tokenizer.py",
+        "sha256": "39130cb0a86e1e1f212ec59eb5cb8778c0a432909bc2d6b3ea207d210dbd7917"
+      },
+      "policy_environment_source_0056": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/tokenizer_test.py",
+        "sha256": "5abd179ce883420e39d4d18b33d0123290af752da243003aa48a3bc06dbb9517"
+      },
+      "policy_environment_source_0057": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/utils/fsq_tokenizer.py",
+        "sha256": "88866638ee4775f46a222561a957bd35e20600fe38c5888b587016ad77b1065f"
+      },
+      "policy_environment_source_0058": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models/vit.py",
+        "sha256": "d285d057636c3cba2d1fd3b37693b18075ad4b9c3b47bbde807c34c6c376ac93"
+      },
+      "policy_environment_source_0059": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/gemma_pytorch.py",
+        "sha256": "08fd8d750519f0fb44fc5173311e50a30f4c8f32c02e51244b4f8e47b32cd52f"
+      },
+      "policy_environment_source_0060": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/pi0_pytorch.py",
+        "sha256": "0c7b9f1de02ed886da49035e3fa1b38efea46eb6209489cb4f594f777f97b70c"
+      },
+      "policy_environment_source_0061": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/preprocessing_pytorch.py",
+        "sha256": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6"
+      },
+      "policy_environment_source_0062": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+        "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6"
+      },
+      "policy_environment_source_0063": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+        "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde"
+      },
+      "policy_environment_source_0064": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+        "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c"
+      },
+      "policy_environment_source_0065": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+        "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245"
+      },
+      "policy_environment_source_0066": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+        "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b"
+      },
+      "policy_environment_source_0067": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/aloha_policy.py",
+        "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d"
+      },
+      "policy_environment_source_0068": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/droid_policy.py",
+        "sha256": "7d0893555964d485e231f70084125084a99495705ddd74b29461229d524fff26"
+      },
+      "policy_environment_source_0069": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/libero_policy.py",
+        "sha256": "ad01e5be74516d9ec9aeb1f76294d5c9f7f7179a60f1f7fbbb35e7646534f81a"
+      },
+      "policy_environment_source_0070": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/policy.py",
+        "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20"
+      },
+      "policy_environment_source_0071": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/policy_config.py",
+        "sha256": "73a4814ecfbb76ba5ea26b5bfe2b1f39ab1966bb07b0cc1edad2f0072e59d69b"
+      },
+      "policy_environment_source_0072": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/policies/policy_test.py",
+        "sha256": "9dbb20963600367a7e7abfc97d1e326916777c57a87b39b1bc4070ba64676683"
+      },
+      "policy_environment_source_0073": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/serving/websocket_policy_server.py",
+        "sha256": "1370d345e6c3c5b8f15573050e485e60a5b423d1df33e24b237805e6b442b026"
+      },
+      "policy_environment_source_0074": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "policy_environment_source_0075": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/array_typing.py",
+        "sha256": "6524945566eab3eb97b75a6280ba4724617b4d028c55f05172b283c3de68a026"
+      },
+      "policy_environment_source_0076": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/download.py",
+        "sha256": "1fee4957a275ab632fd4dd98af240516a2a708da2db38a838132f05c04da425d"
+      },
+      "policy_environment_source_0077": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/download_test.py",
+        "sha256": "234ee70ab2501a1421f6c44cbd83c1e16747597023319ae1446bed9d44f17072"
+      },
+      "policy_environment_source_0078": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/image_tools.py",
+        "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767"
+      },
+      "policy_environment_source_0079": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/image_tools_test.py",
+        "sha256": "842374579dc9f4c2907da5e8bb555efe5a3f4902b659720c8e90115863dd59fe"
+      },
+      "policy_environment_source_0080": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/nnx_utils.py",
+        "sha256": "4da7111ba3011c4d1c381c9ed17257771df6a50ed89182647c3fb6f79208005e"
+      },
+      "policy_environment_source_0081": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/normalize.py",
+        "sha256": "6c2cea4946fb07e51801530400d2b2fd94730e195cd290d6b6960114eca9739d"
+      },
+      "policy_environment_source_0082": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/shared/normalize_test.py",
+        "sha256": "fda27a21cf37f337b12bcab71229407c2a349c5965c33f278bdc468ed03f58af"
+      },
+      "policy_environment_source_0083": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/checkpoints.py",
+        "sha256": "4401d1fa7aadc9c3c16ebe7864db71e017cd3dad755e052a26388dae3606c98c"
+      },
+      "policy_environment_source_0084": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/config.py",
+        "sha256": "3a108c09860afa60806b568af904ef830305caa643e1182ee87099ffa5cc3823"
+      },
+      "policy_environment_source_0085": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/data_loader.py",
+        "sha256": "e35acc93a1a43752d638595d1ed323cade471dee35031f48ec70a76a13e0a17b"
+      },
+      "policy_environment_source_0086": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/data_loader_test.py",
+        "sha256": "a0cf1bc293e8b0eb9bc5516bc05d30d9940da06c94fcfa1addca7267f8358815"
+      },
+      "policy_environment_source_0087": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/droid_rlds_dataset.py",
+        "sha256": "9480e75ab2dbcc16d9219ed0f0982b057e5ba555b1b2b5abc692956568bdc722"
+      },
+      "policy_environment_source_0088": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/misc/roboarena_config.py",
+        "sha256": "914acdd74ccf90e6779c13a5093140595c7e4f687e9e0b167439446a81d74c01"
+      },
+      "policy_environment_source_0089": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/optimizer.py",
+        "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa"
+      },
+      "policy_environment_source_0090": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/sharding.py",
+        "sha256": "08434b9375263b261a53cdae4ef69403135285ce02848a27e19adb401fc777b5"
+      },
+      "policy_environment_source_0091": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/utils.py",
+        "sha256": "026d714abc713faa2b93b26386c9d25f4e33f0ad1596d9a2e9ce22715b7bea2e"
+      },
+      "policy_environment_source_0092": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/training/weight_loaders.py",
+        "sha256": "82e6b2f928d08165d316a1b075ee9c24b11ae753198f655870fa96fe17ed9d52"
+      },
+      "policy_environment_source_0093": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/transforms.py",
+        "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4"
+      },
+      "policy_environment_source_0094": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/openpi/transforms_test.py",
+        "sha256": "d76f3ee8c5d7dc1c6fb6cb3b36b45ef30dd1de1ab5bc054bcb03deb79dcc06a8"
+      },
+      "policy_environment_source_0095": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "policy_environment_source_0096": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/DemonstrationWrapper.py",
+        "sha256": "1355727502a56a79d19e5dfd40519bcbbc7ddce48f9a823408db4c6a4760c9d1"
+      },
+      "policy_environment_source_0097": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/EndeffectorDemonstrationWrapper.py",
+        "sha256": "7b56560e6b04c8527125f9efc9b29e50ab959cc5639ef24a2cc8eda1ae4389ff"
+      },
+      "policy_environment_source_0098": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/FailAwareWrapper.py",
+        "sha256": "3fb395119818eb433704bd7b8132abba03e53468d0eca8ee494adf79163e1efd"
+      },
+      "policy_environment_source_0099": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/MultiStepDemonstrationWrapper.py",
+        "sha256": "3edbada86ca73c22cd2278553d86b3d4aa2f75b9b093eee12584ceb398c36f7c"
+      },
+      "policy_environment_source_0100": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/OraclePlannerDemonstrationWrapper.py",
+        "sha256": "6cde75c4fd0595536e6d305ebd2a39eac60a890467f7efd31b2bfb7945953ef5"
+      },
+      "policy_environment_source_0101": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/RecordWrapper.py",
+        "sha256": "fde84946b7f0411ca7955f7cb9bc3301ce04dc77f78a2ba39a4759f66d82032f"
+      },
+      "policy_environment_source_0102": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/__init__.py",
+        "sha256": "ec062441b5b06c2a6387b7374e80f205ea6f7a7d14ae5b0705a06462829b46c0"
+      },
+      "policy_environment_source_0103": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py",
+        "sha256": "f4db3e64bbbd3607eb6c28a9ba9f9fbfe90789cf18c2dcb1c570f8890f08ce33"
+      },
+      "policy_environment_source_0104": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/episode_dataset_resolver.py",
+        "sha256": "85402f17ca3fc13139c639dcd455c2f95b792611e71a795e4862d272a096281d"
+      },
+      "policy_environment_source_0105": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/logging_utils.py",
+        "sha256": "8992d80942a79af9c17ebd0a1784dd3c7c09142567de1dc697e099d05b605cb2"
+      },
+      "policy_environment_source_0106": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/BinFill.py",
+        "sha256": "8aea134ab670d23703bf01662df0a95a578a3b415918492b02522bc28a72cbb9"
+      },
+      "policy_environment_source_0107": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/ButtonUnmask.py",
+        "sha256": "7fae02b3bd250a083b1b08ce3f088d8dc1ebba71de8d0ece879ed5f48aaa5615"
+      },
+      "policy_environment_source_0108": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/ButtonUnmaskSwap.py",
+        "sha256": "d71057b3c66ef05e0bc0ed1c51753ddde41f34435910bef185d08c1f0913112d"
+      },
+      "policy_environment_source_0109": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/InsertPeg.py",
+        "sha256": "06e3e58b842cf3d66d1c1fd0801d1ed510e91d6a88d4f8bdaa110ecb704339ff"
+      },
+      "policy_environment_source_0110": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/MoveCube.py",
+        "sha256": "1ebf42689c91dfd5ae9ea121e6ef80d9ee627608cb4ce4369dcdd46627fbbdea"
+      },
+      "policy_environment_source_0111": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+        "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+      },
+      "policy_environment_source_0112": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PickHighlight.py",
+        "sha256": "f4201c641c2cbbb4e8830b59f5d989c93f3b0221906fd57e962dc4ef65cb228e"
+      },
+      "policy_environment_source_0113": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PickXtimes.py",
+        "sha256": "9ceb2ee672bfea57e1b038b4a2d70b2eafcf6711c9903c461e8682ded673c30d"
+      },
+      "policy_environment_source_0114": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/RouteStick.py",
+        "sha256": "4a02a052be72971032df4a0f6cb1acdcf552abfc86d4de31762fe4e04a30472e"
+      },
+      "policy_environment_source_0115": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/StopCube.py",
+        "sha256": "8e93578daafc119e586e1dec03ed4c46568f0519374ce82776e4da7627a2e32c"
+      },
+      "policy_environment_source_0116": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/SwingXtimes.py",
+        "sha256": "c16463e666a4783340b3dc96590c463061b01c466d0737f17af1c9f644517a92"
+      },
+      "policy_environment_source_0117": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoPlaceButton.py",
+        "sha256": "230add949c26d1f30e9730e681abea936e4028b02a10383dd4c13b41000e2422"
+      },
+      "policy_environment_source_0118": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoPlaceOrder.py",
+        "sha256": "9f28936d7dec87c319fcd917a84a80eac87cb30687f4b9be88d092553e24e9fa"
+      },
+      "policy_environment_source_0119": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoRepick.py",
+        "sha256": "e4f4a6856d85de42e25d17398afcc90595dd74e3f17328bff138772d1651ef3c"
+      },
+      "policy_environment_source_0120": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmask.py",
+        "sha256": "ffee21ff6946a96a22fdc2123b3d8d672a40f10010a6ef1c2b16c18156feeb75"
+      },
+      "policy_environment_source_0121": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmaskSwap.py",
+        "sha256": "dee98c4f048b4c3f3f7eb7ff1956a24efac41ee65d26140b872926bcf38fd34d"
+      },
+      "policy_environment_source_0122": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/__init__.py",
+        "sha256": "9e28824e78709c0be0c7a67c09762bb1d20f63e68ee69674d850d75c6cd3cf9b"
+      },
+      "policy_environment_source_0123": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/SceneGenerationError.py",
+        "sha256": "3694a0fb61dfd7c3f0b8dfdfda9aa035bab4ca28becf1fb5aa9f6c0d052c835b"
+      },
+      "policy_environment_source_0124": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/__init__.py",
+        "sha256": "aeac5813be4663e4769e414fa011751302dfdd4f01505aa8d895746c93505928"
+      },
+      "policy_environment_source_0125": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/adjacent.py",
+        "sha256": "7e20cd26c3203c66a5a1163f4436003c2502e3ba592b2e107f85979cdae33f5e"
+      },
+      "policy_environment_source_0126": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/choice_action_mapping.py",
+        "sha256": "663d25f87c40aa9ca0e76c932ddaea51aa37b88d8fe3ce6bf8f08f062b184830"
+      },
+      "policy_environment_source_0127": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/constant.py",
+        "sha256": "fb45dd77a3f5396be0406c36ce08bdccf350fd2ba105d6506199813d741eb3af"
+      },
+      "policy_environment_source_0128": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/difficulty.py",
+        "sha256": "9390a72c4e8e072c0078c942f442a97c1bb77e8f08e7f3d3a3fafd6e74abff72"
+      },
+      "policy_environment_source_0129": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/generate_sample_action.py",
+        "sha256": "d2338fc902ebcde20c818ea213a38a18472142caa702362cbc6779ac0bc5ff33"
+      },
+      "policy_environment_source_0130": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/object_generation.py",
+        "sha256": "c782464428bd552063f139f9c2684b114f4cd724d2e7967d56ee40d57e830163"
+      },
+      "policy_environment_source_0131": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/obschange.py",
+        "sha256": "a723b6c46852b031bbb5b8acf1380659d7c11e847b9cd2a6572d080870dd71a0"
+      },
+      "policy_environment_source_0132": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/oracle_action_matcher.py",
+        "sha256": "79cf65569dd27bd26642d5eb4d654f19e4eba9aade36e35ba5c04337db59375f"
+      },
+      "policy_environment_source_0133": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/planner-ref.py",
+        "sha256": "c92bf69a89161d1658d4ab4085df7bfcde68c898bd0ea0cc03e40fa50da45b35"
+      },
+      "policy_environment_source_0134": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/planner_denseStep.py",
+        "sha256": "beb54b06a8edb3dc8ae742a78c5b3c8193255a6a88a358b659daff55490854f1"
+      },
+      "policy_environment_source_0135": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/planner_fail_safe.py",
+        "sha256": "444c52bc2ec3b7f119804b810eaafcc6251142dcc37116f0bedfddc744246451"
+      },
+      "policy_environment_source_0136": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/reset_panda.py",
+        "sha256": "206bf936dcbca47fbdc28f43c6caa2f5fec48e6ecceeef644935644b16f2bd4c"
+      },
+      "policy_environment_source_0137": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/route.py",
+        "sha256": "9a6a07703056b3b3bfa2f6814659748749b9cdaf3dcc45038e3e547f10047878"
+      },
+      "policy_environment_source_0138": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/rpy_util.py",
+        "sha256": "5e28ceedea8b4c4a850d659e0f213d8989c4b205d47c75d07c9135cf45458d59"
+      },
+      "policy_environment_source_0139": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/save_reset_video.py",
+        "sha256": "2ef43605b9d49df752060935f39c9467b96b51047b7fb3152ad3d666bd7f815a"
+      },
+      "policy_environment_source_0140": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/segmentation_utils.py",
+        "sha256": "237129bf797207dcdb76cd5a344b41726e055817a1f69b5fe5337fbeb45350c7"
+      },
+      "policy_environment_source_0141": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/statechange.py",
+        "sha256": "c159096bd3e0b6ac3ce530f413615eeb1fadd54cce202f71728f5a4028e8bd05"
+      },
+      "policy_environment_source_0142": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_evaluate_func.py",
+        "sha256": "ff2e77e913f038752e26b23900a09ad7ec85a0513b1969eddb0e3efa7fa76989"
+      },
+      "policy_environment_source_0143": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_language.py",
+        "sha256": "ac76073cc1805794c4a60777492db361e8fc80f428a63e6433760b13cfb59ea9"
+      },
+      "policy_environment_source_0144": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_planner_func.py",
+        "sha256": "9001aeb9c679d5e71f334fbc87d73b40a1ed03d1a3297f4811213b4c874a0c0f"
+      },
+      "policy_environment_source_0145": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/task4recovery.py",
+        "sha256": "2248a03b91b04feca0378c8e6a4bfb46292fc30e96d7217e7e2201c99eb71e7b"
+      },
+      "policy_environment_source_0146": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/task_goal.py",
+        "sha256": "60a020f657cc89f67d8a3df2d95b19f8f0bfbf868b10b4db81b4d0ba12232223"
+      },
+      "policy_environment_source_0147": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/vqa_options copy.py",
+        "sha256": "ceaa8301f05f220bf406725a903577464b6e91224a7c6312169b219441cf1662"
+      },
+      "policy_environment_source_0148": {
+        "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/vqa_options.py",
+        "sha256": "63f00b3652decb297194c094ff353f59157f9bcb69314a977e5f97d03f04fd17"
+      }
+    },
+    "checkpoint_manifest": "assets/model_manifest.json",
+    "checkpoint_tree_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+    "checkpoint_file_count": 19
+  },
+  "repositories": {
+    "experiment_workspace_rosclaw": "bfb80071dda8c04a8f47e3ffe94874cc4166db73",
+    "experiment_robomme": "c2153ac0f2653cb7db8d03d5f8cf57ad70056a34",
+    "experiment_policy_learning": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+    "release_repository_base": "7584c4a528e6448e967fe265e715a8c1645f2aa5",
+    "robomme_official_main_observed_2026_08_24": "d57969fd30f8e8318fb67c389a848b3776724470"
+  },
+  "environment": {
+    "platform": "Linux-6.8.0-134-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "torch": "2.12.1",
+    "jax": null,
+    "cuda_reported_by_torch_build": "13.0"
+  },
+  "disclosures": [
+    "Release worktree is an untagged rc1 until clean-room reproduction passes.",
+    "The experiment policy-learning worktree was dirty; exact bound source hashes override commit identity.",
+    "The bundled evidence is local public official-test evidence, not organizer-heldout or leaderboard evidence.",
+    "V1 terminal preflight failure and the adapter-only V1R1 correction are retained."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "rosclaw_memory.r2_preflight_terminal_failure.v1",
+  "status": "TERMINAL_INFRASTRUCTURE_FAILURE",
+  "reproduction_level": "R2_SAME_HOST_GPU_CONTAINER_REHEARSAL",
+  "external_clean_room_claimed": false,
+  "public_branches_started": 0,
+  "failure_type": "PermissionError",
+  "failure_path": "/code/rosclaw/rosclaw_memory/reports/repro-input/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.json",
+  "failure_reason": "Frozen protocol preflight input retained owner-only permissions inside the non-root container.",
+  "authorized_fix_scope": "container input file permissions only",
+  "algorithm_or_science_changed": false,
+  "output_directory_reuse_authorized": false,
+  "next_attempt": "r2_runtime_preflight_v2"
+}

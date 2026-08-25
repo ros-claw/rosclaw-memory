@@ -1,0 +1,15 @@
+services:
+  evidence-audit:
+    build:
+      context: ..
+      dockerfile: repro/Dockerfile
+    network_mode: none
+    read_only: true
+    user: "65534:65534"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    tmpfs:
+      - /tmp

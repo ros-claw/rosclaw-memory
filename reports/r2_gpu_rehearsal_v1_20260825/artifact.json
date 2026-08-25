@@ -1,0 +1,1140 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "ROSClaw-Memory R2 GPU \u5bb9\u5668\u590d\u6f14\uff1a150 \u5206\u652f\u5b8c\u6574\u518d\u751f\u4e0e 94.67% \u6210\u7ee9",
+    "description": "Same-host hardened Docker GPU rehearsal, paired reproducibility analysis and external R3 handoff boundary.",
+    "generatedAt": "2026-08-25T19:45:00+08:00",
+    "cards": [
+      {
+        "id": "branch_card",
+        "description": "150 scheduled branches; original frozen run shown as paired context.",
+        "dataset": "headline",
+        "sourceId": "data_validation",
+        "metrics": [
+          {
+            "label": "R2 branch success rate",
+            "field": "r2_branch_rate",
+            "format": "percent"
+          },
+          {
+            "label": "Original",
+            "field": "original_branch_rate",
+            "format": "percent"
+          },
+          {
+            "label": "Delta",
+            "field": "branch_delta",
+            "format": "percent",
+            "signed": true
+          }
+        ]
+      },
+      {
+        "id": "majority_card",
+        "description": "At least two successful seeds among three for each of 50 episodes.",
+        "dataset": "headline",
+        "sourceId": "data_validation",
+        "metrics": [
+          {
+            "label": "R2 episode-majority",
+            "field": "r2_majority_rate",
+            "format": "percent"
+          },
+          {
+            "label": "Original",
+            "field": "original_majority_rate",
+            "format": "percent"
+          },
+          {
+            "label": "Delta",
+            "field": "majority_delta",
+            "format": "percent",
+            "signed": true
+          }
+        ]
+      },
+      {
+        "id": "agreement_card",
+        "description": "Paired binary outcome agreement across identical seed/episode/condition keys.",
+        "dataset": "headline",
+        "sourceId": "data_validation",
+        "metrics": [
+          {
+            "label": "Branch agreement",
+            "field": "agreement_rate",
+            "format": "percent"
+          },
+          {
+            "label": "Discordant branches",
+            "field": "discordant_count",
+            "format": "number"
+          },
+          {
+            "label": "McNemar p",
+            "field": "mcnemar_p",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "health_card",
+        "description": "Execution completeness and technical integrity, not scientific success.",
+        "dataset": "headline",
+        "sourceId": "data_validation",
+        "metrics": [
+          {
+            "label": "Terminal coverage",
+            "field": "terminal_coverage",
+            "format": "percent"
+          },
+          {
+            "label": "Technical errors",
+            "field": "technical_errors",
+            "format": "number"
+          },
+          {
+            "label": "Retries",
+            "field": "retries",
+            "format": "number"
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "rate_comparison_chart",
+        "title": "Original and R2 PatternLock success rates",
+        "subtitle": "Branch denominator 150; episode-majority denominator 50; descriptive comparison only",
+        "intent": "comparison",
+        "question": "Do the original and R2 runs occupy the same high-performance range?",
+        "rationale": "Four discrete same-unit rates are best shown as categorical bars; exact paired branch changes remain in tables.",
+        "comparisonContext": {
+          "baseline": "Original frozen public run",
+          "denominator": "150 branches or 50 episode clusters, as labeled",
+          "grain": "run \u00d7 metric",
+          "normalization": "successful units / scheduled units",
+          "semanticFamily": "reproducibility comparison",
+          "unit": "rate"
+        },
+        "type": "bar",
+        "dataset": "rate_comparison",
+        "sourceId": "data_validation",
+        "valueFormat": "percent",
+        "layout": "full",
+        "palette": {
+          "kind": "sequential",
+          "name": "blue"
+        },
+        "labels": {
+          "values": "all"
+        },
+        "settings": {
+          "groupMode": "single",
+          "orientation": "vertical",
+          "showValues": true,
+          "sort": "custom"
+        },
+        "surface": {
+          "surface": "card",
+          "viewMode": "both"
+        },
+        "encodings": {
+          "x": {
+            "field": "measure",
+            "type": "ordinal",
+            "label": "Run and metric"
+          },
+          "y": {
+            "field": "rate",
+            "type": "quantitative",
+            "format": "percent",
+            "label": "Success rate"
+          },
+          "tooltip": [
+            {
+              "field": "successes",
+              "type": "quantitative",
+              "label": "Successes"
+            },
+            {
+              "field": "trials",
+              "type": "quantitative",
+              "label": "Denominator"
+            },
+            {
+              "field": "run",
+              "type": "nominal",
+              "label": "Run"
+            },
+            {
+              "field": "metric",
+              "type": "nominal",
+              "label": "Metric"
+            }
+          ]
+        }
+      }
+    ],
+    "tables": [
+      {
+        "id": "run_table",
+        "title": "Original and R2 run comparison",
+        "subtitle": "Identical 150 branch keys and 50 episode clusters",
+        "dataset": "run_comparison",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "run",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "run",
+            "label": "Run",
+            "type": "text"
+          },
+          {
+            "field": "successes",
+            "label": "Branch successes",
+            "format": "number"
+          },
+          {
+            "field": "branch_rate",
+            "label": "Branch rate",
+            "format": "percent"
+          },
+          {
+            "field": "majority_successes",
+            "label": "Majority episodes",
+            "format": "number"
+          },
+          {
+            "field": "majority_rate",
+            "label": "Majority rate",
+            "format": "percent"
+          },
+          {
+            "field": "seed_summary",
+            "label": "Seed successes",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "id": "seed_table",
+        "title": "Seed-lane comparison",
+        "subtitle": "Each lane contains exactly 50 terminal episodes",
+        "dataset": "seed_comparison",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "seed",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "seed",
+            "label": "Seed",
+            "format": "number"
+          },
+          {
+            "field": "original_successes",
+            "label": "Original",
+            "format": "number"
+          },
+          {
+            "field": "r2_successes",
+            "label": "R2",
+            "format": "number"
+          },
+          {
+            "field": "delta",
+            "label": "Delta",
+            "format": "number",
+            "movement": true
+          }
+        ]
+      },
+      {
+        "id": "paired_table",
+        "title": "Four discordant branch outcomes",
+        "subtitle": "All other 146 paired branch outcomes are identical",
+        "dataset": "paired_changes",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "episode",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "seed",
+            "label": "Seed",
+            "format": "number"
+          },
+          {
+            "field": "episode",
+            "label": "Episode",
+            "format": "number"
+          },
+          {
+            "field": "old_outcome",
+            "label": "Original",
+            "type": "text"
+          },
+          {
+            "field": "r2_outcome",
+            "label": "R2",
+            "type": "text"
+          },
+          {
+            "field": "transition",
+            "label": "Transition",
+            "type": "text"
+          },
+          {
+            "field": "episode_majority_effect",
+            "label": "Majority effect",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "id": "episode_table",
+        "title": "Majority-sensitive episodes",
+        "subtitle": "Old hard failures, the remaining failure, and the single within-majority regression",
+        "dataset": "episode_changes",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "episode",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "episode",
+            "label": "Episode",
+            "format": "number"
+          },
+          {
+            "field": "original_seed_successes",
+            "label": "Original seeds",
+            "format": "number"
+          },
+          {
+            "field": "r2_seed_successes",
+            "label": "R2 seeds",
+            "format": "number"
+          },
+          {
+            "field": "original_majority",
+            "label": "Original majority",
+            "type": "text"
+          },
+          {
+            "field": "r2_majority",
+            "label": "R2 majority",
+            "type": "text"
+          },
+          {
+            "field": "interpretation",
+            "label": "Interpretation",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "id": "gate_table",
+        "title": "R2 execution-integrity gates",
+        "subtitle": "Scientific outcomes are separated from technical and anti-cheating checks",
+        "dataset": "execution_gates",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "gate",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "gate",
+            "label": "Gate",
+            "type": "text"
+          },
+          {
+            "field": "status",
+            "label": "Status",
+            "type": "text"
+          },
+          {
+            "field": "evidence",
+            "label": "Evidence",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "id": "r3_table",
+        "title": "External R3 handoff gates",
+        "subtitle": "Same-host Docker is the dress rehearsal, not the external certificate",
+        "dataset": "r3_steps",
+        "sourceId": "data_validation",
+        "defaultSort": {
+          "field": "order",
+          "direction": "asc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "order",
+            "label": "Order",
+            "format": "number"
+          },
+          {
+            "field": "step",
+            "label": "Step",
+            "type": "text"
+          },
+          {
+            "field": "status",
+            "label": "Status",
+            "type": "text"
+          },
+          {
+            "field": "requirement",
+            "label": "Requirement",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "data_validation",
+        "label": "R2 report calculation and validation receipt",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'reports/r2_gpu_rehearsal_v1_20260825/DATA_VALIDATION.json' AS path, '6224928a9901db1b0300ef02c9cdd209609aea840a0f27720e665e9cb7925571' AS sha256;",
+          "description": "Recomputed paired outcomes, uncertainty, execution gates and immutable identities.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "reports/r2_gpu_rehearsal_v1_20260825/DATA_VALIDATION.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "r2_result",
+        "label": "R2 terminal 150-branch result",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json' AS path, 'dbf7d3592d6620e34cbbebfc981c7d3ef998eec9159629ac0d3a747b2ff78885' AS sha256;",
+          "description": "New same-host hardened GPU container result generated from an empty output directory.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "r2_validation",
+        "label": "R2 terminal validator",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_VALIDATION.json' AS path, '429c460448d72117a42e8a630df09e168b64d6167789a763043b97558e11b370' AS sha256;",
+          "description": "Fail-closed health and claim-boundary validation.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_VALIDATION.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "original_result",
+        "label": "Original frozen PatternLock result",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json' AS path, 'f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0' AS sha256;",
+          "description": "Frozen comparison baseline; never mounted into the R2 execution container.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "image_receipt",
+        "label": "Accepted GPU reproduction image",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'artifacts/repro/GPU_REPRO_IMAGE.json' AS path, 'fac7a614948e0ca33779092fdd2e02e907f9245035c15fc48d314392a6d3b690' AS sha256;",
+          "description": "Local image identity, frozen inputs and same-host R2 label.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "artifacts/repro/GPU_REPRO_IMAGE.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "image_export",
+        "label": "Portable image export receipt",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'artifacts/repro/GPU_REPRO_IMAGE_EXPORT.json' AS path, 'bd532296608e793a6d4f2d7bfee87c2f7e851060220d376449d72c0a11b6ba8c' AS sha256;",
+          "description": "Archive SHA and image content identity for external transfer.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "artifacts/repro/GPU_REPRO_IMAGE_EXPORT.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      },
+      {
+        "id": "runtime_preflight",
+        "label": "R2 runtime preflight",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "sql": "SELECT 'artifacts/repro/r2_runtime_preflight_v7/R2_RUNTIME_PREFLIGHT.json' AS path, 'b97bd4f0c7dcceb13bd4b9eb1b76dcb453c6d674b1cbebc487ddd667635fe379' AS sha256;",
+          "description": "Checkpoint, runtime asset, source binding, environment and historical-absence checks.",
+          "executed_at": "2026-08-25T19:45:00+08:00",
+          "tables_used": [
+            "artifacts/repro/r2_runtime_preflight_v7/R2_RUNTIME_PREFLIGHT.json"
+          ],
+          "filters": [
+            "frozen local artifact",
+            "no branch retry or replacement"
+          ],
+          "metric_definitions": [
+            "branch success rate = successful terminal branches / 150 scheduled branches",
+            "episode-majority success = at least two successful seeds for one episode",
+            "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+          ]
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "layout": "full",
+        "body": "# ROSClaw-Memory R2 GPU \u5bb9\u5668\u590d\u6f14\uff1a150 \u5206\u652f\u5b8c\u6574\u518d\u751f\u4e0e 94.67% \u6210\u7ee9"
+      },
+      {
+        "id": "summary",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u6280\u672f\u7ed3\u8bba\uff1aR2 \u5b8c\u6574\u901a\u8fc7\uff0c\u5f3a\u7ed3\u8bba\u662f\u53ef\u590d\u73b0\u6027\u800c\u975e\u663e\u8457\u63d0\u5206\n\n**\u672c\u673a hardened Docker \u4ece\u7a7a\u8f93\u51fa\u76ee\u5f55\u5b8c\u6574\u518d\u751f\u4e86 150/150 \u4e2a PatternLock branch\uff0c\u5f97\u5230 142/150=94.67%\uff0cepisode-majority 49/50=98%\u3002** \u4e09\u6761 seed lane \u4e3a 49/50\u300148/50\u300145/50\uff1b0 technical error\u30010 retry\u30010 replacement\u30010 backfill\uff0c150 \u6761 trace \u4e0e 150 \u4e2a\u89c6\u9891\u5168\u90e8\u843d\u76d8\u3002\n\n**\u4e0e\u539f\u51bb\u7ed3 140/150 run \u914d\u5bf9\u540e\uff0c146/150=97.33% branch outcome \u4e00\u81f4\u3002** \u53ea\u6709 4 \u4e2a discordant branch\uff1a3 gain\u30011 loss\uff0c\u51c0\u589e 2\uff1bMcNemar \u7cbe\u786e\u53cc\u4fa7 p=0.625\u3002\u56e0\u6b64 +1.33pp \u4e0d\u5e94\u5199\u6210\u663e\u8457\u7b97\u6cd5\u7a81\u7834\uff0c\u771f\u6b63\u53ef\u53d1\u8868\u4ef7\u503c\u662f\u540c\u4e00\u51bb\u7ed3\u7cfb\u7edf\u5728\u65e0\u7f51\u7edc\u3001\u53ea\u8bfb\u6839\u6587\u4ef6\u7cfb\u7edf\u3001\u975e root\u3001\u65e0\u5386\u53f2\u7ed3\u679c\u53ef\u89c1\u7684\u5bb9\u5668\u4e2d\u4ecd\u4fdd\u6301\u7ea6 95% \u6210\u7ee9\u3002\n\n**\u8fd9\u4ecd\u4e0d\u662f external clean-room\u3002** \u955c\u50cf\u548c\u53ef\u642c\u8fd0 archive \u5df2\u5185\u5bb9\u5bfb\u5740\uff0c\u4f46\u540c\u4e00 host\u3001kernel\u3001driver\u3001GPU \u4e0e\u64cd\u4f5c\u8005\u4ecd\u5171\u4eab\uff1b\u8bc1\u4e66\u7ee7\u7eed\u4fdd\u6301 PENDING_EXTERNAL_CLEAN_ROOM\u3002"
+      },
+      {
+        "id": "headline",
+        "type": "metric-strip",
+        "layout": "full",
+        "cardIds": [
+          "branch_card",
+          "majority_card",
+          "agreement_card",
+          "health_card"
+        ]
+      },
+      {
+        "id": "comparison_intro",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u65b0 run \u66f4\u9ad8\uff0c\u4f46\u7edf\u8ba1\u4e0a\u5e94\u89e3\u91ca\u4e3a\u540c\u4e00\u9ad8\u6027\u80fd\u533a\u95f4\u5185\u7684\u590d\u6f14\n\nR2 branch rate \u6bd4\u539f run \u9ad8 1.33pp\uff0cmajority rate \u9ad8 6pp\uff1b\u5176 95% Wilson \u533a\u95f4\u5206\u522b\u4e3a 89.83%\u201397.27% \u548c 89.50%\u201399.65%\u3002seed 7 \u5b8c\u5168\u4fdd\u6301 49/50\uff0cseed 42 \u589e\u52a0 2 \u6761\uff0cseed 123 \u603b\u6570\u4e0d\u53d8\u4f46\u6709\u4e00\u5f97\u4e00\u5931\u3002\u4e24\u6b21 run \u7684\u533a\u95f4\u9ad8\u5ea6\u91cd\u53e0\uff0c\u4e14\u914d\u5bf9\u68c0\u9a8c\u4e0d\u663e\u8457\uff0c\u6545\u4e0d\u80fd\u7528\u672c\u6b21\u590d\u6f14\u58f0\u79f0\u65b0\u7b97\u6cd5\u4f18\u4e8e\u65e7\u7b97\u6cd5\u3002"
+      },
+      {
+        "id": "rate_comparison_chart_block",
+        "type": "chart",
+        "layout": "full",
+        "chartId": "rate_comparison_chart"
+      },
+      {
+        "id": "run_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "run_table"
+      },
+      {
+        "id": "seed_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "seed_table"
+      },
+      {
+        "id": "paired_intro",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## 97.33% branch agreement \u652f\u6301\u6267\u884c\u7a33\u5b9a\u6027\uff0c4 \u4e2a\u53d8\u5316\u652f\u6301\u5269\u4f59\u8bef\u5dee\u662f\u968f\u673a\u6267\u884c\u654f\u611f\n\n\u539f run \u4e0e R2 \u4f7f\u7528\u76f8\u540c seed/episode/condition \u952e\u3002146 \u6761\u4e8c\u5143 outcome \u4e0d\u53d8\uff1b\u53d8\u5316\u96c6\u4e2d\u4e3a seed42 \u7684 episode 3/35 \u4e24\u4e2a gain\u3001seed123 \u7684 episode43 gain\uff0c\u4ee5\u53ca seed123 \u7684 episode15 loss\u3002\u8fd9\u4e2a\u7ed3\u6784\u66f4\u7b26\u5408\u4f4e\u5c42\u6267\u884c\u6216\u7ec8\u7aef\u654f\u611f\u6027\uff0c\u800c\u4e0d\u662f memory extraction/order/compiler \u5728\u590d\u6f14\u4e2d\u7cfb\u7edf\u6027\u6539\u53d8\u3002"
+      },
+      {
+        "id": "paired_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "paired_table"
+      },
+      {
+        "id": "hard_intro",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u56db\u4e2a\u65e7 majority failure \u4e2d\u4e09\u4e2a\u6062\u590d\uff0cepisode 23 \u662f\u552f\u4e00\u8de8 run \u7684\u7a33\u5b9a\u96be\u70b9\n\n\u65e7 run \u7684 majority failures \u662f 3/23/35/43\uff1bR2 \u4e2d 3/35/43 \u90fd\u4ece 1/3 \u5347\u5230 2/3\uff0c\u53ea\u6709 episode 23 \u4ecd\u4e3a 1/3\u3002episode15 \u4ece 3/3 \u964d\u5230 2/3\u4f46\u4ecd majority pass\u3002\u8fd9\u4e2a\u7ed3\u679c\u589e\u5f3a\u4e86\u2018\u5269\u4f59\u9519\u8bef execution-bound\u2019\u7684\u63cf\u8ff0\u6027\u8bc1\u636e\uff0c\u5374\u4ecd\u4e0d\u80fd\u5728\u6ca1\u6709\u5e72\u9884\u4e0e geometry telemetry \u7684\u60c5\u51b5\u4e0b\u628a\u539f\u56e0\u552f\u4e00\u5f52\u5230 progress tracking\u3001policy stochasticity\u3001contact geometry \u6216 evaluator sensitivity\u3002"
+      },
+      {
+        "id": "episode_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "episode_table"
+      },
+      {
+        "id": "definitions",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u8303\u56f4\u4e0e\u6307\u6807\u5b9a\u4e49\n\n**Cohort\uff1a** PatternLock public official-test \u7684 50 \u4e2a\u51bb\u7ed3 episode\uff1b\u6bcf\u4e2a episode \u7528 rollout seeds 7/42/123 \u8fd0\u884c\u4e00\u6b21\uff0c\u5171 150 branch\u3002**Branch success rate\uff1a** 150 \u4e2a terminal branch \u4e2d\u6210\u529f\u6570\u5360\u6bd4\u3002**Episode-majority\uff1a** \u540c episode \u4e09\u4e2a seed \u81f3\u5c11\u4e24\u4e2a\u6210\u529f\u3002**Paired agreement\uff1a** \u539f run \u4e0e R2 \u5bf9\u5b8c\u5168\u76f8\u540c branch key \u7684\u4e8c\u5143 outcome \u4e00\u81f4\u7387\u3002**\u5065\u5eb7\u95e8\uff1a** 150 terminal\u3001\u4e09 lane \u5404 50\u30010 retry/replacement/backfill\u30010 forbidden access\u30010 technical data loss\uff1b\u6210\u7ee9 sanity gate \u4e3a overall \u226585%\u3001each seed \u226580%\u3002"
+      },
+      {
+        "id": "method",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u6267\u884c\u8bbe\u8ba1\uff1a\u51bb\u7ed3\u8f93\u5165\u3001\u65ad\u7f51\u5bb9\u5668\u3001\u552f\u4e00 public schedule\n\n\u6267\u884c\u955c\u50cf ID \u4e3a `sha256:9d20b7bf\u20269500`\uff0c\u7b56\u7565\u6e90\u7801\u6811\u4e3a `c856feaf\u20262cf9`\uff0c\u73af\u5883\u6e05\u5355\u4e3a `234216ad\u2026d3b`\u3002checkpoint \u4e25\u683c\u9a8c\u8bc1 19/19 \u6587\u4ef6\u300111,549,674,596 \u5b57\u8282\uff1b30 \u5b57\u8282 history selector \u4e0e 4,264,023 \u5b57\u8282 PaliGemma tokenizer \u5206\u5f00\u5185\u5bb9\u5bfb\u5740\u3002\u975e public train episode 0 smoke \u5b8c\u6210\u540e\uff0cpublic 150 schedule \u53ea\u542f\u52a8\u4e00\u6b21\u3002\u8fd0\u884c\u7ea6 20 \u5206 6 \u79d2\uff0c\u5bb9\u5668\u65ad\u7f51\u3001\u53ea\u8bfb rootfs\u3001UID 65532\u3001\u5220\u9664\u5168\u90e8 Linux capabilities\uff1b\u53ea\u6302\u8f7d checkpoint:ro \u4e0e\u542f\u52a8\u524d\u4e3a\u7a7a\u7684 output:rw\u3002"
+      },
+      {
+        "id": "integrity_intro",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u6267\u884c\u5b8c\u6574\u6027\u548c\u53cd\u4f5c\u5f0a gate \u5168\u90e8\u901a\u8fc7\n\nscientific score \u4e0e execution health \u5206\u5f00\u9a8c\u6536\u3002\u6a21\u578b\u8f93\u5165\u6ca1\u6709 hidden state\u3001oracle subgoal \u6216 outcome \u56de\u6d41\uff1b\u5386\u53f2 PatternLock result\u3001rollout\u3001success matrix \u548c failure taxonomy \u5728\u955c\u50cf\u5185\u4e0d\u53ef\u89c1\u3002\u8fd0\u884c\u4ea7\u751f 150 \u4e2a\u72ec\u7acb trace \u548c 150 \u4e2a MP4\uff0cvalidator \u4e0e attempt \u5747\u7ed9\u51fa\u7ec8\u6001 PASS\u3002"
+      },
+      {
+        "id": "gate_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "gate_table"
+      },
+      {
+        "id": "limitations",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u9650\u5236\u4e0e\u7a33\u5065\u6027\uff1aR2 \u5df2\u5b8c\u6210\uff0c\u4f46\u5916\u90e8\u6709\u6548\u6027\u4ecd\u672a\u5efa\u7acb\n\n\u672c\u6b21\u540c host \u590d\u6f14\u4ecd\u5171\u4eab kernel\u3001NVIDIA driver\u30014\u00d7RTX A6000\u3001Docker cache \u4e0e\u64cd\u4f5c\u8005\uff1b\u5b83\u9a8c\u8bc1 recipe \u53ef\u6267\u884c\u548c\u7ed3\u679c\u5904\u4e8e\u540c\u4e00\u9ad8\u6027\u80fd\u533a\u95f4\uff0c\u4e0d\u80fd\u66ff\u4ee3\u4e0d\u540c host \u7684 clean-room\u3002+2 branch \u7684\u51c0\u6539\u5584\u4ec5\u6765\u81ea 4 \u4e2a discordance\uff0cp=0.625\uff1bmajority \u4ece 46/50 \u523049/50 \u4e5f\u53d7 2-of-3 \u9608\u503c\u653e\u5927\u3002public-test \u5df2\u51bb\u7ed3\u5e76\u6267\u884c\uff0c\u540e\u7eed\u4e0d\u5f97\u6839\u636e\u672c\u6b21 episode outcome \u8c03\u6574 specialist\u3002\u6ca1\u6709 organizer-heldout\u3001leaderboard rank\u3001SOTA \u6216 real-robot claim\u3002"
+      },
+      {
+        "id": "next_steps",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "data_validation",
+        "body": "## \u4e0b\u4e00\u6b65\u53ea\u5269\u5916\u90e8 R3 \u4e0e\u53d1\u5e03\u8eab\u4efd\uff0c\u4e0d\u518d\u6269\u5f20\u7b97\u6cd5\u4e3b\u7ebf\n\n\u4f18\u5148\u5f62\u6210\u6700\u7ec8 release commit/tag\uff0c\u518d\u628a\u5df2\u7ecf\u5185\u5bb9\u5bfb\u5740\u7684\u955c\u50cf archive \u4e0e checkpoint \u72ec\u7acb\u83b7\u53d6\u8bf4\u660e\u4ea4\u7ed9\u53e6\u4e00\u53f0 fresh host\u3002\u5916\u90e8\u64cd\u4f5c\u8005\u4ece\u7a7a\u8f93\u51fa\u76ee\u5f55\u8fd0\u884c\u540c\u4e00 150 schedule\uff0c\u4e0d\u83b7\u5f97\u9884\u671f\u6210\u7ee9\u6216 hard-episode \u6e05\u5355\uff1b\u65e0\u8bba\u6210\u7ee9\u9ad8\u4f4e\uff0c\u90fd\u539f\u6837\u586b\u5199\u5e76\u7b7e\u7f72 certificate\u3002Integrated Full16 \u53ef\u4f5c\u4e3a\u540e\u7eed\u8865\u5145\uff0c\u4f46\u4e0d\u963b\u585e PatternLock \u5916\u90e8\u590d\u73b0\u548c\u9636\u6bb5\u6027\u8bba\u6587\u6536\u5b98\u3002"
+      },
+      {
+        "id": "r3_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "r3_table"
+      },
+      {
+        "id": "questions",
+        "type": "markdown",
+        "layout": "full",
+        "body": "## \u5916\u90e8 run \u8981\u56de\u7b54\u7684\u6700\u540e\u95ee\u9898\n\n- \u4e0d\u540c host \u52a0\u8f7d\u540c\u4e00 image/archive \u4e0e\u72ec\u7acb checkpoint \u540e\uff0c\u80fd\u5426\u4fdd\u6301\u7ea6 93%\u201395% branch success\uff1f\n- branch agreement \u5728\u8de8\u786c\u4ef6/driver \u6761\u4ef6\u4e0b\u662f\u5426\u4ecd\u9ad8\uff0cepisode 23 \u662f\u5426\u7ee7\u7eed\u662f\u552f\u4e00 majority failure\uff1f\n- \u82e5\u5916\u90e8\u6210\u7ee9\u660e\u663e\u4f4e\u4e8e 85%\uff0c\u5dee\u5f02\u6765\u81ea driver/renderer\u3001\u8d44\u4ea7\u8eab\u4efd\u3001terminal evaluator \u8fd8\u662f\u5176\u5b83\u73af\u5883\u6f02\u79fb\uff1f\n- organizer \u662f\u5426\u63a5\u53d7\u7cfb\u7edf/portfolio \u7ea7\u7ed3\u679c\uff0c\u4ee5\u53ca\u6700\u7ec8\u5e94\u5982\u4f55\u5448\u73b0 official benchmark claim\uff1f"
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-08-25T19:45:00+08:00",
+    "status": "ready",
+    "datasets": {
+      "headline": [
+        {
+          "r2_branch_rate": 0.9466666666666667,
+          "original_branch_rate": 0.9333333333333333,
+          "branch_delta": 0.013333333333333308,
+          "r2_majority_rate": 0.98,
+          "original_majority_rate": 0.92,
+          "majority_delta": 0.05999999999999994,
+          "agreement_rate": 0.9733333333333334,
+          "discordant_count": 4,
+          "mcnemar_p": 0.625,
+          "terminal_coverage": 1.0,
+          "technical_errors": 0,
+          "retries": 0
+        }
+      ],
+      "rate_comparison": [
+        {
+          "order": 1,
+          "measure": "Original branch",
+          "rate": 0.9333333333333333,
+          "successes": 140,
+          "trials": 150,
+          "run": "Original",
+          "metric": "Branch success"
+        },
+        {
+          "order": 2,
+          "measure": "R2 branch",
+          "rate": 0.9466666666666667,
+          "successes": 142,
+          "trials": 150,
+          "run": "R2",
+          "metric": "Branch success"
+        },
+        {
+          "order": 3,
+          "measure": "Original majority",
+          "rate": 0.92,
+          "successes": 46,
+          "trials": 50,
+          "run": "Original",
+          "metric": "Episode majority"
+        },
+        {
+          "order": 4,
+          "measure": "R2 majority",
+          "rate": 0.98,
+          "successes": 49,
+          "trials": 50,
+          "run": "R2",
+          "metric": "Episode majority"
+        }
+      ],
+      "run_comparison": [
+        {
+          "run": "Original frozen public run",
+          "successes": 140,
+          "branches": 150,
+          "branch_rate": 0.9333333333333333,
+          "majority_successes": 46,
+          "episodes": 50,
+          "majority_rate": 0.92,
+          "seed_summary": "7:49, 42:46, 123:45"
+        },
+        {
+          "run": "Same-host hardened GPU Docker R2",
+          "successes": 142,
+          "branches": 150,
+          "branch_rate": 0.9466666666666667,
+          "majority_successes": 49,
+          "episodes": 50,
+          "majority_rate": 0.98,
+          "seed_summary": "7:49, 42:48, 123:45"
+        }
+      ],
+      "seed_comparison": [
+        {
+          "seed": 7,
+          "original_successes": 49,
+          "r2_successes": 49,
+          "delta": 0
+        },
+        {
+          "seed": 42,
+          "original_successes": 46,
+          "r2_successes": 48,
+          "delta": 2
+        },
+        {
+          "seed": 123,
+          "original_successes": 45,
+          "r2_successes": 45,
+          "delta": 0
+        }
+      ],
+      "paired_changes": [
+        {
+          "seed": 42,
+          "episode": 3,
+          "old_outcome": "failure",
+          "r2_outcome": "success",
+          "transition": "gain",
+          "episode_majority_effect": "majority recovered"
+        },
+        {
+          "seed": 42,
+          "episode": 35,
+          "old_outcome": "failure",
+          "r2_outcome": "success",
+          "transition": "gain",
+          "episode_majority_effect": "majority recovered"
+        },
+        {
+          "seed": 123,
+          "episode": 43,
+          "old_outcome": "failure",
+          "r2_outcome": "success",
+          "transition": "gain",
+          "episode_majority_effect": "majority recovered"
+        },
+        {
+          "seed": 123,
+          "episode": 15,
+          "old_outcome": "success",
+          "r2_outcome": "failure",
+          "transition": "loss",
+          "episode_majority_effect": "majority unchanged"
+        }
+      ],
+      "episode_changes": [
+        {
+          "episode": 3,
+          "original_seed_successes": 1,
+          "r2_seed_successes": 2,
+          "original_majority": "fail",
+          "r2_majority": "pass",
+          "interpretation": "majority recovered"
+        },
+        {
+          "episode": 15,
+          "original_seed_successes": 3,
+          "r2_seed_successes": 2,
+          "original_majority": "pass",
+          "r2_majority": "pass",
+          "interpretation": "one seed regressed; majority retained"
+        },
+        {
+          "episode": 23,
+          "original_seed_successes": 1,
+          "r2_seed_successes": 1,
+          "original_majority": "fail",
+          "r2_majority": "fail",
+          "interpretation": "one seed regressed; majority retained"
+        },
+        {
+          "episode": 35,
+          "original_seed_successes": 1,
+          "r2_seed_successes": 2,
+          "original_majority": "fail",
+          "r2_majority": "pass",
+          "interpretation": "majority recovered"
+        },
+        {
+          "episode": 43,
+          "original_seed_successes": 1,
+          "r2_seed_successes": 2,
+          "original_majority": "fail",
+          "r2_majority": "pass",
+          "interpretation": "majority recovered"
+        }
+      ],
+      "execution_gates": [
+        {
+          "gate": "Schedule terminality",
+          "status": "PASS",
+          "evidence": "150/150 terminal; three seed lanes 50 each"
+        },
+        {
+          "gate": "Checkpoint identity",
+          "status": "PASS",
+          "evidence": "19/19 SHA-256; 11,549,674,596 bytes"
+        },
+        {
+          "gate": "Runtime assets",
+          "status": "PASS",
+          "evidence": "30-byte selector plus one 4,264,023-byte tokenizer; exact SHA"
+        },
+        {
+          "gate": "No historical-result visibility",
+          "status": "PASS",
+          "evidence": "preflight visible_forbidden_results=[]"
+        },
+        {
+          "gate": "No retry/replacement/backfill",
+          "status": "PASS",
+          "evidence": "0 / 0 / 0 in terminal attempt"
+        },
+        {
+          "gate": "No technical data loss",
+          "status": "PASS",
+          "evidence": "0 technical errors; 150 traces; 150 videos"
+        },
+        {
+          "gate": "No forbidden model input",
+          "status": "PASS",
+          "evidence": "0 hidden-state, oracle-subgoal or outcome-input accesses"
+        },
+        {
+          "gate": "Sanity health",
+          "status": "PASS",
+          "evidence": "overall >=85%; every seed >=80%"
+        },
+        {
+          "gate": "Claim boundary",
+          "status": "PASS",
+          "evidence": "same-host R2 only; external_clean_room_claimed=false"
+        }
+      ],
+      "r3_steps": [
+        {
+          "order": 1,
+          "step": "Freeze release commit/tag",
+          "status": "PENDING",
+          "requirement": "Fresh clone must resolve exact release source; current worktree is not a final release commit."
+        },
+        {
+          "order": 2,
+          "step": "Transfer accepted image",
+          "status": "READY",
+          "requirement": "Load archive and verify SHA 200522c8abe02974\u2026 plus image ID 9d20b7bfe87074fb\u2026."
+        },
+        {
+          "order": 3,
+          "step": "Independently obtain checkpoint",
+          "status": "READY_PROTOCOL",
+          "requirement": "Different host retrieves 19 files and verifies the canonical content-set SHA before execution."
+        },
+        {
+          "order": 4,
+          "step": "Fresh different host/operator",
+          "status": "PENDING_HOST",
+          "requirement": "No old workspace/cache/result; ideally independent operator and similar Ampere GPU."
+        },
+        {
+          "order": 5,
+          "step": "One empty-output 150-branch run",
+          "status": "PENDING_R3",
+          "requirement": "No retry/replacement/backfill; preserve any observed score without retuning."
+        },
+        {
+          "order": 6,
+          "step": "Sign certificate",
+          "status": "PENDING_R3",
+          "requirement": "Populate external host/operator/result fields only after the different-host terminal validation passes."
+        }
+      ]
+    },
+    "accessIssues": []
+  },
+  "sources": [
+    {
+      "id": "data_validation",
+      "label": "R2 report calculation and validation receipt",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'reports/r2_gpu_rehearsal_v1_20260825/DATA_VALIDATION.json' AS path, '6224928a9901db1b0300ef02c9cdd209609aea840a0f27720e665e9cb7925571' AS sha256;",
+        "description": "Recomputed paired outcomes, uncertainty, execution gates and immutable identities.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "reports/r2_gpu_rehearsal_v1_20260825/DATA_VALIDATION.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "r2_result",
+      "label": "R2 terminal 150-branch result",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json' AS path, 'dbf7d3592d6620e34cbbebfc981c7d3ef998eec9159629ac0d3a747b2ff78885' AS sha256;",
+        "description": "New same-host hardened GPU container result generated from an empty output directory.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "r2_validation",
+      "label": "R2 terminal validator",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_VALIDATION.json' AS path, '429c460448d72117a42e8a630df09e168b64d6167789a763043b97558e11b370' AS sha256;",
+        "description": "Fail-closed health and claim-boundary validation.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_VALIDATION.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "original_result",
+      "label": "Original frozen PatternLock result",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json' AS path, 'f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0' AS sha256;",
+        "description": "Frozen comparison baseline; never mounted into the R2 execution container.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "image_receipt",
+      "label": "Accepted GPU reproduction image",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'artifacts/repro/GPU_REPRO_IMAGE.json' AS path, 'fac7a614948e0ca33779092fdd2e02e907f9245035c15fc48d314392a6d3b690' AS sha256;",
+        "description": "Local image identity, frozen inputs and same-host R2 label.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "artifacts/repro/GPU_REPRO_IMAGE.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "image_export",
+      "label": "Portable image export receipt",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'artifacts/repro/GPU_REPRO_IMAGE_EXPORT.json' AS path, 'bd532296608e793a6d4f2d7bfee87c2f7e851060220d376449d72c0a11b6ba8c' AS sha256;",
+        "description": "Archive SHA and image content identity for external transfer.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "artifacts/repro/GPU_REPRO_IMAGE_EXPORT.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    },
+    {
+      "id": "runtime_preflight",
+      "label": "R2 runtime preflight",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "sql": "SELECT 'artifacts/repro/r2_runtime_preflight_v7/R2_RUNTIME_PREFLIGHT.json' AS path, 'b97bd4f0c7dcceb13bd4b9eb1b76dcb453c6d674b1cbebc487ddd667635fe379' AS sha256;",
+        "description": "Checkpoint, runtime asset, source binding, environment and historical-absence checks.",
+        "executed_at": "2026-08-25T19:45:00+08:00",
+        "tables_used": [
+          "artifacts/repro/r2_runtime_preflight_v7/R2_RUNTIME_PREFLIGHT.json"
+        ],
+        "filters": [
+          "frozen local artifact",
+          "no branch retry or replacement"
+        ],
+        "metric_definitions": [
+          "branch success rate = successful terminal branches / 150 scheduled branches",
+          "episode-majority success = at least two successful seeds for one episode",
+          "branch agreement = identical binary outcome across paired original and R2 branch keys / 150"
+        ]
+      }
+    }
+  ]
+}

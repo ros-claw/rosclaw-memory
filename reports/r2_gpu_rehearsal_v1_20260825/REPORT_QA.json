@@ -1,0 +1,21 @@
+{
+  "schema_version": "rosclaw_memory.portable_report_qa.v1",
+  "status": "PASS",
+  "report": "reports/r2_gpu_rehearsal_v1_20260825/ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html",
+  "stages": {
+    "validation": "passed",
+    "package": "passed",
+    "verification": "passed"
+  },
+  "counts": {
+    "blocks": 22,
+    "charts": 1,
+    "metric_cards": 4,
+    "tables": 6
+  },
+  "viewports": [1440, 390],
+  "source_dialog": "passed",
+  "source_interaction": "keyboard_menu_semantic_click",
+  "external_network_requests": 0,
+  "notes": "The standard portable artifact builder verified the enhanced reader and semantic fallback against the same canonical artifact."
+}

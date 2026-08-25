@@ -1,0 +1,31 @@
+ARG RUNTIME_BASE_IMAGE=rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v6
+FROM ${RUNTIME_BASE_IMAGE}
+
+ARG ENVIRONMENT_MANIFEST_SHA256
+ARG RUNTIME_ASSET_MANIFEST_SHA256=76fe1484e7cb892881300934ff720381d89652e799a26270c327dfe1075147bb
+ARG PARENT_IMAGE_CONTENT_ID=sha256:8301dd26b0219d64a54624e865042f5ad3aa5dfa3a02b10295a40f31c1b6c1a9
+
+USER root
+
+COPY repro/manifests/patternlock_gpu_environment_v1.json /opt/rosclaw-repro/repro/manifests/patternlock_gpu_environment_v1.json
+COPY assets/runtime/patternlock_v1.runtime_assets.json /opt/rosclaw-repro/assets/runtime/patternlock_v1.runtime_assets.json
+COPY scripts/preflight_patternlock_gpu_repro.py /opt/rosclaw-repro/scripts/preflight_patternlock_gpu_repro.py
+COPY --from=runtime_assets / /opt/rosclaw-repro/runtime-assets/
+
+RUN set -eu; \
+    /opt/python311/bin/python -c \
+      "import hashlib,json,pathlib; mp=pathlib.Path('/opt/rosclaw-repro/assets/runtime/patternlock_v1.runtime_assets.json'); m=json.loads(mp.read_text()); assert hashlib.sha256(mp.read_bytes()).hexdigest()=='76fe1484e7cb892881300934ff720381d89652e799a26270c327dfe1075147bb'; assert m['file_count']==len(m['files'])==1; f=m['files'][0]; p=pathlib.Path(f['runtime_path']); assert p.is_file() and not p.is_symlink(); assert p.stat().st_size==f['size_bytes']; assert hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256']"; \
+    chmod 0777 /opt/rosclaw-repro/runtime-assets /opt/rosclaw-repro/runtime-assets/big_vision; \
+    chmod 0444 /opt/rosclaw-repro/runtime-assets/big_vision/paligemma_tokenizer.model; \
+    chmod a+r /opt/rosclaw-repro/repro/manifests/patternlock_gpu_environment_v1.json \
+      /opt/rosclaw-repro/assets/runtime/patternlock_v1.runtime_assets.json \
+      /opt/rosclaw-repro/scripts/preflight_patternlock_gpu_repro.py
+
+ENV OPENPI_DATA_HOME=/opt/rosclaw-repro/runtime-assets
+
+LABEL org.rosclaw.environment-manifest-sha256="${ENVIRONMENT_MANIFEST_SHA256}" \
+      org.rosclaw.runtime-asset-manifest-sha256="${RUNTIME_ASSET_MANIFEST_SHA256}" \
+      org.rosclaw.parent-image-content-id="${PARENT_IMAGE_CONTENT_ID}" \
+      org.rosclaw.build.recipe="runtime-assets-v7"
+
+USER 65532:65532

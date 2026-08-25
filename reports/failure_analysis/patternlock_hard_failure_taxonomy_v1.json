@@ -1,0 +1,236 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_failure_taxonomy.v1",
+  "status": "POST_HOC_DIAGNOSTIC_COMPLETE",
+  "source": "PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+  "source_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+  "scope": {
+    "majority_failure_episodes": [
+      3,
+      23,
+      35,
+      43
+    ],
+    "algorithm_modified": false,
+    "reruns_performed": false,
+    "public_test_score_changed": false
+  },
+  "class_labels": {
+    "A": "memory extraction failure",
+    "B": "temporal/order reconstruction failure",
+    "C": "trajectory compilation failure",
+    "D": "visual progress tracking failure",
+    "E": "geometry / collision failure",
+    "F": "low-level policy stochasticity",
+    "G": "evaluator/task terminal mismatch"
+  },
+  "episodes": [
+    {
+      "episode": 3,
+      "difficulty": "hard",
+      "memory_and_compilation_identical_across_seeds": true,
+      "events_sha256": "2ace843596a544da8577dd3d08681ed5ac67ff2c00589732362df546442a7cb5",
+      "directions": [
+        "forward",
+        "left",
+        "forward",
+        "forward",
+        "backward-right"
+      ],
+      "event_count": 6,
+      "segment_count": 5,
+      "seed_outcomes": [
+        {
+          "seed": 7,
+          "success": true,
+          "technical_error": null,
+          "max_segment_after": 4,
+          "segment_count": 5,
+          "last_observed_step": 192
+        },
+        {
+          "seed": 42,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 3,
+          "segment_count": 5,
+          "last_observed_step": 176
+        },
+        {
+          "seed": 123,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 3,
+          "segment_count": 5,
+          "last_observed_step": 160
+        }
+      ],
+      "classification": [
+        "D",
+        "F"
+      ],
+      "interpretation": "Two seeds stop after reaching segment 3/5 while the identical memory and compiled sequence succeeds under seed 7; this is a late execution/progress stall."
+    },
+    {
+      "episode": 23,
+      "difficulty": "hard",
+      "memory_and_compilation_identical_across_seeds": true,
+      "events_sha256": "4507b6d358401fb7a21476e7934d9188d78e02fc456f6cf66ed443ca884959b3",
+      "directions": [
+        "backward-right",
+        "forward",
+        "forward",
+        "forward-left",
+        "right",
+        "forward-left"
+      ],
+      "event_count": 7,
+      "segment_count": 6,
+      "seed_outcomes": [
+        {
+          "seed": 7,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 5,
+          "segment_count": 6,
+          "last_observed_step": 320
+        },
+        {
+          "seed": 42,
+          "success": true,
+          "technical_error": null,
+          "max_segment_after": 5,
+          "segment_count": 6,
+          "last_observed_step": 208
+        },
+        {
+          "seed": 123,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 3,
+          "segment_count": 6,
+          "last_observed_step": 176
+        }
+      ],
+      "classification": [
+        "D",
+        "F",
+        "G"
+      ],
+      "interpretation": "One failure stops at 3/6; another reaches 5/6, the same tracker index as the successful seed. Execution and terminal sensitivity remain unresolved."
+    },
+    {
+      "episode": 35,
+      "difficulty": "hard",
+      "memory_and_compilation_identical_across_seeds": true,
+      "events_sha256": "17d47633b39ea7a5a68036b323ac4c8416e98b2f7566456f5cb82f358cb7c85c",
+      "directions": [
+        "forward-right",
+        "forward-left",
+        "backward",
+        "forward-left",
+        "backward",
+        "left",
+        "backward"
+      ],
+      "event_count": 8,
+      "segment_count": 7,
+      "seed_outcomes": [
+        {
+          "seed": 7,
+          "success": true,
+          "technical_error": null,
+          "max_segment_after": 6,
+          "segment_count": 7,
+          "last_observed_step": 240
+        },
+        {
+          "seed": 42,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 6,
+          "segment_count": 7,
+          "last_observed_step": 272
+        },
+        {
+          "seed": 123,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 0,
+          "segment_count": 7,
+          "last_observed_step": 48
+        }
+      ],
+      "classification": [
+        "D",
+        "F",
+        "G"
+      ],
+      "interpretation": "One failure never advances from segment 0/7; another reaches 6/7 like the successful seed. This is mixed early execution/progress and near-terminal failure."
+    },
+    {
+      "episode": 43,
+      "difficulty": "hard",
+      "memory_and_compilation_identical_across_seeds": true,
+      "events_sha256": "4b95b7e83744d62cc93f4856a08fe3b4de9dd03cfac4b873f9da85860f7fb1af",
+      "directions": [
+        "left",
+        "forward",
+        "forward"
+      ],
+      "event_count": 4,
+      "segment_count": 3,
+      "seed_outcomes": [
+        {
+          "seed": 7,
+          "success": true,
+          "technical_error": null,
+          "max_segment_after": 2,
+          "segment_count": 3,
+          "last_observed_step": 112
+        },
+        {
+          "seed": 42,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 2,
+          "segment_count": 3,
+          "last_observed_step": 160
+        },
+        {
+          "seed": 123,
+          "success": false,
+          "technical_error": null,
+          "max_segment_after": 2,
+          "segment_count": 3,
+          "last_observed_step": 112
+        }
+      ],
+      "classification": [
+        "F",
+        "G"
+      ],
+      "interpretation": "All seeds reach segment 2/3, yet only seed 7 succeeds. The evidence isolates seed-sensitive final execution or evaluator termination, not memory identity."
+    }
+  ],
+  "aggregate": {
+    "majority_failure_count": 4,
+    "all_hard": true,
+    "episodes_failed_3_of_3": 0,
+    "technical_errors": 0,
+    "classes_ruled_out_as_shared_primary_cause": [
+      "A",
+      "B",
+      "C"
+    ],
+    "unobservable_from_frozen_trace": [
+      "E"
+    ],
+    "remaining_supported_classes": [
+      "D",
+      "F",
+      "G"
+    ]
+  },
+  "conclusion": "The four majority failures share valid, seed-invariant memory extraction, ordering, and compilation, while the same compiled plan succeeds under another seed. Remaining errors are execution-bound rather than memory-bound; the frozen trace cannot uniquely separate tracking, low-level stochasticity, geometry, and terminal sensitivity.",
+  "claim_boundary": "This is a post-hoc taxonomy of frozen V1R1 traces. It is not a causal intervention, does not diagnose exact geometry without video/contact telemetry, and did not tune or rerun the public test."
+}

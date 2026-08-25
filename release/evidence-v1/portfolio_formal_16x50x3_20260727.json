@@ -1,0 +1,157 @@
+{
+  "protocol": {
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "episode_start": 0,
+    "episode_end_exclusive": 50,
+    "expected_paired_rows": 2400,
+    "complete_paired_rows": 2400,
+    "mapping_id": "task_majority_v1_train20_label_plurality",
+    "mapping_source_sha256": "f01e2db793a0762e46ef38bcdf86e4877bd5a83ea841dc4179ed2f4ac08d4577"
+  },
+  "arms": {
+    "framesamp": {
+      "overall": 0.44958333333333333,
+      "per_seed": {
+        "7": 0.45375,
+        "42": 0.46375,
+        "123": 0.43125
+      },
+      "per_task": {
+        "BinFill": 0.4,
+        "ButtonUnmask": 0.24666666666666667,
+        "ButtonUnmaskSwap": 0.16666666666666666,
+        "InsertPeg": 0.05333333333333334,
+        "MoveCube": 0.7733333333333333,
+        "PatternLock": 0.5466666666666666,
+        "PickHighlight": 0.2,
+        "PickXtimes": 0.88,
+        "RouteStick": 0.64,
+        "StopCube": 0.4866666666666667,
+        "SwingXtimes": 0.9,
+        "VideoPlaceButton": 0.58,
+        "VideoPlaceOrder": 0.44,
+        "VideoRepick": 0.31333333333333335,
+        "VideoUnmask": 0.3333333333333333,
+        "VideoUnmaskSwap": 0.23333333333333334
+      },
+      "per_suite": {
+        "Counting": 0.6666666666666667,
+        "Permanence": 0.245,
+        "Reference": 0.3833333333333333,
+        "Imitation": 0.5033333333333333
+      },
+      "n": 2400
+    },
+    "memer": {
+      "overall": 0.42375,
+      "per_seed": {
+        "7": 0.425,
+        "42": 0.41875,
+        "123": 0.4275
+      },
+      "per_task": {
+        "BinFill": 0.58,
+        "ButtonUnmask": 0.7666666666666667,
+        "ButtonUnmaskSwap": 0.16666666666666666,
+        "InsertPeg": 0.05333333333333334,
+        "MoveCube": 0.8333333333333334,
+        "PatternLock": 0.16,
+        "PickHighlight": 0.7333333333333333,
+        "PickXtimes": 0.7866666666666666,
+        "RouteStick": 0.06,
+        "StopCube": 0.013333333333333334,
+        "SwingXtimes": 0.6,
+        "VideoPlaceButton": 0.28,
+        "VideoPlaceOrder": 0.32,
+        "VideoRepick": 0.25333333333333335,
+        "VideoUnmask": 0.8266666666666667,
+        "VideoUnmaskSwap": 0.3466666666666667
+      },
+      "per_suite": {
+        "Counting": 0.49500000000000005,
+        "Permanence": 0.5266666666666666,
+        "Reference": 0.39666666666666667,
+        "Imitation": 0.27666666666666667
+      },
+      "n": 2400
+    },
+    "groundsg": {
+      "overall": 0.33166666666666667,
+      "per_seed": {
+        "7": 0.335,
+        "42": 0.32875,
+        "123": 0.33125
+      },
+      "per_task": {
+        "BinFill": 0.5466666666666666,
+        "ButtonUnmask": 0.24,
+        "ButtonUnmaskSwap": 0.19333333333333333,
+        "InsertPeg": 0.02,
+        "MoveCube": 0.7333333333333333,
+        "PatternLock": 0.08,
+        "PickHighlight": 0.22666666666666666,
+        "PickXtimes": 0.9066666666666666,
+        "RouteStick": 0.04666666666666667,
+        "StopCube": 0.0,
+        "SwingXtimes": 0.05333333333333334,
+        "VideoPlaceButton": 0.4666666666666667,
+        "VideoPlaceOrder": 0.3333333333333333,
+        "VideoRepick": 0.2866666666666667,
+        "VideoUnmask": 0.9,
+        "VideoUnmaskSwap": 0.2733333333333333
+      },
+      "per_suite": {
+        "Counting": 0.3766666666666666,
+        "Permanence": 0.4016666666666667,
+        "Reference": 0.3283333333333333,
+        "Imitation": 0.21999999999999997
+      },
+      "n": 2400
+    },
+    "task_majority": {
+      "overall": 0.5104166666666666,
+      "per_seed": {
+        "7": 0.51875,
+        "42": 0.50875,
+        "123": 0.50375
+      },
+      "per_task": {
+        "BinFill": 0.58,
+        "ButtonUnmask": 0.7666666666666667,
+        "ButtonUnmaskSwap": 0.16666666666666666,
+        "InsertPeg": 0.05333333333333334,
+        "MoveCube": 0.8333333333333334,
+        "PatternLock": 0.5466666666666666,
+        "PickHighlight": 0.7333333333333333,
+        "PickXtimes": 0.7866666666666666,
+        "RouteStick": 0.64,
+        "StopCube": 0.4866666666666667,
+        "SwingXtimes": 0.6,
+        "VideoPlaceButton": 0.28,
+        "VideoPlaceOrder": 0.32,
+        "VideoRepick": 0.31333333333333335,
+        "VideoUnmask": 0.8266666666666667,
+        "VideoUnmaskSwap": 0.23333333333333334
+      },
+      "per_suite": {
+        "Counting": 0.6133333333333334,
+        "Permanence": 0.49833333333333335,
+        "Reference": 0.4116666666666667,
+        "Imitation": 0.5183333333333333
+      },
+      "n": 2400
+    }
+  },
+  "task_majority_vs_framesamp": {
+    "delta": 0.06083333333333333,
+    "ci95_low": 0.032916666666666664,
+    "ci95_high": 0.08917708333333318,
+    "episode_clusters": 800,
+    "bootstrap_samples": 10000
+  },
+  "incomplete_diagnostics": []
+}

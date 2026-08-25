@@ -1,0 +1,15 @@
+{
+  "schema_version": "rosclaw_memory.r2_preflight_terminal_failure.v1",
+  "status": "TERMINAL_INFRASTRUCTURE_FAILURE",
+  "reproduction_level": "R2_SAME_HOST_GPU_CONTAINER_REHEARSAL",
+  "external_clean_room_claimed": false,
+  "public_branches_started": 0,
+  "prior_protocol_permission_fix_verified": true,
+  "failure_type": "PermissionError",
+  "failure_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999/_CHECKPOINT_METADATA",
+  "failure_reason": "The exact host checkpoint bind mount retained owner/group-only file and directory permissions.",
+  "authorized_fix_scope": "checkpoint permission bits only after strict 19-file SHA-256 verification",
+  "algorithm_or_science_changed": false,
+  "output_directory_reuse_authorized": false,
+  "next_attempt": "r2_runtime_preflight_v3"
+}

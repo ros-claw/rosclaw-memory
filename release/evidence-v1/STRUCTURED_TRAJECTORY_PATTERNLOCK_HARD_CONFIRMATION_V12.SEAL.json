@@ -1,0 +1,14 @@
+{
+  "schema_version": "rosclaw.result_seal.v1",
+  "protocol_id": "structured_trajectory_patternlock_hard_confirmation_v12",
+  "result_path": "/code/rosclaw/rosclaw_memory/reports/memory_research/STRUCTURED_TRAJECTORY_PATTERNLOCK_HARD_CONFIRMATION_V12.json",
+  "result_sha256": "b06887c6029efd2e4633602567947984721d675c0510f9fb7c7ea539190523c4",
+  "decision": "ADVANCE_PATTERNLOCK_V12_HARD_TO_PUBLICATION_EVIDENCE_PACKAGE",
+  "publication_replication_gate_passed": true,
+  "strong_replication_gate_passed": true,
+  "hard_confirmation_gate_passed": true,
+  "strong_hard_confirmation_gate_passed": true,
+  "publication_evidence_package_authorized": true,
+  "official_test_authorized": false,
+  "whole_benchmark_leaderboard_claim_authorized": false
+}

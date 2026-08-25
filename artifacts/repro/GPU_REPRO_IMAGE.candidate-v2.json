@@ -1,0 +1,58 @@
+{
+  "schema_version": "rosclaw_memory.gpu_repro_image.v1",
+  "status": "PASS_LOCAL_R2_IMAGE",
+  "recorded_at": "2026-08-25T10:58:39.856606+08:00",
+  "image_reference": "rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v2",
+  "image_content_id": "sha256:3706fd87b062754f12a5d4090f58058623e45e367ac3f9b227df0a1bcc8977ee",
+  "repo_digests": [],
+  "registry_manifest_digest": null,
+  "external_transfer_identity_status": "PENDING_OCI_ARCHIVE_SHA256_OR_REGISTRY_PUSH",
+  "created": "2026-08-25T10:53:12.39430297+08:00",
+  "architecture": "amd64",
+  "os": "linux",
+  "size_bytes": 27338554339,
+  "rootfs_layer_sha256": [
+    "sha256:687d50f2f6a697da02e05f2b2b9cb05c1d551f37c404ebe55fdec44b0ae8aa5c",
+    "sha256:4c4d7f3e79044e0bd1a6e3c3ac515dc6fc20c1a2f6834666c1f7991c51773a5a",
+    "sha256:bca7eab180bcdb39ce11ba7fd2f952901c39aed09f3e69b191a69ceef3a438a8",
+    "sha256:eb101ea3cc525fd60335048e2b590c297c8cf15081ae2d079944d745902e1ae3",
+    "sha256:2f78c715c25604b415e26f7560720d3209d0b12c57a2c609fd92aedbfb3a3458",
+    "sha256:1d2e51cf1fc39a61bf91798c688bcf6a82da6f18c4072548b74ce405457d50ff",
+    "sha256:d9baa05034ebade880fe71122d549df26e037738f5e7e74daa5f1bdbd926e792",
+    "sha256:b5271bb65336d7757aced4f8df588f493cef9334b198a5e4de69eb6c4fa6e575",
+    "sha256:a85307bff38849147fd702eb27593866b1928d4489736cb206b288524d03599a",
+    "sha256:88d2c06bf6629c4c26b420fb259316b6447fae3d94525e2332514219b29cc6de",
+    "sha256:b934144556c95efb416d0e065eaec6750d85346a55af4ae90fb34e9025e2e0fe",
+    "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ],
+  "labels": {
+    "com.nvidia.cudnn.version": "9.7.0.66-1",
+    "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+    "org.opencontainers.image.ref.name": "ubuntu",
+    "org.opencontainers.image.revision": "7584c4a528e6448e967fe265e715a8c1645f2aa5",
+    "org.opencontainers.image.title": "ROSClaw-Memory PatternLock GPU reproduction",
+    "org.opencontainers.image.version": "0.1.0rc1",
+    "org.rosclaw.cuda-base-content-digest": "sha256:c40d1065da90274969f9faa7fe1a7fcd1c374d5783482eec09ee5b516746088f",
+    "org.rosclaw.cuda-base-image": "dockerproxy.net/nvidia/cuda@sha256:c40d1065da90274969f9faa7fe1a7fcd1c374d5783482eec09ee5b516746088f",
+    "org.rosclaw.environment-manifest-sha256": "1767c4762b83290b83a51e1dd14e41082d3d8e1b9ba81d3a76f57c4611458fcc",
+    "org.rosclaw.external-clean-room": "false",
+    "org.rosclaw.policy-source-tree-sha256": "c856feaffa82e1e649813ee797481799e4d9cef017458d58bdab4c6433372cf9",
+    "org.rosclaw.reproduction.level": "R2-same-host-rehearsal"
+  },
+  "frozen_inputs": {
+    "dockerfile_sha256": "e5d7c2b89f00b558324d2f52eeb08cc2187beaea447e8a9e1103471fe20e720b",
+    "environment_manifest_sha256": "1767c4762b83290b83a51e1dd14e41082d3d8e1b9ba81d3a76f57c4611458fcc",
+    "checkpoint_manifest_sha256": "6ca04fb8e21fd51eccb07a47df5f22f7561534729b851710a297f6e0e6866ab7",
+    "policy_source_staging_receipt_sha256": "1ee8e675fbac9b258400d3efb420373a47f9d635bc61ea0152bee93b1fd207f9",
+    "policy_source_tree_sha256": "c856feaffa82e1e649813ee797481799e4d9cef017458d58bdab4c6433372cf9"
+  },
+  "checks": {
+    "org.rosclaw.environment-manifest-sha256": true,
+    "org.rosclaw.external-clean-room": true,
+    "org.rosclaw.reproduction.level": true,
+    "source_staging_pass": true,
+    "source_tree_sha_matches_image_label": true,
+    "image_id_is_sha256": true
+  },
+  "external_clean_room_claimed": false
+}

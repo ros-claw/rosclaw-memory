@@ -1,0 +1,69 @@
+{
+  "schema_version": "rosclaw.hybrid_grounded_smoke_completion_seal.v1",
+  "protocol_id": "hybrid_grounded_smoke_v2",
+  "status": "SEALED_COMPLETE_STOP_HYBRID_AFTER_SMOKE",
+  "sealed_at": "2026-08-23T21:52:56+08:00",
+  "completion": {
+    "expected_outcomes": 90,
+    "observed_boolean_outcomes": 90,
+    "error_outcomes": 0,
+    "evidence_valid": true,
+    "blockers": [],
+    "decision": "STOP_HYBRID_AFTER_SMOKE"
+  },
+  "results": {
+    "control": {
+      "successes": 9,
+      "episodes": 30,
+      "success_rate": 0.3
+    },
+    "rerank": {
+      "successes": 5,
+      "episodes": 30,
+      "success_rate": 0.16666666666666666,
+      "rescues": 1,
+      "harms": 5,
+      "paired_delta": -0.13333333333333333
+    },
+    "fallback": {
+      "successes": 5,
+      "episodes": 30,
+      "success_rate": 0.16666666666666666,
+      "rescues": 1,
+      "harms": 5,
+      "paired_delta": -0.13333333333333333
+    }
+  },
+  "mechanism_audit": {
+    "rerank_decision_rows": 1386,
+    "fallback_decision_rows": 1386,
+    "memory_confidence": 0.8,
+    "rerank_threshold": 0.75,
+    "fallback_threshold": 0.6,
+    "candidate_memory_disagreements_per_arm": 1386,
+    "candidate_selected_rows_per_arm": 0,
+    "memory_selected_rows_per_arm": 1386,
+    "identical_decision_payload_episode_files_excluding_mode_and_source": 30,
+    "interpretation": "Both nominal hybrid arms collapsed to the same always-memory policy because the provider emitted constant confidence 0.8 and every candidate differed textually from memory."
+  },
+  "frozen_evidence_sha256": {
+    "protocol": "8c759dd9cf7907c21d79b5b7aabaf9069cb78c07c10c5096302fa7c3f6e823e9",
+    "freeze": "5e9b871919b89221a2bf97b0259bde29926a7fceadbe201e9ab46ea75874b206",
+    "final_json_report": "32d7af002123ff3ae83f349b75a62e4a4e9328b0c6f464eed2952f23c2baee3c",
+    "final_markdown_report": "4602192e15330f876bdc3f92f99b081c103ce48b2ede09ab4e6cf4f14c3f8d68",
+    "control_progress": "8c7bd83d135e81b1c0095a49197492c03cee87ceb4ed03a9e3e746202a8e3545",
+    "rerank_progress": "3f4a6927dfd7341bcd0cbb217ea47c51a1e02af78b6c8c81b1612ce682adcc6b",
+    "fallback_progress": "3f4a6927dfd7341bcd0cbb217ea47c51a1e02af78b6c8c81b1612ce682adcc6b",
+    "control_evidence_tree": "416c9ca9f7275d882147ab9715cf3583b599f72ae0e6ac3f8ec30c2bab3964c7",
+    "rerank_evidence_tree": "0c994de6140b8dcd726c0570d067ae592c4be42ad9bfd727685f315a15ac6e78",
+    "fallback_evidence_tree": "ec4f14a25df1e560567f02e5e9b8827c1e67225ec393fbcaaae2e1cd3f002f6f"
+  },
+  "tree_digest_method": "SHA256 over sorted lines relpath\\0size\\0file_sha256\\n for every file below the condition directory.",
+  "runtime_source_preservation": {
+    "eval_parent_sha256": "766224fffeddcbdb7a043e67f8b7e2caca8cc3480e875f4058a073aab800c376",
+    "eval_executed_sha256": "12af43697dedea9bcee42e97590b965ce2d55f92b7aa1111e65fe517918fcc47",
+    "reconstruction_patch": "configs/robomme/hybrid_grounded_smoke_v2.EVAL_LOGGING_RUNTIME.patch",
+    "reconstruction_patch_sha256": "159462961b0ad5f071c37414888c8219efa52e821eb489c07771ff8e911f427d",
+    "disposition": "The V2 runtime added traceback printing only. After this completion seal, the shared eval.py is restored to its parent hash so older Critic-v2 frozen audits remain reproducible; the exact executed V2 source is reconstructed by applying the bound patch to the bound parent."
+  }
+}

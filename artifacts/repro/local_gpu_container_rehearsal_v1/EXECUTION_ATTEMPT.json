@@ -1,0 +1,21 @@
+{
+  "schema_version": "rosclaw_memory.local_gpu_execution_attempt.v1",
+  "status": "TERMINAL",
+  "reproduction_level": "R2_SAME_HOST_GPU_CONTAINER_REHEARSAL",
+  "external_clean_room_claimed": false,
+  "started_at": "2026-08-25T11:16:14.025427+00:00",
+  "schedule_branch_count": 150,
+  "rollout_seeds": [
+    7,
+    42,
+    123
+  ],
+  "retry_count": 0,
+  "replacement_count": 0,
+  "backfill_count": 0,
+  "algorithm_change_authorized": false,
+  "preflight_receipt": "/repro-control/R2_PREFLIGHT.json",
+  "result_path": "/repro-output/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json",
+  "finished_at": "2026-08-25T11:36:19.956264+00:00",
+  "validation": "PASS"
+}

@@ -1,0 +1,1038 @@
+{
+  "complete": true,
+  "direct_trace_evidence_rows": 7120,
+  "errors": [],
+  "generated_at": "2026-08-24T15:00:08.205753+08:00",
+  "historical_reuse_reconciliation": {
+    "basis": "The destination's only missing direct traces are exactly the 16x5 MemER reproduction reported as 31/80; all 80 destination outcomes equal the same-seed/source-policy outcomes and each source trace exists.",
+    "destination_lane": "memer/seed7/episodes0-4/all16tasks",
+    "entries": [
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/BinFill_ep0_trace.jsonl",
+        "source_trace_sha256": "3c70d543e2a1715dcf539521cbf550ad7e255141e6cd640454b5871075ac4e3e",
+        "task": "BinFill"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/BinFill_ep1_trace.jsonl",
+        "source_trace_sha256": "3466ccf609696db831aacf86896ac0c527d8fb449bbdd88f3b711f02d26672af",
+        "task": "BinFill"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/BinFill_ep2_trace.jsonl",
+        "source_trace_sha256": "21a24539399c468516fc31936648ba0f2599b243dd67aed5f589acc85b12a8e8",
+        "task": "BinFill"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/BinFill_ep3_trace.jsonl",
+        "source_trace_sha256": "549dd1238fc6795d361ca56e05ca34aee0b69b42d986540035a25ae1dabbd4a6",
+        "task": "BinFill"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/BinFill_ep4_trace.jsonl",
+        "source_trace_sha256": "1d3e9e2938920cfae8ea1d1f714ba836d5f0495d998b171218425f546d65baed",
+        "task": "BinFill"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmask_ep0_trace.jsonl",
+        "source_trace_sha256": "cf2071985536fff8aceaeba27cb9f674ef0cc8a7cff2bbf89ae494cd60376fdf",
+        "task": "ButtonUnmask"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmask_ep1_trace.jsonl",
+        "source_trace_sha256": "20ec601fdd2ec6d680977c3331bdf29875b46c6e4988e307a62080b1dcd972fb",
+        "task": "ButtonUnmask"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmask_ep2_trace.jsonl",
+        "source_trace_sha256": "27275d402d72f98bc02f2b8ce3eb5f384b317d5b4b97f36ae93b53692a51af6d",
+        "task": "ButtonUnmask"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmask_ep3_trace.jsonl",
+        "source_trace_sha256": "052c233035f833322b65b643e9a092f32a3d6b395b15a81a5cff0be4183ff507",
+        "task": "ButtonUnmask"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmask_ep4_trace.jsonl",
+        "source_trace_sha256": "6e9ca0e6d03aa57e53a12ccbe3c791adcccd03091f838ca24c1176c2990437e7",
+        "task": "ButtonUnmask"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PatternLock_ep0_trace.jsonl",
+        "source_trace_sha256": "c0906dc75be975a298026993651424b09793d49b49947adc90a1f5c24bf483e4",
+        "task": "PatternLock"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PatternLock_ep1_trace.jsonl",
+        "source_trace_sha256": "e05e784d83e77df0f5d48a53c74dae95e595738edb21254a0b7880797f165d00",
+        "task": "PatternLock"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PatternLock_ep2_trace.jsonl",
+        "source_trace_sha256": "0568abdb6c54e8bd0343be4602101ed4b21613ff4cc2a27f738bdf1d82e01847",
+        "task": "PatternLock"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PatternLock_ep3_trace.jsonl",
+        "source_trace_sha256": "cdd670262f00dab273539e7b1e048e6450dc29b54dd13622f0b53fd8f8717cff",
+        "task": "PatternLock"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PatternLock_ep4_trace.jsonl",
+        "source_trace_sha256": "c9e67e7ab567246c7a4c8d69c80a0791f2dd7e6b6a72fc10e6a3d77ca34fe1c3",
+        "task": "PatternLock"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickHighlight_ep0_trace.jsonl",
+        "source_trace_sha256": "00daea0a1da45784e9089bac39be1d902fbe3c5a29e3e52c37bdff1248e05de7",
+        "task": "PickHighlight"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickHighlight_ep1_trace.jsonl",
+        "source_trace_sha256": "890dbd64374ab951f43f6703cf8f141c5ce73783f8456dc09a515c71153bd289",
+        "task": "PickHighlight"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickHighlight_ep2_trace.jsonl",
+        "source_trace_sha256": "ed3a3857353bede5b9ad55669f35961f2e2a084683120ef1f760e81cf5029a9e",
+        "task": "PickHighlight"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickHighlight_ep3_trace.jsonl",
+        "source_trace_sha256": "7e47800a7be6a30524f83baa7e698e80911280b8a17433b7afbae7490af3192f",
+        "task": "PickHighlight"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickHighlight_ep4_trace.jsonl",
+        "source_trace_sha256": "d4ddfbf7e6df33af74bbb3a97ea56ae58036f748a470294e66d394a550473828",
+        "task": "PickHighlight"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/SwingXtimes_ep0_trace.jsonl",
+        "source_trace_sha256": "f548a90354e76130811f73acfc64d9fccace823ad2c5de2fe295d812d1dff68a",
+        "task": "SwingXtimes"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/SwingXtimes_ep1_trace.jsonl",
+        "source_trace_sha256": "92ca0603672ab6ee099be2eec9dcebf4fc0d320ffae6da578684bc95c01ca98c",
+        "task": "SwingXtimes"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/SwingXtimes_ep2_trace.jsonl",
+        "source_trace_sha256": "6f39a67848c4e20d2911ccc219b8cc5b468d6db9fe846c60e90832d36759cea0",
+        "task": "SwingXtimes"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/SwingXtimes_ep3_trace.jsonl",
+        "source_trace_sha256": "7917aeab3376864303eafe8f9174a76c38846299669fb48087f492e028a25ee4",
+        "task": "SwingXtimes"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/SwingXtimes_ep4_trace.jsonl",
+        "source_trace_sha256": "d720ddd542c77fee5abcda7f55cdbbc80d1368ee4e4d10e37617a5e14fbfc973",
+        "task": "SwingXtimes"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoRepick_ep0_trace.jsonl",
+        "source_trace_sha256": "49d46706b0583a7335c5ca4312943cccd3e72d0a7effdb481267388b9fc8f26b",
+        "task": "VideoRepick"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoRepick_ep1_trace.jsonl",
+        "source_trace_sha256": "cb21c3b070925d4e02fab48de7cb084fa1821413266d2aa46c6a0706080a5268",
+        "task": "VideoRepick"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoRepick_ep2_trace.jsonl",
+        "source_trace_sha256": "574f86578dc3c4e5c86d4627392719cc244e8354fdbf70bdaa9f729088c791c8",
+        "task": "VideoRepick"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoRepick_ep3_trace.jsonl",
+        "source_trace_sha256": "0e692fc7f4cc45960d14b7e92bb45d071d892e0ddcc4eade0186c1076532a7ac",
+        "task": "VideoRepick"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoRepick_ep4_trace.jsonl",
+        "source_trace_sha256": "570930ed5fe46d94758b1213417283c04524c84200f1e511d2869af58b0b375c",
+        "task": "VideoRepick"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmask_ep0_trace.jsonl",
+        "source_trace_sha256": "e0b9a3df6e0c38e5b786bd09a264d3c4b425dc42554406c061eb453b05b778be",
+        "task": "VideoUnmask"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmask_ep1_trace.jsonl",
+        "source_trace_sha256": "434247cf84dc78ad4099d6d8bd0479565985d90421238e5215cac1d98c51a79e",
+        "task": "VideoUnmask"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmask_ep2_trace.jsonl",
+        "source_trace_sha256": "67dea0e4c9c66388d3ebd3a262c8d330d27bc65f03754a5cf152f3bb896b8d0c",
+        "task": "VideoUnmask"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmask_ep3_trace.jsonl",
+        "source_trace_sha256": "565f696b0b4fb5c9a2e9bbb1bf1384083395c53a25c064db19138f919e69f19f",
+        "task": "VideoUnmask"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmask_ep4_trace.jsonl",
+        "source_trace_sha256": "25d512e20137bb806a00c8a91639f4135a67af01c3d64509bdd174c84298c3cd",
+        "task": "VideoUnmask"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmaskSwap_ep0_trace.jsonl",
+        "source_trace_sha256": "8f5f9c3813b5a9ebcbd248525265732ac396275219d03023b7b6f010279487ad",
+        "task": "VideoUnmaskSwap"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmaskSwap_ep1_trace.jsonl",
+        "source_trace_sha256": "8cefd848559a25d62152e2c6bf7dd1691238e31f3485960f49457762a21858b1",
+        "task": "VideoUnmaskSwap"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmaskSwap_ep2_trace.jsonl",
+        "source_trace_sha256": "40c881e10f17b59561389c89fe9ae324a0f7c9f0136ef1db5f1cc68c70684580",
+        "task": "VideoUnmaskSwap"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmaskSwap_ep3_trace.jsonl",
+        "source_trace_sha256": "27efa5a7101e652727e9fa8674e85c62cc06b903115f8cfed8a68266ac40c7c0",
+        "task": "VideoUnmaskSwap"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoUnmaskSwap_ep4_trace.jsonl",
+        "source_trace_sha256": "b227d11f0d977b1c809691535bcb67cbb2aff875b4516d3fa7ecde089931f21f",
+        "task": "VideoUnmaskSwap"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmaskSwap_ep0_trace.jsonl",
+        "source_trace_sha256": "fe1061002071419426dd698c4a0e906888656e8da2a73e75e9ee7fa0987f40ea",
+        "task": "ButtonUnmaskSwap"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmaskSwap_ep1_trace.jsonl",
+        "source_trace_sha256": "9658c907d81bebf09c3c18f6138b4d6c07ccc7a6ec65ee21c8c303d39cd46e8a",
+        "task": "ButtonUnmaskSwap"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmaskSwap_ep2_trace.jsonl",
+        "source_trace_sha256": "0359c31f64dea9f8ff88435c65fa791f2e34a2ee7000e6bb05f22c400fc0b02c",
+        "task": "ButtonUnmaskSwap"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmaskSwap_ep3_trace.jsonl",
+        "source_trace_sha256": "1758c80479c349f98039266c969adc7ace7e4e06a70c187094edfc40495ee840",
+        "task": "ButtonUnmaskSwap"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/ButtonUnmaskSwap_ep4_trace.jsonl",
+        "source_trace_sha256": "10ad0c8d1913aa2960dc98e54aca2bc956d4c9b07910e104fed1736d7feb8b11",
+        "task": "ButtonUnmaskSwap"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/InsertPeg_ep0_trace.jsonl",
+        "source_trace_sha256": "775d0d52c3dbbbfb740e626d53bcf3a4f8c129627a5d19f793d6b105e1eb58c0",
+        "task": "InsertPeg"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/InsertPeg_ep1_trace.jsonl",
+        "source_trace_sha256": "3de8a9fc8cf201bd620970d73afede2d478ac4484d1c62d9529e0b745c3d4b4a",
+        "task": "InsertPeg"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/InsertPeg_ep2_trace.jsonl",
+        "source_trace_sha256": "e5169a10976656d0e7d6b9619378e41e79a7a1900aec964bbd2ee2a6b41ddc1a",
+        "task": "InsertPeg"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/InsertPeg_ep3_trace.jsonl",
+        "source_trace_sha256": "1c45d53cff998cfeb33af2f2321e4ec350c7394ff11f555fba2936556f544753",
+        "task": "InsertPeg"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/InsertPeg_ep4_trace.jsonl",
+        "source_trace_sha256": "f3bf445abd35427a78aa8e4efc946187efa359c14ea341a69b5ac2cae9fb7daf",
+        "task": "InsertPeg"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/MoveCube_ep0_trace.jsonl",
+        "source_trace_sha256": "c16e76bf5db44819c45fd01679be253fd1dc702f945185195a06f4ae86ee0c71",
+        "task": "MoveCube"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/MoveCube_ep1_trace.jsonl",
+        "source_trace_sha256": "c89f93d0afb660b1f94ee240db84eaa0ccd0d631f8db8f541b8677e1635bc0ec",
+        "task": "MoveCube"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/MoveCube_ep2_trace.jsonl",
+        "source_trace_sha256": "b6117c5446d5aec6193f12421ca28c51777f5096cedc83a463c61ef4b8dc7ccf",
+        "task": "MoveCube"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/MoveCube_ep3_trace.jsonl",
+        "source_trace_sha256": "11bb9f0dee6704364f27000435bb3d600edc419de7d124e975320a9327e2517f",
+        "task": "MoveCube"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/MoveCube_ep4_trace.jsonl",
+        "source_trace_sha256": "fe300664ed4640d5fc6ce2d41df4b8fcf0646ee028e7c65465617db5449c8a3d",
+        "task": "MoveCube"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickXtimes_ep0_trace.jsonl",
+        "source_trace_sha256": "9a042fd27aa88e01c392ba1f8a39c73a4b0827bb88c3af9372abb86393009d16",
+        "task": "PickXtimes"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickXtimes_ep1_trace.jsonl",
+        "source_trace_sha256": "9ae9dfd97401ea51ead4e961faf2c9df7905f7a7f55af90748a0712ef2327726",
+        "task": "PickXtimes"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickXtimes_ep2_trace.jsonl",
+        "source_trace_sha256": "022990e34e6b2f56f35ec54ab72b936a745425d010d47dfb9f8548e372ac8ff5",
+        "task": "PickXtimes"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickXtimes_ep3_trace.jsonl",
+        "source_trace_sha256": "c77a2e031807e89484ee52c64b71ee99ad6edb92575ddbd7396ce7711465c110",
+        "task": "PickXtimes"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/PickXtimes_ep4_trace.jsonl",
+        "source_trace_sha256": "a3e98a154cc00c102fdb3dff5c6ebb178a444a07799b09fe8b0130b09d420191",
+        "task": "PickXtimes"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/RouteStick_ep0_trace.jsonl",
+        "source_trace_sha256": "9dd1344f60bd5849519a827c4a73e523c9443dbb8cda302bd21a328bf8603226",
+        "task": "RouteStick"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/RouteStick_ep1_trace.jsonl",
+        "source_trace_sha256": "ce60c832f56c2ff10f6678fbbb8b2cb5319119b87842d96a9db230bf54991e94",
+        "task": "RouteStick"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/RouteStick_ep2_trace.jsonl",
+        "source_trace_sha256": "42e05d0d2a987ad7a87752ff40c779b4ae88afd78884ed9d11765bad169f911a",
+        "task": "RouteStick"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/RouteStick_ep3_trace.jsonl",
+        "source_trace_sha256": "511b0ad96b602119baa3c9bd4a22377c85240ad95a8c975fe55f1c1dcdd5537f",
+        "task": "RouteStick"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/RouteStick_ep4_trace.jsonl",
+        "source_trace_sha256": "11113437528c830a96635dacd8d3ed74dbee9d69f54ab90ce6be7576d1570114",
+        "task": "RouteStick"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/StopCube_ep0_trace.jsonl",
+        "source_trace_sha256": "cc3474e94cbb96d1b13a2e4fc3cd3e1feca8e4190bac958d8483709ab0b358ab",
+        "task": "StopCube"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/StopCube_ep1_trace.jsonl",
+        "source_trace_sha256": "1965d5a38a64293a1bf9b1875a7836f5dcc544ae58c8171de6a9885a2ac735fb",
+        "task": "StopCube"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/StopCube_ep2_trace.jsonl",
+        "source_trace_sha256": "bc9ad1c8d64397f4eaf51caa26a0ce9239404fd9c1bfd00be61e794cfef3a8ed",
+        "task": "StopCube"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/StopCube_ep3_trace.jsonl",
+        "source_trace_sha256": "82413af54675cc8b31186c15a6689adfa06de2ad0ae9961c3623160e7699fa08",
+        "task": "StopCube"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/StopCube_ep4_trace.jsonl",
+        "source_trace_sha256": "34dac7a6c6a08929abfcfb47b2b12a2e35bdec711e6e354e972786d2cade9607",
+        "task": "StopCube"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceButton_ep0_trace.jsonl",
+        "source_trace_sha256": "38e7875c8b2c10c69e6ae8f34c4c002f0435801ee89d62296265ca5ae2e93690",
+        "task": "VideoPlaceButton"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceButton_ep1_trace.jsonl",
+        "source_trace_sha256": "e9b0886867b62b1193e4558be19d40380767753fbe744d80ed9d6165997ad0e9",
+        "task": "VideoPlaceButton"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceButton_ep2_trace.jsonl",
+        "source_trace_sha256": "e524fdaf916909758906b6277cdd0dd475f6e6753a76225fbd43e70584c4d1b3",
+        "task": "VideoPlaceButton"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceButton_ep3_trace.jsonl",
+        "source_trace_sha256": "a785905c50cf4e8d60552ba51c5afba3e311f848c43338d2986005842aaa7c34",
+        "task": "VideoPlaceButton"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceButton_ep4_trace.jsonl",
+        "source_trace_sha256": "b10a485ffc92c27d8396c493cece284bafc6900248b525eed70a8720b6203685",
+        "task": "VideoPlaceButton"
+      },
+      {
+        "episode": 0,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceOrder_ep0_trace.jsonl",
+        "source_trace_sha256": "68ccd56b94d13f035d8d0abec07ecbe8fd717cf00a60f3fe6bb2ace74f134310",
+        "task": "VideoPlaceOrder"
+      },
+      {
+        "episode": 1,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceOrder_ep1_trace.jsonl",
+        "source_trace_sha256": "e524336db9b5f17efbc58bed49428252c1e5bb3eb4538d481d21202825ba0c2c",
+        "task": "VideoPlaceOrder"
+      },
+      {
+        "episode": 2,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceOrder_ep2_trace.jsonl",
+        "source_trace_sha256": "1d606fc9ece684497f0ced35aa6fa2faa6ce47d071572ea38c4b0733518efa84",
+        "task": "VideoPlaceOrder"
+      },
+      {
+        "episode": 3,
+        "expert": "memer",
+        "outcome": false,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceOrder_ep3_trace.jsonl",
+        "source_trace_sha256": "342d54e2b954c263268b68483a1b985569cd8a09c963e1068de866d65d085fb1",
+        "task": "VideoPlaceOrder"
+      },
+      {
+        "episode": 4,
+        "expert": "memer",
+        "outcome": true,
+        "seed": 7,
+        "source_trace": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer/VideoPlaceOrder_ep4_trace.jsonl",
+        "source_trace_sha256": "b2dae7c3d27326225b9e53b2d435d80d9e407851dfafa710167d6f9ee5b03c0c",
+        "task": "VideoPlaceOrder"
+      }
+    ],
+    "entries_sha256": "d0a0c4cd49cd2af83bc69832f62dd624087b4a12d0f9b64d6bf1b18c4a3ff471",
+    "outcome_rows": 80,
+    "outcome_successes": 31,
+    "source_directory": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/symbolic-grounded-subgoal/ckpt79999/seed7/memer",
+    "source_report": "/code/rosclaw/rosclaw_memory/reports/memory_research/MFC_V3_DEEP_RETROSPECTIVE_20260720.md",
+    "source_report_sha256": "b8a81bf76b9593c82e1c23c166f680e445c67fba2d812cb29793b1daba0d71a7",
+    "status": "artifact-reconciled historical reuse inference"
+  },
+  "interpretation": "Partial paired rows are completeness evidence only; collection order makes interim success-rate comparisons non-representative.",
+  "lanes": [
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "framesamp",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_framesamp_test/ckpt79999/seed7/progress.json",
+      "seed": 7,
+      "successes": 363,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "framesamp",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_framesamp_test/ckpt79999/seed42/progress.json",
+      "seed": 42,
+      "successes": 371,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "framesamp",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_framesamp_test/ckpt79999/seed123/progress.json",
+      "seed": 123,
+      "successes": 345,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 720,
+      "expected_outcomes": 800,
+      "expert": "memer",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_memer_test/ckpt79999/seed7/memer/progress.json",
+      "seed": 7,
+      "successes": 340,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "memer",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_memer_test/ckpt79999/seed42/memer/progress.json",
+      "seed": 42,
+      "successes": 335,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "memer",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_memer_test/ckpt79999/seed123/memer/progress.json",
+      "seed": 123,
+      "successes": 342,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "groundsg",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_groundsg_test/ckpt79999/seed7/qwenvl/progress.json",
+      "seed": 7,
+      "successes": 268,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "groundsg",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_groundsg_test/ckpt79999/seed42/qwenvl/progress.json",
+      "seed": 42,
+      "successes": 263,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    },
+    {
+      "complete": true,
+      "direct_trace_evidence": 800,
+      "expected_outcomes": 800,
+      "expert": "groundsg",
+      "outcomes": 800,
+      "progress_path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/evaluation/portfolio_groundsg_test/ckpt79999/seed123/qwenvl/progress.json",
+      "seed": 123,
+      "successes": 265,
+      "task_counts": {
+        "BinFill": 50,
+        "ButtonUnmask": 50,
+        "ButtonUnmaskSwap": 50,
+        "InsertPeg": 50,
+        "MoveCube": 50,
+        "PatternLock": 50,
+        "PickHighlight": 50,
+        "PickXtimes": 50,
+        "RouteStick": 50,
+        "StopCube": 50,
+        "SwingXtimes": 50,
+        "VideoPlaceButton": 50,
+        "VideoPlaceOrder": 50,
+        "VideoRepick": 50,
+        "VideoUnmask": 50,
+        "VideoUnmaskSwap": 50
+      }
+    }
+  ],
+  "observed_outcomes": 7200,
+  "outcomes_with_trace_evidence": 7200,
+  "paired_complete_rows": 2400,
+  "paired_complete_rows_by_seed": {
+    "123": 800,
+    "42": 800,
+    "7": 800
+  },
+  "passed": true,
+  "protocol": {
+    "episodes_per_task": 50,
+    "expected_outcomes": 7200,
+    "experts": [
+      "framesamp",
+      "memer",
+      "groundsg"
+    ],
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "tasks": [
+      "BinFill",
+      "ButtonUnmask",
+      "PatternLock",
+      "PickHighlight",
+      "SwingXtimes",
+      "VideoRepick",
+      "VideoUnmask",
+      "VideoUnmaskSwap",
+      "ButtonUnmaskSwap",
+      "InsertPeg",
+      "MoveCube",
+      "PickXtimes",
+      "RouteStick",
+      "StopCube",
+      "VideoPlaceButton",
+      "VideoPlaceOrder"
+    ]
+  },
+  "reconciled_reused_trace_evidence_rows": 80,
+  "schema_version": "rosclaw.portfolio_formal_live_audit.v1",
+  "unresolved_trace_evidence_rows": []
+}

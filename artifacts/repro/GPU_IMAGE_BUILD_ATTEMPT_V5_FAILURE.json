@@ -1,0 +1,18 @@
+{
+  "schema_version": "rosclaw_memory.gpu_image_build_attempt.v1",
+  "status": "TERMINAL_BUILD_FAILURE",
+  "attempt": "candidate-v5",
+  "observed_terminal_at": "2026-08-25T17:36:04+08:00",
+  "image_reference": "rosclaw-memory:0.1.0rc1-patternlock-gpu-r2-candidate-v5",
+  "image_present_after_build": false,
+  "build_process_present_after_build": false,
+  "terminal_output_available": false,
+  "terminal_output_limitation": "The initial long-running exec result emitted only stdout and discarded its unified session identifier; after the process exited, BuildKit's root-owned runc log was not readable by the operator.",
+  "last_observed_completed_stage": "policy server uv sync --frozen completed; simulator client install shell later terminated",
+  "scientific_execution_started": false,
+  "public_test_branches_executed": 0,
+  "algorithm_or_protocol_changed": false,
+  "frozen_source_tree_sha256": "c856feaffa82e1e649813ee797481799e4d9cef017458d58bdab4c6433372cf9",
+  "environment_manifest_sha256": "ae43604a06c07d2a3271c57498a383a0c993c64f71377f3cbf91116e758e5608",
+  "next_attempt": "candidate-v5b with identical recipe and retained dependency cache; terminal output and session id must be captured"
+}

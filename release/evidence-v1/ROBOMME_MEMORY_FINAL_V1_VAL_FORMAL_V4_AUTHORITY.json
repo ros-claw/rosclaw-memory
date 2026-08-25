@@ -1,0 +1,55 @@
+{
+  "schema_version": "rosclaw.robomme_memory_final_v1_val_formal_authority.v4",
+  "protocol_id": "robomme_memory_final_v1_val_formal_v4",
+  "stage": "Stage50B8",
+  "issued_at": "2026-08-20T18:19:45.384179+08:00",
+  "status": "PASS_FINAL_V1_VAL_FORMAL_V4_NUMERIC_CORRECTION_SUCCESSOR_AUTHORITY",
+  "passed": true,
+  "gates": {
+    "A0_CONTRACT_AND_FREEZE_EXACT": true,
+    "A1_ALL_FREEZE_GATES_PASS": true,
+    "A2_ROBOMME_PYTHON_RUNTIME_EXACT": true,
+    "A3_TARGET_GPU_IDENTITY_EXACT_AND_COMPUTE_IDLE": true,
+    "A4_RESULT_SEAL_PROGRESS_VALIDATION_AND_RUN_ABSENT": true,
+    "A5_EXACT_360_ONCE_WITH_FROZEN_STOP_BREAKERS": true,
+    "A6_RETRY_REPLACEMENT_BACKFILL_NOT_AUTHORIZED": true,
+    "A7_OFFICIAL_TEST_EXECUTION_NOT_AUTHORIZED": true
+  },
+  "contract_sha256": "7ed4f4d4ce113e2bb7eb269daec3db5cb0927f9f3ff7c118d28f1a86d4145e6a",
+  "freeze_sha256": "8ee444cab8a0b92b758f198ee64592c24e7aa5ecaae89e604f4106615ae4c20d",
+  "python_runtime": {
+    "executable": "/data/conda/robomme/bin/python3.11",
+    "python_sha256": "49e4ed0aadbc4f69d4f8eec0d09ff7354e0bbe5c362aa635240f2b2bf45a2eef",
+    "version": "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]"
+  },
+  "gpu": {
+    "index": 3,
+    "uuid": "GPU-41afb959-12fe-04b6-d501-be2a63d82734",
+    "name": "NVIDIA RTX A6000",
+    "memory_used_mib": 19,
+    "memory_total_mib": 49140,
+    "driver_version": "595.71.05"
+  },
+  "target_gpu_compute_processes_before_authority": [],
+  "formal_execution_authorized": true,
+  "correction_successor_execution_authorized": true,
+  "pristine_first_attempt_claim_authorized": false,
+  "exact_schedule_once_authorized": true,
+  "retry_replacement_or_backfill_authorized": false,
+  "official_test_execution_authorized": false,
+  "authorized_operation_budget": {
+    "maximum_simulator_resets": 348,
+    "maximum_correct_physical_branches": 174,
+    "maximum_no_memory_zero_action_resets": 174,
+    "source_ineligible_zero_reset_slots": 12,
+    "maximum_provider_planner_calls": 5600,
+    "maximum_physical_actions": 2200000,
+    "post_terminal_actions": 0,
+    "retries": 0,
+    "replacements": 0,
+    "backfills": 0
+  },
+  "stop_on_first_unknown_runtime_exception": true,
+  "stop_on_first_physical_harm": true,
+  "stop_on_first_proof_invalid": true
+}

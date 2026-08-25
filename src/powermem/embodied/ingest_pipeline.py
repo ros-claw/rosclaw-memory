@@ -22,16 +22,13 @@ from dataclasses import dataclass, field
 from typing import Any, Callable, Deque, Dict, List, Optional, Tuple
 
 from .memory_atom import MemoryAtom
-from .surprisal_gate import Predictor, SurprisalGate, ZeroOrderHoldPredictor
+from .surprisal_gate import SurprisalGate, ZeroOrderHoldPredictor
 from .types import (
-    AffectiveTag,
     MemoryAction,
     Modality,
     PerceptualSnapshot,
     Pose,
     UncertaintyEstimate,
-    Vec3,
-    to_jsonable,
 )
 
 logger = logging.getLogger(__name__)
@@ -208,7 +205,14 @@ class IngestPipeline:
                 atom = passed_atom
 
             # 5. 缓冲
+            # Start the flush interval when the first item enters an empty
+            # buffer, not when the pipeline object was constructed.  Fixture
+            # setup or a cold feature-extractor import can otherwise make the
+            # very first ingest look overdue and flush it immediately.
+            buffer_was_empty = not self._buffer
             self._buffer.append(atom)
+            if buffer_was_empty:
+                self._last_flush_time = time.time()
             results.append(None)  # 尚未存储，等待 flush
             any_stored = True
 
@@ -217,7 +221,6 @@ class IngestPipeline:
         should_flush = (
             len(self._buffer) >= self.buffer_size
             or (now - self._last_flush_time) >= self.flush_interval_sec
-            or not any_stored  # 全部被过滤时立即返回，无需等待 flush
         )
 
         if should_flush and self._buffer:

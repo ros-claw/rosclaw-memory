@@ -1,0 +1,20 @@
+{
+  "schema_version": "rosclaw_memory.checkpoint_wrapper_manifest.v1",
+  "checkpoint_id": "patternlock_v1r1_symbolic_grounded_subgoal_79999",
+  "source_manifest": "assets/model_manifest.json",
+  "source_manifest_sha256": "f320dc9786c87056d2ef3c0823b5fe796aa0f3c1513506ff3b8cff17cde966a2",
+  "execution_companion_manifest": "assets/checkpoints/patternlock_v1r1.execution_companion.json",
+  "execution_companion_manifest_sha256": "f4ef9cf52c7b637aded6fe9157734cfda6244455b55c1a2e1744c54d5375fe78",
+  "expected_file_count": 19,
+  "expected_total_bytes": 11549674596,
+  "canonical_content_set_sha256": {
+    "value": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+    "algorithm": "sha256(canonical_json(files)); canonical_json uses UTF-8, sorted keys and compact separators"
+  },
+  "legacy_relpath_sha_root": {
+    "value": "ae25c483a41d82b3f07ef6cf05f9267d7a67e88a22ac251903e4ee8e201c5d8e",
+    "algorithm": "sha256(concat(UTF-8 relative_path, UTF-8 lowercase file_sha256_hex) for files sorted by relative_path)"
+  },
+  "redistribution": "the 19-file parameter tree is not bundled and must be mounted read-only; its 30-byte execution companion is bundled separately",
+  "execution_gate": "all 19 checkpoint files, sizes, per-file SHA-256 values, both tree digests and the separately declared execution companion must pass; extra checkpoint-tree files fail closed"
+}

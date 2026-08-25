@@ -1,0 +1,14 @@
+{
+  "schema_version": "rosclaw_memory.result_permission_normalization.v1",
+  "status": "PASS_BYTES_UNCHANGED",
+  "recorded_at": "2026-08-25T19:42:19+08:00",
+  "path": "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json",
+  "owner_uid": 65532,
+  "owner_gid": 65532,
+  "mode_before": "0600",
+  "mode_after": "0644",
+  "sha256_before": "dbf7d3592d6620e34cbbebfc981c7d3ef998eec9159629ac0d3a747b2ff78885",
+  "sha256_after": "dbf7d3592d6620e34cbbebfc981c7d3ef998eec9159629ac0d3a747b2ff78885",
+  "content_changed": false,
+  "reason": "The non-root execution UID wrote the terminal result mode 0600. Read permission was added after terminal execution so the host operator could audit it; the result bytes were not rewritten."
+}

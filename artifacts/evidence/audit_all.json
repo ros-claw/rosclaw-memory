@@ -1,0 +1,175 @@
+{
+  "schema_version": "rosclaw_memory.evidence_audit.v1",
+  "status": "PASS",
+  "evidence_root": "release/evidence-v1",
+  "method": "independent recomputation from committed row/branch artifacts",
+  "failed_sections": [],
+  "sections": {
+    "manifest": {
+      "status": "PASS",
+      "errors": [],
+      "checked_files": 30
+    },
+    "formal_portfolio": {
+      "status": "PASS",
+      "row_count": 2400,
+      "unique_context_count": 2400,
+      "task_count": 16,
+      "rollout_seeds": [
+        7,
+        42,
+        123
+      ],
+      "formal_portfolio": {
+        "successes": 1225,
+        "trials": 2400,
+        "rate": 0.5104166666666666
+      },
+      "matched_framesamp": {
+        "successes": 1079,
+        "trials": 2400,
+        "rate": 0.44958333333333333
+      },
+      "paired_delta": 0.06083333333333333,
+      "paired_cluster_bootstrap_95": [
+        0.032916666666666664,
+        0.08917708333333318
+      ],
+      "cluster_count": 800
+    },
+    "patternlock_generated_hard": {
+      "status": "PASS",
+      "branch_count": 72,
+      "correct": {
+        "successes": 18,
+        "trials": 24,
+        "rate": 0.75
+      },
+      "reversed": {
+        "successes": 0,
+        "trials": 24,
+        "rate": 0.0
+      },
+      "wrong_session": {
+        "successes": 0,
+        "trials": 24,
+        "rate": 0.0
+      },
+      "technical_errors": 0,
+      "forbidden_access_count": 0
+    },
+    "patternlock_public_test": {
+      "status": "PASS",
+      "branches": {
+        "successes": 140,
+        "trials": 150,
+        "rate": 0.9333333333333333
+      },
+      "unique_schedule_keys": 150,
+      "successes_by_seed": {
+        "7": 49,
+        "42": 46,
+        "123": 45
+      },
+      "episode_majority": {
+        "successes": 46,
+        "trials": 50,
+        "rate": 0.92
+      },
+      "episode_majority_wilson_95": [
+        0.8116175308165717,
+        0.968450485911407
+      ],
+      "seed_invariant_episode_count": 44,
+      "majority_failure_episodes": [
+        3,
+        23,
+        35,
+        43
+      ],
+      "technical_errors": 0,
+      "forbidden_access_count": 0,
+      "retry_replacement_backfill": 0
+    },
+    "videounmask": {
+      "status": "PASS",
+      "val_correct_memory": {
+        "successes": 138,
+        "trials": 180,
+        "rate": 0.7666666666666667
+      },
+      "val_no_memory": {
+        "successes": 0,
+        "trials": 180,
+        "rate": 0.0
+      },
+      "val_total_branches": 360,
+      "public_test": {
+        "successes": 117,
+        "trials": 150,
+        "rate": 0.78
+      },
+      "physical_harm": 0,
+      "post_terminal_actions": 0
+    },
+    "generic_hybrid": {
+      "status": "PASS",
+      "arms": {
+        "control": {
+          "successes": 9,
+          "trials": 30,
+          "rate": 0.3
+        },
+        "rerank": {
+          "successes": 5,
+          "trials": 30,
+          "rate": 0.16666666666666666
+        },
+        "fallback": {
+          "successes": 5,
+          "trials": 30,
+          "rate": 0.16666666666666666
+        }
+      },
+      "rerank_rescues_harms": [
+        1,
+        5
+      ],
+      "fallback_rescues_harms": [
+        1,
+        5
+      ],
+      "decision": "STOP_HYBRID_AFTER_SMOKE"
+    },
+    "selective_full16_projection": {
+      "status": "PASS",
+      "baseline_successes": 1225,
+      "matching_patternlock_rows": 150,
+      "replaced_patternlock_successes": 82,
+      "specialist_successes": 140,
+      "identity": "1225 - 82 + 140 = 1283",
+      "selective_full16": {
+        "successes": 1283,
+        "trials": 2400,
+        "rate": 0.5345833333333333
+      },
+      "result_status": "PROJECTION_ONLY"
+    }
+  },
+  "claim_boundary": {
+    "allowed": [
+      "PatternLock local public official-test task-level result",
+      "Formal Full16 portfolio comparison",
+      "VideoUnmask mechanism evidence",
+      "Generic Hybrid negative result",
+      "Selective Full16 exact compositional projection"
+    ],
+    "forbidden": [
+      "organizer-heldout score",
+      "official leaderboard submission",
+      "whole-benchmark SOTA",
+      "integrated Selective Full16 score",
+      "real-robot validation"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "rosclaw_memory.checkpoint_verification_receipt.v1",
+  "status": "PASS",
+  "mode": "full_sha256",
+  "checkpoint_root": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+  "wrapper_manifest": "/code/rosclaw/rosclaw_memory/rosclaw-memory/assets/checkpoints/patternlock_v1r1.manifest.json",
+  "wrapper_manifest_sha256": "6ca04fb8e21fd51eccb07a47df5f22f7561534729b851710a297f6e0e6866ab7",
+  "source_manifest": "/code/rosclaw/rosclaw_memory/rosclaw-memory/assets/model_manifest.json",
+  "source_manifest_sha256": "f320dc9786c87056d2ef3c0823b5fe796aa0f3c1513506ff3b8cff17cde966a2",
+  "files_expected": 19,
+  "files_found": 19,
+  "size_matches": 19,
+  "hash_matches": 19,
+  "missing": [],
+  "extra": [],
+  "unsafe_entries": [],
+  "expected_total_bytes": 11549674596,
+  "canonical_content_set_sha256": "c2a1068196ff6bbb17fff28ec8a64db0164e0f57ac48a6253cd721d4eefd607f",
+  "legacy_relpath_sha_root": "ae25c483a41d82b3f07ef6cf05f9267d7a67e88a22ac251903e4ee8e201c5d8e",
+  "errors": [],
+  "execution_authorized": true
+}

@@ -3,62 +3,24 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "powermem"
-version = "1.1.1"
-description = "Intelligent Memory System - Persistent memory layer for LLM applications"
+name = "rosclaw-memory"
+version = "0.1.0rc1"
+description = "Evidence-grounded selective memory runtime for physical AI"
 readme = "README.md"
-license = {text = "Apache-2.0"}
-authors = [
-    {name = "powermem Team", email = "open_oceanbase@oceanbase.com"}
-]
+license = "Apache-2.0"
+authors = [{name = "ROSClaw-Memory Contributors"}]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
-requires-python = ">=3.11"
-dependencies = [
-    "pydantic>=2.0.0",
-    "pydantic-settings>=2.0.0",
-    "httpx>=0.24.0",
-    "sqlalchemy>=2.0.0",
-    "numpy>=1.21.0",
-    "pytz>=2023.3",
-    "python-dotenv>=1.0.0",
-    "fastapi>=0.100.0",
-    "python-multipart>=0.0.6",
-    "uvicorn>=0.23.0",
-    "slowapi>=0.1.9",
-    "click>=8.0.0",
-    "rank-bm25>=0.2.2",
-    "pyobvector>=0.2.24,<0.3.0",
-    "sqlglot>=26.0.1,<26.25.0",
-    "jieba>=0.42.1",
-    "azure-identity>=1.24.0",
-    "psycopg2-binary>=2.9.0",
-    "pgvector>=0.2.0",
-    "psycopg>=3.2.8",
-    "psycopg-pool>=3.2.6,<4.0.0",
-    "together>=0.2.10",
-    "openai>=1.90.0,<3.0.0",
-    "anthropic>=0.7.0",
-    "ollama>=0.1.0",
-    "vertexai>=0.1.0",
-    "google-generativeai>=0.3.0",
-    "google-genai>=1.0.0",
-    "dashscope>=1.14.0",
-    "psutil>=5.9.0",
-    "zai-sdk>=0.2.0",
-    "pyseekdb>=0.1.0",
-    "grpcio>=1.60.0",
-    "grpcio-tools>=1.60.0",
-    "mcp>=1.0.0",
-]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.21.0"]
 
 [project.optional-dependencies]
 dev = [
@@ -71,8 +33,10 @@ dev = [
     "isort>=5.12.0",
     "flake8>=6.0.0",
     "mypy>=1.0.0",
+    "ruff>=0.6.0",
     "grpcio-testing>=1.60.0",
 ]
+powermem = ["powermem>=1.1.1; python_version >= '3.11'"]
 test = [
     "pytest>=8.2.2",
     "pytest-mock>=3.14.0",
@@ -91,29 +55,23 @@ performance = [
 
 
 [project.urls]
-Homepage = "https://github.com/powermem/powermem"
-Documentation = "https://powermem.readthedocs.io"
-Repository = "https://github.com/powermem/powermem.git"
-Issues = "https://github.com/powermem/powermem/issues"
+Homepage = "https://github.com/ros-claw/rosclaw-memory"
+Documentation = "https://github.com/ros-claw/rosclaw-memory/tree/main/docs"
+Repository = "https://github.com/ros-claw/rosclaw-memory.git"
+Issues = "https://github.com/ros-claw/rosclaw-memory/issues"
 
 [tool.setuptools]
 include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["rosclaw_memory*"]
 
 [tool.setuptools.package-dir]
 "" = "src"
 
-[tool.setuptools.package-data]
-server = ["dashboard/**"]
-
 [project.scripts]
-powermem-server = "server.cli.server:server"
-pmem = "powermem.cli.main:cli"
-powermem-cli = "powermem.cli.main:cli"
-powermem-embodied-server = "powermem.embodied.grpc.cli:embodied_server"
-powermem-mcp-server = "powermem.mcp.cli:mcp_server"
+rosclaw-memory-audit = "rosclaw_memory.repro.audit_all:main"
 
 [tool.black]
 line-length = 88
@@ -137,7 +95,7 @@ extend-exclude = '''
 profile = "black"
 multi_line_output = 3
 line_length = 88
-known_first_party = ["powermem"]
+known_first_party = ["rosclaw_memory"]
 
 [tool.mypy]
 python_version = "3.11"
@@ -153,6 +111,17 @@ warn_unused_ignores = true
 warn_no_return = true
 warn_unreachable = true
 strict_equality = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E501"]
+"reports/**/build_artifact.py" = ["E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

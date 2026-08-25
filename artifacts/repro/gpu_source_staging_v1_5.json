@@ -1,0 +1,15 @@
+{
+  "schema_version": "rosclaw_memory.gpu_source_staging_receipt.v1",
+  "status": "PASS",
+  "policy_commit": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+  "robomme_commit": "af4d14d5c1eaa4f731706b962d59b0f68a6758e7",
+  "freeze_sha256": "a14db7e16f445e8b1d982585653d16a386b1960bf02b6bcc26ab77c9f91b7435",
+  "environment_manifest_sha256": "9517b35631b87e4f5eaf061f70af564f8b18ac9fc6bd5419d18818d44f0bef74",
+  "verified_frozen_policy_binding_count": 155,
+  "staged_file_count": 339,
+  "staged_total_bytes": 8057912,
+  "staged_tree_sha256": "c856feaffa82e1e649813ee797481799e4d9cef017458d58bdab4c6433372cf9",
+  "historical_results_included": false,
+  "checkpoint_included": false,
+  "development_workspace_runtime_mount_required": false
+}

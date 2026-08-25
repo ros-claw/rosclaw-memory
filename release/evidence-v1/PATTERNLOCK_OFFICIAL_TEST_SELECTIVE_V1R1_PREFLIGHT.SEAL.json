@@ -1,0 +1,10 @@
+{
+  "schema_version": "rosclaw.preflight_seal.v1r1",
+  "protocol_id": "patternlock_official_test_selective_v1r1",
+  "preflight_path": "/code/rosclaw/rosclaw_memory/reports/memory_research/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.json",
+  "preflight_sha256": "743a7f55948cd640a201927a4cc078c4d64d65ff2377e6e833fac1ae42eac6ce",
+  "valid": true,
+  "policy_execution_authorized": true,
+  "exact_specialist_test_policy_outcomes_observed": 0,
+  "v1_source_resets_before_v1r1_freeze": 1
+}

@@ -1568,6 +1568,32 @@ class TestIngestPipelineDeep:
         result = pipeline.ingest(frame)
         assert result is None  # Blocked
 
+    def test_blocked_frame_does_not_flush_pending_buffer(self, mock_store):
+        """门控拒绝新帧时，不能意外提交此前尚未到期的缓冲。"""
+        from powermem.embodied.ingest_pipeline import IngestPipeline
+
+        pipeline = IngestPipeline(
+            memory_store=lambda atom: mock_store.add_memory(atom.to_powermem_payload()),
+            buffer_size=100,
+            flush_interval_sec=100.0,
+        )
+        frame = SensorFrame(
+            modality=Modality.RGB,
+            timestamp_sec=0.0,
+            data=[0.5] * 100,
+        )
+
+        # The gate accepts its ten initialization observations.  The next
+        # identical observation is rejected, but the accepted observations
+        # must remain pending until an explicit/size/time flush condition.
+        for _ in range(10):
+            assert pipeline.ingest(frame) is None
+        assert len(pipeline._buffer) == 10
+
+        assert pipeline.ingest(frame) is None
+        assert len(pipeline._buffer) == 10
+        assert mock_store._store == {}
+
     def test_ingest_anomaly_passes(self, pipeline):
         """异常帧通过 surprisal gate"""
         frame_normal = SensorFrame(
