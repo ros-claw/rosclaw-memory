@@ -1,0 +1,179 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_execution_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "attempt": 3,
+  "frozen_at": "2026-08-30T21:53:09+08:00",
+  "status": "ATTEMPT3_EXECUTION_FROZEN_BEFORE_OUTCOMES",
+  "launch_authorized": true,
+  "expected_branches": 2400,
+  "integrated_outcomes_before_execution_freeze": 0,
+  "historical_result_inputs_supplied_to_runner": 0,
+  "retry_replacement_backfill_authorized": false,
+  "scientific_protocol_changed": false,
+  "authority_registry_changed": false,
+  "task_mapping_changed": false,
+  "model_or_checkpoint_changed": false,
+  "policy_seed_schedule_changed": false,
+  "provider_behavior_changed": false,
+  "formal_output_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/selective_authority_integrated_full16_v1_attempt3",
+  "formal_log_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/logs/selective_authority_integrated_full16_v1_attempt3",
+  "formal_output_root_existed_at_freeze": false,
+  "formal_log_root_existed_at_freeze": false,
+  "attempt2_output_preserved": true,
+  "attempt2_artifacts_imported_into_attempt3": 0,
+  "attempt2_resume_retry_replacement_or_backfill": false,
+  "attempt2_terminal_failure_classification": "PER_ENVIRONMENT_VULKAN_NVIDIA_FD_LEAK_SOFT_LIMIT_EXHAUSTION",
+  "process_isolation": {
+    "strategy": "ONE_FRESH_SIMULATOR_CLIENT_PROCESS_PER_TASK_SEED_SHARD",
+    "shard_identity": "task_id + policy_seed",
+    "shard_size": 50,
+    "shards_per_seed": 16,
+    "total_shards": 48,
+    "episodes_per_shard": "0..49 exactly once",
+    "policy_servers_persist_across_shards": true,
+    "simulator_clients_exit_after_each_shard": true,
+    "fd_hard_stop": 768,
+    "fd_soft_limit_at_diagnosis": 1024,
+    "fd_guard_source": "/proc/self/fd",
+    "fd_guard_is_outcome_blind": true,
+    "terminal_error_fail_fast": true,
+    "cross_lane_first_failure_fail_fast": true,
+    "later_seed_launch_after_failure": false,
+    "partial_shard_resume": false,
+    "completed_shard_reentry": false
+  },
+  "infrastructure_change_from_attempt2": {
+    "reason": "Bound a measured per-environment Vulkan/NVIDIA descriptor leak and prevent the V1 catch-and-continue cascade.",
+    "changes": [
+      "Fresh simulator client process for every fixed 50-branch task/seed shard.",
+      "Outcome-blind descriptor snapshot and hard stop at 768 open descriptors.",
+      "Immediate shard failure on the first terminal technical error.",
+      "Immediate peer-lane containment through bash wait -n fail-fast supervision.",
+      "Fresh attempt-3 output, log, lane-result, and audit roots."
+    ],
+    "scientific_or_algorithmic_change": false,
+    "result_dependent_routing_or_threshold_change": false
+  },
+  "fd_recycling_preflight": {
+    "status": "PASS_FD_RECYCLING_STRESS",
+    "dataset": "train",
+    "task_id": "BinFill",
+    "policy_models_loaded": 0,
+    "policy_actions_executed": 0,
+    "terminal_outcomes_observed": 0,
+    "environment_creations": 120,
+    "process_shards": 3,
+    "environment_creations_per_process": 40,
+    "worker_fd_initial": 4,
+    "maximum_worker_fd": 126,
+    "parent_fd_initial": 4,
+    "parent_fd_final": 4,
+    "fd_hard_stop": 768
+  },
+  "parent_execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json",
+    "sha256": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999"
+  },
+  "bindings": {
+    "attempt2_terminal_failure_evidence": {
+      "path": "artifacts/evidence/integrated_full16_attempt2_fd_leak_terminal_failure_v1.json",
+      "sha256": "cc56dacb5abb201201be3a04a9eecc4affd851702b392262460f3240fd86bb18"
+    },
+    "attempt3_shard_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_shard_v2.py",
+      "sha256": "4245f7f6367ccd1599882183e9a7f98a95145b3878c14a1798491b6d2c9dda23"
+    },
+    "attempt3_launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16_attempt3.sh",
+      "sha256": "d98be0487f68626120539e351c95acdc987c74d58a4257ba5ae9ccfe18c52501"
+    },
+    "attempt3_auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16_attempt3.py",
+      "sha256": "1efd9acddcd6dc0edb083ad327cfa5ee0d356616c7b3a1b8ba28571dc25afdbb"
+    },
+    "fd_recycling_stress_source": {
+      "path": "scripts/stress_integrated_full16_attempt3_fd_recycling.py",
+      "sha256": "e01d7891dcefa954d883d3e0ab055401fe1bdf1140540d1153a98d11d2e89356"
+    },
+    "fd_recycling_stress_result": {
+      "path": "artifacts/smoke/integrated_full16_attempt3_fd_stress_v1/FD_RECYCLING_STRESS_RESULT.json",
+      "sha256": "39778a9b089832eac5fde689d2a53ddb9c09d41fff21c6a694e35ce6cd989edb"
+    },
+    "process_isolation_tests": {
+      "path": "tests/authority/test_integrated_attempt3_process_isolation.py",
+      "sha256": "813bee60b4fb8ad6d01a00367aece439b332edf2b0e1cb54f4d5fbb028580a43"
+    },
+    "attempt3_execution_freeze_tests": {
+      "path": "tests/authority/test_integrated_attempt3_execution_freeze.py",
+      "sha256": "3b44fbf41957703db168489c30152797cbedf4279f295292a0a154bc0e69225b"
+    }
+  },
+  "model_trees": {
+    "framesamp_policy_checkpoint": {
+      "file_count": 18,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/perceptual-framesamp-modul/79999",
+      "total_bytes": 11877152238,
+      "tree_sha256": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede"
+    },
+    "memer_adapter": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+      "total_bytes": 1307158867,
+      "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+    },
+    "qwen_base": {
+      "file_count": 29,
+      "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+      "total_bytes": 8887294194,
+      "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+    },
+    "symbolic_policy_checkpoint": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+      "total_bytes": 11549674596,
+      "tree_sha256": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+    }
+  },
+  "models": {
+    "action_chunk_horizon": 16,
+    "base_maximum_steps": 1300,
+    "dataset": "test",
+    "framesamp": "perceptual-framesamp-modul/79999",
+    "memer": "symbolic-grounded-subgoal/79999 + MemER checkpoint-1300",
+    "patternlock": "symbolic-grounded-subgoal/79999 + frozen V1R1 structured trajectory",
+    "patternlock_maximum_steps": 700
+  },
+  "ports": {
+    "7": {
+      "framesamp": 8707,
+      "symbolic": 8807
+    },
+    "42": {
+      "framesamp": 8742,
+      "symbolic": 8842
+    },
+    "123": {
+      "framesamp": 8723,
+      "symbolic": 8823
+    }
+  },
+  "gpu_allocation": {
+    "seed_7_policy_gpu": 0,
+    "seed_7_client_gpu": 1,
+    "seed_42_policy_gpu": 2,
+    "seed_42_client_gpu": 3,
+    "seed_123_policy_gpu": 0,
+    "seed_123_client_gpu": 1,
+    "xla_python_client_mem_fraction": 0.3,
+    "isaac_sim_may_share_all_four_gpus": true,
+    "isaac_sim_stop_or_reconfiguration_authorized": false
+  },
+  "pre_freeze_verification": {
+    "authority_tests_passed": 82,
+    "authority_tests_failed": 0,
+    "python_sources_compiled": true,
+    "launcher_bash_syntax_valid": true,
+    "attempt2_evidence_matches_filesystem_boundary": true
+  },
+  "claim_boundary": "Same-host native Integrated Full16 attempt-3 execution freeze. It fixes only diagnosed execution isolation and fail-fast behavior, preserves the frozen scientific protocol and models, and does not claim external clean-room or organizer validation."
+}

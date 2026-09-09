@@ -1,0 +1,71 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_offline_boot_qualification_evidence.v1",
+  "generated_at": "2026-08-31T15:48:00+08:00",
+  "status": "PASS_ATTEMPT4_OFFLINE_TASK_BOUNDARY_QUALIFICATION",
+  "attempt_authorized_for_freeze": 4,
+  "qualification": {
+    "path": "artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v1/OFFLINE_BOOT_QUALIFICATION.json",
+    "sha256": "3e9dc0e087abf135c4ab67219d0882eeedceb759c8e67bc1510959d924b7617b",
+    "status": "PASS_TWO_FRESH_NETWORK_DENIED_MEMER_BOOTS",
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0
+  },
+  "bindings": {
+    "qualification_script": {
+      "path": "scripts/qualify_integrated_full16_attempt4_offline_boot.py",
+      "sha256": "484535b1ab2dd7e83ae7bb7c579e528f6c71e49e43ef8c877a68c38122cfa504"
+    },
+    "binding_tests": {
+      "path": "tests/authority/test_integrated_attempt4_offline_model_binding.py",
+      "sha256": "3deaf2971f881b7afd68945d42613fcfd8e477dd65f5d69c2239c7cc938afdb8"
+    },
+    "memer_api": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer.py",
+      "sha256": "370326e71373ee35ddea9eb70274bcb042bdd0debd554d9808a4fc7bfced3cbe"
+    },
+    "attempt3_terminal_failure": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_modelscope_network_terminal_failure_v1.json",
+      "sha256": "3a12be373406677374e288cdbccac0658e1107db58521b1965745b11c34afa12"
+    }
+  },
+  "model_trees": {
+    "qwen_base": {
+      "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+      "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+    },
+    "memer_adapter": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+      "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+    }
+  },
+  "fresh_process_results": [
+    {
+      "label": "fresh_binfill_boot",
+      "status": "PASS",
+      "return_code": 0,
+      "duration_seconds": 14.416,
+      "network_syscall_violations": 0
+    },
+    {
+      "label": "fresh_buttonunmask_boot",
+      "status": "PASS",
+      "return_code": 0,
+      "duration_seconds": 14.255,
+      "network_syscall_violations": 0
+    }
+  ],
+  "network_denial": {
+    "python_socket_guard": "Denied every non-loopback DNS lookup and socket connect.",
+    "proxy_guard": "All proxy variables pointed to a rejecting loopback endpoint.",
+    "system_call_guard": "strace recorded zero AF_INET/AF_INET6 connect or sendto syscalls in either fresh process."
+  },
+  "scientific_boundary": {
+    "scientific_behavior_changed": false,
+    "base_model_changed": false,
+    "adapter_changed": false,
+    "prompt_or_inference_configuration_changed": false,
+    "only_change": "Resolve the already-frozen Qwen base model by an explicit, existing absolute local path instead of a remote repository identifier.",
+    "attempt3_results_reused": false,
+    "attempt4_output_must_be_empty_before_launch": true
+  }
+}

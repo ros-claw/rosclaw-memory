@@ -1,0 +1,99 @@
+{
+  "schema_version": "rosclaw_memory.videounmask_auto8_authority_qualification_freeze.v1",
+  "protocol_id": "videounmask_auto8_authority_qualification_v1",
+  "frozen_at": "2026-08-27T01:03:00+08:00",
+  "status": "FROZEN_BEFORE_QUALIFICATION_OUTCOMES",
+  "protocol_sha256": "0e105ff83d44fd16626e812473aa07ac3f496403cf4083e5b6fdf6ef9eacab49",
+  "qualification_outcomes_before_freeze": 0,
+  "new_exact_protocol_policy_actions_before_freeze": 0,
+  "retry_replacement_backfill_authorized": false,
+  "bindings": {
+    "runner": {
+      "path": "scripts/run_videounmask_auto8_authority_qualification.py",
+      "sha256": "95c7212f8e85889ff1f8aef395ac3fe56c17b849f3feea1da86ef0c02a3004e4"
+    },
+    "launcher": {
+      "path": "scripts/launch_videounmask_auto8_authority_qualification.sh",
+      "sha256": "f3982d57932346f49a80c5f014f643f13a3cd3007735f68fb420c0cbfc27d09e"
+    },
+    "independent_auditor": {
+      "path": "scripts/audit_videounmask_auto8_authority_qualification.py",
+      "sha256": "a60462fede461cfb26fafa48c4673ae38a0636663e90ff301931f15f99f59bb0"
+    },
+    "preflight_builder": {
+      "path": "scripts/prepare_videounmask_auto8_authority_preflight.py",
+      "sha256": "ab6ec91ff2b73485ef75344510b52a5bddb2114668ad350df7b819a99f607c8a"
+    },
+    "retrieval_preflight": {
+      "path": "artifacts/experiments/videounmask_auto8_authority_v1/PREFLIGHT.json",
+      "sha256": "bd964fe787c6584cc37b4880c12f618d8b72fbe8de40fa0f33b4e6d01360bf14"
+    },
+    "source_result": {
+      "path": "artifacts/experiments/videounmask_auto8_authority_v1/SOURCE_RESULT.json",
+      "sha256": "ba050703f43e5bd4dec7101f8cc60e8393d2ae63d8d5a01e5e740f4b842a71f6"
+    },
+    "metadata": {
+      "path": "artifacts/experiments/videounmask_auto8_authority_v1/metadata/record_dataset_VideoUnmask_metadata.json",
+      "sha256": "d9cb9fc4750508c1010a5a885f827dcf8e7c51232e1e8c11baf71dd824611270"
+    },
+    "auto8_algorithm": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/intervention/visual_history_capsule_v2.py",
+      "sha256": "3a09d129e82d7f0307216e9312dd81094bbcd7ca7aee518cd804d83ae61fd6c2"
+    },
+    "prior_cross_seed_freeze": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/visual_history_capsule_cross_seed_v5.FROZEN.json",
+      "sha256": "deb5beacd3a553434e03b78c40b7642ec0cbbc20f3c3c608119a714a6d3327df"
+    },
+    "prior_cross_seed_result": {
+      "path": "/code/rosclaw/rosclaw_memory/reports/memory_research/VISUAL_HISTORY_CAPSULE_CROSS_SEED_V5.json",
+      "sha256": "42169a34cba680e91f08d0f7fe8c961cb130edee622aed3c140b410b8e516ebc"
+    },
+    "competitive_baseline_seal": {
+      "path": "release/evidence-v1/PRECOMMIT_FULL16_V1_BASELINES.SEALED.json",
+      "sha256": "896e3b1cdd6d86b06818044a924b559e4140313f4150ee5b04cf46c446b798b5"
+    },
+    "official_evaluator": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/eval.py",
+      "sha256": "766224fffeddcbdb7a043e67f8b7e2caca8cc3480e875f4058a073aab800c376"
+    },
+    "official_env_runner": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/env_runner.py",
+      "sha256": "57ab5cf4e42bdff12c6bd9bff93927f3e097b190e07dfe9622c1969104a4bd18"
+    },
+    "evaluator_utils": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/utils.py",
+      "sha256": "46adc8118b02a79e40a3cc448b7dac6d418e69699cccf97095e301a8de45fdde"
+    },
+    "groundsg_frontend": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api.py",
+      "sha256": "914342ab09a4c1f666e898b2c82889cae11a6e96f2776f9b4ef6bfd77920638a"
+    },
+    "memer_frontend": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer.py",
+      "sha256": "679804a9d5feb13cfed56e3239c341f7881b61305086e958f2a3669d39279376"
+    },
+    "policy_server": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/scripts/serve_policy.py",
+      "sha256": "8174f5ba7dd8a0e84c0ad39315ec6617c1f30a1911b154c590f5d486a620163f"
+    },
+    "bound_source_runtime": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/content/robomme_blind_source_runtime_bound_v1.py",
+      "sha256": "7e5f1904fa7a6857d9a0e46923ef69237f672358581f0839e0e2ed272933479f"
+    },
+    "episode_config_resolver": {
+      "path": "/code/rosclaw/rosclaw_memory/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py",
+      "sha256": "f89f05545ad06abdfb154b0ff25491be9bc89cf85eb14a0fa014444bb037e031"
+    },
+    "videounmask_environment": {
+      "path": "/code/rosclaw/rosclaw_memory/robomme_benchmark/src/robomme/robomme_env/VideoUnmask.py",
+      "sha256": "ffee21ff6946a96a22fdc2123b3d8d672a40f10010a6ef1c2b16c18156feeb75"
+    }
+  },
+  "model_tree_bindings": {
+    "policy_checkpoint": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058",
+    "qwen_base": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6",
+    "auto8_groundsg_adapter": "afcaf066fd9633bb2b95f983c0aa497f29685dd2435d1908ce7301d6e7c4a950",
+    "memer_adapter": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+  },
+  "claim_boundary": "The complete candidate, competitive control, new generated holdout, schedule, model trees, runner and decision gates were bound before the first qualification branch."
+}

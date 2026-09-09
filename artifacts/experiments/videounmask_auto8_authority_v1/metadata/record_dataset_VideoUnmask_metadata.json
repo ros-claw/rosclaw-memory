@@ -1,0 +1,315 @@
+{
+  "difficulty": "hard",
+  "env_id": "VideoUnmask",
+  "partition_policy": {
+    "all_rows_primary": true,
+    "failures_retained": true,
+    "retry_or_replacement": false,
+    "selection_uses_policy_action_or_outcome": false
+  },
+  "record_count": 30,
+  "records": [
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 0,
+      "seed": 2014140947,
+      "selection_ordinal": 0,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 1,
+      "seed": 2097418028,
+      "selection_ordinal": 1,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 2,
+      "seed": 2017492061,
+      "selection_ordinal": 2,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 3,
+      "seed": 2062871246,
+      "selection_ordinal": 3,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 4,
+      "seed": 2068657595,
+      "selection_ordinal": 4,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 5,
+      "seed": 2076849182,
+      "selection_ordinal": 5,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 6,
+      "seed": 2060006168,
+      "selection_ordinal": 6,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 7,
+      "seed": 2099836052,
+      "selection_ordinal": 7,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 8,
+      "seed": 2086427507,
+      "selection_ordinal": 8,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 9,
+      "seed": 2059800905,
+      "selection_ordinal": 9,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 10,
+      "seed": 2037764105,
+      "selection_ordinal": 10,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 11,
+      "seed": 2087577362,
+      "selection_ordinal": 11,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 12,
+      "seed": 2092548767,
+      "selection_ordinal": 12,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 13,
+      "seed": 2008995692,
+      "selection_ordinal": 13,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 14,
+      "seed": 2039415128,
+      "selection_ordinal": 14,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 15,
+      "seed": 2079786482,
+      "selection_ordinal": 15,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 16,
+      "seed": 2023884728,
+      "selection_ordinal": 16,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 17,
+      "seed": 2015845514,
+      "selection_ordinal": 17,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 18,
+      "seed": 2015644718,
+      "selection_ordinal": 18,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 19,
+      "seed": 2017579421,
+      "selection_ordinal": 19,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 20,
+      "seed": 2030814554,
+      "selection_ordinal": 20,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 21,
+      "seed": 2047358144,
+      "selection_ordinal": 21,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 22,
+      "seed": 2092265957,
+      "selection_ordinal": 22,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 23,
+      "seed": 2022768539,
+      "selection_ordinal": 23,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 24,
+      "seed": 2045386616,
+      "selection_ordinal": 24,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 25,
+      "seed": 2080105496,
+      "selection_ordinal": 25,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 26,
+      "seed": 2004357458,
+      "selection_ordinal": 26,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 27,
+      "seed": 2048343053,
+      "selection_ordinal": 27,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 28,
+      "seed": 2069954750,
+      "selection_ordinal": 28,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    },
+    {
+      "cohort_role": "prospective_authority_qualification",
+      "derivation_nonce": 0,
+      "difficulty": "hard",
+      "episode": 29,
+      "seed": 2095899797,
+      "selection_ordinal": 29,
+      "source_split": "blind_v8_auto8_authority",
+      "task": "VideoUnmask"
+    }
+  ],
+  "schema_version": "rosclaw_memory.videounmask_authority_metadata.v1",
+  "source_split": "blind_v8_auto8_authority"
+}

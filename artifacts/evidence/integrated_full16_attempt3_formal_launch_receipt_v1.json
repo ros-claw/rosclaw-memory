@@ -1,0 +1,83 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_formal_launch.v1",
+  "generated_at": "2026-08-30T22:03:02+08:00",
+  "status": "FORMAL_ATTEMPT3_HEALTHY_RUNNING",
+  "attempt": 3,
+  "service": {
+    "unit": "rosclaw-integrated-full16-attempt3.service",
+    "started_at": "2026-08-30T21:58:12+08:00",
+    "main_pid_at_receipt": 1948120,
+    "active_state": "active",
+    "sub_state": "running",
+    "restart_policy": "no",
+    "restart_count": 0,
+    "kill_mode": "control-group",
+    "timeout_stop_seconds": 120
+  },
+  "freshness_boundary": {
+    "attempt3_output_root_absent_before_launch": true,
+    "attempt3_log_root_absent_before_launch": true,
+    "attempt2_output_preserved": true,
+    "attempt2_artifacts_imported": 0,
+    "retry_replacement_backfill_or_resume": false
+  },
+  "runtime_model_preflight": {
+    "status": "PASS_MODEL_TREES_BEFORE_FORMAL_OUTPUT",
+    "completed_at": "2026-08-30T21:59:01.911952+08:00",
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0,
+    "verified_model_tree_count": 4,
+    "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt3/RUNTIME_MODEL_PREFLIGHT.json",
+    "sha256": "9f57873792e8272da0ad8c061c6bc1b9c3efaa986bf5eebd2a5356dbd3d779fc"
+  },
+  "first_formal_checkpoint": {
+    "status": "HEALTHY_RUNNING",
+    "consumed": 2,
+    "normal_terminal": 0,
+    "terminal_error": 0,
+    "integrated": 0,
+    "inflight": 2,
+    "consumed_branch_paths": [
+      "BinFill/seed-7/episode-00",
+      "BinFill/seed-42/episode-00"
+    ],
+    "simulator_client_process_count": 2,
+    "simulator_client_open_file_descriptors": {
+      "seed-7": 129,
+      "seed-42": 129
+    },
+    "fd_hard_stop": 768,
+    "terminal_errors_zero": true,
+    "live_integrity_status": "PASS_LIVE_INTEGRITY",
+    "resource_status": "PASS_RESOURCE_HEALTH",
+    "hard_failure_checks": []
+  },
+  "gpu_and_external_workload": {
+    "gpu_count": 4,
+    "gpu_model": "NVIDIA RTX A6000",
+    "isaac_sim_may_share_all_four_gpus": true,
+    "isaac_sim_stopped_or_reconfigured": false
+  },
+  "supervision": {
+    "manual_first_live_monitor_passed": true,
+    "timer_unit": "rosclaw-integrated-full16-attempt3-monitor.timer",
+    "cadence_hours": 4,
+    "next_scheduled_at": "2026-08-31T01:58:35+08:00",
+    "automatic_process_or_branch_mutation": false,
+    "per_branch_fd_guard_active": true,
+    "first_terminal_error_fail_fast_active": true
+  },
+  "bindings": {
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+      "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+    },
+    "monitor_freeze_v2": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_monitor_freeze_v2.json",
+      "sha256": "a2adf3b13381025f900b9b46050d1f43d57589dd73edbf8849d73e8bc32931ad"
+    }
+  },
+  "scientific_outcome_values_interpreted_or_aggregated": 0,
+  "scientific_metrics_computed": [],
+  "claim_boundary": "Same-host native formal launch receipt only. It establishes a fresh frozen attempt, exact runtime model identities, operational health, and outcome-blind supervision; it is not a benchmark score, external clean-room, or organizer result."
+}

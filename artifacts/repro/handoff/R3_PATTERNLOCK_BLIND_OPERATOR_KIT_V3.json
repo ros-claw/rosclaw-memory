@@ -1,0 +1,19 @@
+{
+  "schema_version": "rosclaw_memory.patternlock_r3_blind_operator_kit_receipt.v3",
+  "status": "PASS_PREPARED_NOT_SENT",
+  "generated_at": "2026-09-09T15:15:51.218053+08:00",
+  "kit_root": "artifacts/repro/handoff/r3_patternlock_blind_operator_kit_v3",
+  "kit_manifest_sha256": "19e4cf4ec3cc1ceea3af8c9930053e142c0f7756ca36940f39caaabd8dae258f",
+  "kit_archive": {
+    "path": "artifacts/repro/handoff/r3_patternlock_blind_operator_kit_v3.tar.gz",
+    "size_bytes": 14839,
+    "sha256": "7b35ba01f79dee0487481d7e15eebcc5860be46070795675662f5cefcf61f518"
+  },
+  "oci_archive": {
+    "path": "artifacts/repro/images/rosclaw-memory_0.1.0rc1_patternlock_gpu_r2_v7.tar",
+    "size_bytes": 27639148032,
+    "sha256": "200522c8abe029746cacea3108440eac6bc7b549428847a277ea66169d6081a0"
+  },
+  "external_execution": "PENDING",
+  "organizer_submission": "NOT_SENT"
+}

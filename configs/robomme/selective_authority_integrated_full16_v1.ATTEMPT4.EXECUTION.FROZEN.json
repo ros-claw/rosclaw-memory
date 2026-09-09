@@ -1,0 +1,187 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_execution_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "attempt": 4,
+  "frozen_at": "2026-08-31T15:56:00+08:00",
+  "status": "ATTEMPT4_EXECUTION_FROZEN_BEFORE_OUTCOMES",
+  "launch_authorized": true,
+  "expected_branches": 2400,
+  "integrated_outcomes_before_execution_freeze": 0,
+  "historical_result_inputs_supplied_to_runner": 0,
+  "retry_replacement_backfill_authorized": false,
+  "scientific_protocol_changed": false,
+  "authority_registry_changed": false,
+  "task_mapping_changed": false,
+  "model_or_checkpoint_changed": false,
+  "policy_seed_schedule_changed": false,
+  "provider_behavior_changed": false,
+  "formal_output_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/selective_authority_integrated_full16_v1_attempt4",
+  "formal_log_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/logs/selective_authority_integrated_full16_v1_attempt4",
+  "formal_output_root_existed_at_freeze": false,
+  "formal_log_root_existed_at_freeze": false,
+  "attempt3_output_preserved": true,
+  "attempt3_artifacts_imported_into_attempt4": 0,
+  "attempt3_resume_retry_replacement_or_backfill": false,
+  "attempt3_terminal_failure_classification": "TASK_BOUNDARY_MODEL_BOOT_NETWORK_DEPENDENCY",
+  "process_isolation": {
+    "strategy": "ONE_FRESH_SIMULATOR_CLIENT_PROCESS_PER_TASK_SEED_SHARD",
+    "shard_identity": "task_id + policy_seed",
+    "shard_size": 50,
+    "shards_per_seed": 16,
+    "total_shards": 48,
+    "episodes_per_shard": "0..49 exactly once",
+    "policy_servers_persist_across_shards": true,
+    "simulator_clients_exit_after_each_shard": true,
+    "fd_hard_stop": 768,
+    "fd_soft_limit_at_diagnosis": 1024,
+    "fd_guard_source": "/proc/self/fd",
+    "fd_guard_is_outcome_blind": true,
+    "terminal_error_fail_fast": true,
+    "cross_lane_first_failure_fail_fast": true,
+    "later_seed_launch_after_failure": false,
+    "partial_shard_resume": false,
+    "completed_shard_reentry": false
+  },
+  "offline_model_binding": {
+    "environment_variable": "ROBOMME_QWEN3_VL_BASE_MODEL",
+    "absolute_base_model_path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+    "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6",
+    "remote_identifier_passed_to_ptengine": false,
+    "outbound_network_required": false
+  },
+  "infrastructure_change_from_attempt3": {
+    "reason": "Remove the unintended ModelScope metadata dependency at every fresh task-shard process boundary.",
+    "changes": [
+      "MemER accepts an explicit local Qwen base-model path through ROBOMME_QWEN3_VL_BASE_MODEL.",
+      "The wrapper fails closed unless the explicit path is an existing absolute directory.",
+      "The launcher exports the frozen absolute base-model path before model-tree preflight and every task shard.",
+      "Two fresh model processes were qualified under Python socket denial, rejecting proxies, and zero AF_INET/AF_INET6 connect/sendto syscalls."
+    ],
+    "scientific_or_algorithmic_change": false,
+    "result_dependent_routing_or_threshold_change": false,
+    "model_weights_adapter_prompt_or_inference_config_change": false
+  },
+  "offline_boot_preflight": {
+    "status": "PASS_TWO_FRESH_NETWORK_DENIED_MEMER_BOOTS",
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0,
+    "fresh_processes": 2,
+    "network_syscall_violations": 0,
+    "first_process_duration_seconds": 14.249,
+    "task_transition_process_duration_seconds": 14.055
+  },
+  "parent_execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+    "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+  },
+  "bindings": {
+    "attempt3_terminal_failure_evidence": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_modelscope_network_terminal_failure_v1.json",
+      "sha256": "3a12be373406677374e288cdbccac0658e1107db58521b1965745b11c34afa12"
+    },
+    "offline_boot_qualification_evidence": {
+      "path": "artifacts/evidence/integrated_full16_attempt4_offline_boot_qualification_v2.json",
+      "sha256": "2690fba2b10955c57e85640a503ad4563c4bf0cb1c82d4e7eabd85acfb739c61"
+    },
+    "offline_boot_qualification_receipt": {
+      "path": "artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/OFFLINE_BOOT_QUALIFICATION.json",
+      "sha256": "6090b614a282dba281a1e390ea86281184cdb04b3153b238e77a26e03b6a611e"
+    },
+    "attempt4_shard_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_shard_v3.py",
+      "sha256": "9fd13e86dc201190e1befc11c49a0ab80b8b572a20597b9dee122b1dce56efbc"
+    },
+    "attempt4_lane_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_lane_attempt4.py",
+      "sha256": "61cc8c12ea20b46a116738ff5875c5ee3405c5723633b1a300025f545086a1f8"
+    },
+    "attempt4_launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16_attempt4.sh",
+      "sha256": "6bbf00f531c07ee0bc27e7941465d16c1f5931d40408303552496a2ac825e2ee"
+    },
+    "attempt4_auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16_attempt4.py",
+      "sha256": "5d20a53b79bc8b9a00065f5e7f341b39db48a5467171fedbd94e74fba6ddb765"
+    },
+    "memer_api": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer_local.py",
+      "sha256": "370326e71373ee35ddea9eb70274bcb042bdd0debd554d9808a4fc7bfced3cbe"
+    },
+    "attempt3_memer_api_restored": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer.py",
+      "sha256": "679804a9d5feb13cfed56e3239c341f7881b61305086e958f2a3669d39279376"
+    },
+    "offline_boot_qualification_script": {
+      "path": "scripts/qualify_integrated_full16_attempt4_offline_boot.py",
+      "sha256": "25dcc7623e9fdb8b0d0b657e2614527478d8b7931999551a9a6cda9fdca540b4"
+    },
+    "offline_model_binding_tests": {
+      "path": "tests/authority/test_integrated_attempt4_offline_model_binding.py",
+      "sha256": "05a61bc5449f2bc12222f0062f98285494283cc50779944e28b227e7295c8e30"
+    },
+    "attempt4_execution_freeze_tests": {
+      "path": "tests/authority/test_integrated_attempt4_execution_freeze.py",
+      "sha256": "8581bb966faad2c6b47af6297e93891caf8c3591a2cf0da51c222faebc8b2af9"
+    }
+  },
+  "model_trees": {
+    "framesamp_policy_checkpoint": {
+      "file_count": 18,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/perceptual-framesamp-modul/79999",
+      "total_bytes": 11877152238,
+      "tree_sha256": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede"
+    },
+    "memer_adapter": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+      "total_bytes": 1307158867,
+      "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+    },
+    "qwen_base": {
+      "file_count": 29,
+      "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+      "total_bytes": 8887294194,
+      "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+    },
+    "symbolic_policy_checkpoint": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+      "total_bytes": 11549674596,
+      "tree_sha256": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+    }
+  },
+  "models": {
+    "action_chunk_horizon": 16,
+    "base_maximum_steps": 1300,
+    "dataset": "test",
+    "framesamp": "perceptual-framesamp-modul/79999",
+    "memer": "symbolic-grounded-subgoal/79999 + MemER checkpoint-1300",
+    "patternlock": "symbolic-grounded-subgoal/79999 + frozen V1R1 structured trajectory",
+    "patternlock_maximum_steps": 700
+  },
+  "ports": {
+    "7": {"framesamp": 8707, "symbolic": 8807},
+    "42": {"framesamp": 8742, "symbolic": 8842},
+    "123": {"framesamp": 8723, "symbolic": 8823}
+  },
+  "gpu_allocation": {
+    "seed_7_policy_gpu": 0,
+    "seed_7_client_gpu": 1,
+    "seed_42_policy_gpu": 2,
+    "seed_42_client_gpu": 3,
+    "seed_123_policy_gpu": 0,
+    "seed_123_client_gpu": 1,
+    "xla_python_client_mem_fraction": 0.3,
+    "isaac_sim_may_share_all_four_gpus": true,
+    "isaac_sim_stop_or_reconfiguration_authorized": false
+  },
+  "prelaunch_verification_required": {
+    "all_authority_tests_pass": true,
+    "python_sources_compile": true,
+    "launcher_bash_syntax_valid": true,
+    "all_bindings_match": true,
+    "model_tree_runtime_preflight_before_output": true,
+    "formal_output_and_log_roots_absent": true
+  },
+  "claim_boundary": "Same-host native Integrated Full16 attempt-4 execution freeze. It fixes only the diagnosed task-boundary local-model resolution defect, preserves the frozen scientific protocol, weights, adapter, routing, schedule, and process isolation, and does not claim external clean-room or organizer validation."
+}

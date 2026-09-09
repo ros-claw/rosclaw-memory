@@ -1,0 +1,48 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_monitor_freeze.v1",
+  "frozen_at": "2026-08-30T21:57:00+08:00",
+  "status": "FROZEN_PRELAUNCH_OUTCOME_BLIND_MONITOR",
+  "attempt": 3,
+  "execution_freeze_sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143",
+  "thresholds": {
+    "expected_branches": 2400,
+    "fd_hard_stop": 768,
+    "terminal_errors_allowed": 0,
+    "service_restarts_allowed": 0,
+    "monitor_cadence_hours": 4
+  },
+  "bindings": {
+    "monitor_source": {
+      "path": "scripts/monitor_integrated_full16_attempt3.py",
+      "sha256": "0881227d3e6693932e03a7e48415246c49188fe25f06b1a4af96ee15605512c3"
+    },
+    "monitor_tests": {
+      "path": "tests/authority/test_integrated_attempt3_monitor.py",
+      "sha256": "09de5948fe3a1cd23cebd20b9815e5f05250f36b819ac065daa528bfae1569f9"
+    },
+    "prelaunch_status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_STATUS.json",
+      "sha256": "a1e7c8a5abd90b2b918b691d1ef2e1050e15862c19225669f7049d51650087c2"
+    },
+    "prelaunch_integrity": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_LIVE_INTEGRITY.json",
+      "sha256": "4cde39174ec99de8faf2bf68fddf5464cba22e431117a2e64941f83b2cfccd67"
+    }
+  },
+  "prelaunch_verification": {
+    "status": "PRELAUNCH_READY",
+    "consumed": 0,
+    "normal_terminal": 0,
+    "terminal_error": 0,
+    "integrated": 0,
+    "integrity_status": "PASS_LIVE_INTEGRITY",
+    "resource_status": "PASS_RESOURCE_HEALTH",
+    "hard_failure_checks": [],
+    "monitor_tests_passed": 4,
+    "monitor_tests_failed": 0
+  },
+  "scientific_outcome_values_interpreted_or_aggregated": 0,
+  "scientific_metrics_computed": [],
+  "automatic_process_stop_start_retry_replace_backfill_or_cleanup": false,
+  "claim_boundary": "Operational monitoring only. The monitor may validate opaque content hashes and technical fields but may not access named scientific success or outcome fields, compute scores, or mutate experiment processes or branches."
+}

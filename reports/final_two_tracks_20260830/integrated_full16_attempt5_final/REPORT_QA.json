@@ -1,0 +1,43 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_report_qa.v1",
+  "recorded_at_host_time": "2026-09-09T13:58:00+08:00",
+  "status": "BLOCKED_PORTABLE_HTML_RENDERER_HORIZONTAL_OVERFLOW",
+  "canonical_artifact": {
+    "path": "reports/final_two_tracks_20260830/integrated_full16_attempt5_final/artifact.json",
+    "sha256": "f74052b756bd3053666153692e06990a01abe33b47ebad1240af913d8aa15f10",
+    "schema_validation": "PASS"
+  },
+  "scientific_analysis": {
+    "path": "reports/final_two_tracks_20260830/integrated_full16_attempt5_final/INTEGRATED_FULL16_ATTEMPT5_FINAL_ANALYSIS.json",
+    "sha256": "b8b49cb3d894b17f52663d57ebc50fc6dbaec163bf217e998d3b0cd4bad0c37a",
+    "status": "PASS_ATTEMPT5_FINAL_ANALYSIS"
+  },
+  "data_validation": {
+    "path": "reports/final_two_tracks_20260830/integrated_full16_attempt5_final/DATA_VALIDATION.json",
+    "sha256": "f125fc6509cc7f1dd20b8a13d09ca0cb62bb1a958e7fa4c38ccb68e1560eb9ba",
+    "status": "PASS_REPORT_DATA_VALIDATION"
+  },
+  "renderer": {
+    "package": "data-analytics/0.2.10-13ceeea1f599",
+    "delivery_command": "skills/build-report/scripts/deliver_portable_artifact.mjs",
+    "package_stage": "PASS",
+    "browser_verification": "FAIL_HORIZONTAL_OVERFLOW_AT_1440PX",
+    "latest_failure_screenshot": "reports/final_two_tracks_20260830/integrated_full16_attempt5_final/report.html.tmp-1148523-a3c1a8df-f867-434f-8255-738b7d693900.verification-failure.png"
+  },
+  "control_check": {
+    "artifact": "reports/r2_gpu_rehearsal_v1_20260825/artifact.json",
+    "prior_html_exists": "reports/r2_gpu_rehearsal_v1_20260825/ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html",
+    "current_renderer_result": "FAIL_HORIZONTAL_OVERFLOW_AT_1440PX",
+    "failure_screenshot": "/tmp/rosclaw_r2_renderer_control.html.tmp-1149693-3719b366-7b8e-4c96-a2d8-bff2782109d6.verification-failure.png",
+    "interpretation": "The same current-renderer failure on a previously delivered canonical artifact makes a renderer/browser regression more likely than an Attempt-5 data or report-schema defect."
+  },
+  "mitigations_attempted": [
+    "Flattened interval arrays into scalar snapshot columns.",
+    "Corrected horizontal-bar encoding to the canonical category-x/value-y contract.",
+    "Removed long provider identifiers from visible task fields.",
+    "Removed the 16-task chart and all visible native tables while retaining their reviewed snapshot datasets."
+  ],
+  "scientific_impact": "NONE. Experiment receipts, independent audit, frozen endpoint calculations, comparison estimates, and claim boundaries are unchanged.",
+  "report_html_claimed": false,
+  "next_action": "Re-run the unchanged canonical artifact with a corrected portable renderer/browser verifier; do not bypass the browser QA gate."
+}

@@ -1,0 +1,8 @@
+{
+  "decision": "DO_NOT_QUALIFY_SECOND_AUTHORITY_SPECIALIST",
+  "protocol_id": "videounmask_auto8_authority_qualification_v1",
+  "registry_v2_authorized": false,
+  "result_path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/QUALIFICATION_RESULT.json",
+  "result_sha256": "9f940188fae845c1673e31b423351a0f289250cd16aa3c94bdedcfd340ac4aed",
+  "schema_version": "rosclaw_memory.result_seal.v1"
+}

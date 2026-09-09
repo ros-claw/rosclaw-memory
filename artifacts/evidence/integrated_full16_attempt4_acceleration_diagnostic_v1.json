@@ -1,0 +1,148 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_acceleration_diagnostic.v1",
+  "generated_at": "2026-09-01T11:03:15+08:00",
+  "status": "DECISION_READY_NO_EXPERIMENT_MUTATION",
+  "question": "Can the valid Integrated Full16 execution be completed materially faster without corrupting the frozen evidence boundary?",
+  "current_attempt": {
+    "attempt": 4,
+    "service_active": true,
+    "main_pid": 2786691,
+    "restart_count": 0,
+    "expected_branches": 2400,
+    "consumed": 182,
+    "normal_terminal": 180,
+    "integrated": 180,
+    "terminal_errors": 0,
+    "inflight": 2,
+    "normal_terminal_fraction": 0.075,
+    "scientific_outcome_values_read": 0
+  },
+  "observed_throughput": {
+    "first_to_last_terminal_rate_per_hour": 9.452,
+    "last_18_hours_rate_per_hour": 9.61,
+    "last_12_hours_rate_per_hour": 10.33,
+    "last_6_hours_rate_per_hour": 11.5,
+    "last_3_hours_rate_per_hour": 13.0,
+    "modeling_low_rate_per_hour_for_two_lanes": 9.45,
+    "modeling_high_rate_per_hour_for_two_lanes": 11.5,
+    "caveat": "Task runtimes vary strongly; recent ButtonUnmask throughput is faster than BinFill and may not generalize to the remaining 14 tasks."
+  },
+  "completed_duration_profile_seconds": {
+    "BinFill_seed7": {
+      "count": 50,
+      "median": 832.4,
+      "mean": 914.3,
+      "p95": 1812.5,
+      "maximum": 2136.1
+    },
+    "BinFill_seed42": {
+      "count": 50,
+      "median": 763.8,
+      "mean": 867.4,
+      "p95": 1719.2,
+      "maximum": 1898.4
+    },
+    "ButtonUnmask_seed7_snapshot": {
+      "count": 32,
+      "median": 370.2,
+      "mean": 701.5,
+      "p95": 2067.8,
+      "maximum": 2180.1
+    },
+    "ButtonUnmask_seed42_snapshot": {
+      "count": 47,
+      "median": 328.8,
+      "mean": 514.3,
+      "p95": 1893.3,
+      "maximum": 2061.8
+    }
+  },
+  "host_capacity_snapshot": {
+    "logical_cpus": 32,
+    "cpu_idle_percent_range_over_5_seconds": [61, 64],
+    "io_wait_percent": 0,
+    "available_memory_gib": 53,
+    "swap_in_or_out_observed": false,
+    "isaac_sim_cpu_percent": 494,
+    "formal_client_cpu_percent_each": [100, 101],
+    "gpu_snapshot": [
+      {
+        "gpu": 0,
+        "used_mib": 30256,
+        "free_mib": 18286,
+        "utilization_percent_snapshot": 18,
+        "current_formal_role": "seed7 policy-server pair",
+        "isaac_sim_mib": 6561
+      },
+      {
+        "gpu": 1,
+        "used_mib": 16427,
+        "free_mib": 32115,
+        "utilization_percent_snapshot": 70,
+        "current_formal_role": "seed7 simulator client",
+        "isaac_sim_mib": 6252
+      },
+      {
+        "gpu": 2,
+        "used_mib": 29419,
+        "free_mib": 19114,
+        "utilization_percent_snapshot": 17,
+        "current_formal_role": "seed42 policy-server pair",
+        "isaac_sim_mib": 5995
+      },
+      {
+        "gpu": 3,
+        "used_mib": 16731,
+        "free_mib": 31811,
+        "utilization_percent_snapshot": 53,
+        "current_formal_role": "seed42 simulator client",
+        "isaac_sim_mib": 5845
+      }
+    ],
+    "per_seed_policy_server_pair_mib": 23334,
+    "simulator_client_mib_range": [10118, 10830],
+    "interpretation": "CPU, RAM, storage, and aggregate GPU capacity are not saturated. A third lane appears memory-feasible only if its two policy servers are split across client GPUs and its simulator client is co-located with an existing policy-server GPU; this remains an unqualified projection, not a passed capacity gate."
+  },
+  "scenario_model": {
+    "definitions": {
+      "current_attempt_projection": "Finish seeds 7 and 42 concurrently to 1600 terminal branches, then run seed 123 alone for 800 branches, exactly as frozen.",
+      "fresh_three_lane_projection": "Discard the incomplete Attempt-4 as non-scored, qualify a new fixed three-lane resource map, and regenerate all 2400 branches from empty Attempt-5 output."
+    },
+    "current_attempt": {
+      "projected_remaining_hours_low": 262.61,
+      "projected_remaining_hours_high": 319.58,
+      "projected_remaining_days_range": [10.94, 13.32],
+      "scientific_validity": "PRESERVED",
+      "execution_risk": "LOWEST_OBSERVED"
+    },
+    "fresh_attempt5_three_lanes": {
+      "projected_total_hours_low": 139.13,
+      "projected_total_hours_high": 169.31,
+      "projected_total_days_range": [5.8, 7.05],
+      "projected_time_saved_days_range": [5.14, 6.27],
+      "scientific_validity": "PRESERVED_ONLY_IF_FRESH_FROM_ZERO_AFTER_PROSPECTIVE_CAPACITY_QUALIFICATION_AND_FREEZE",
+      "execution_risk": "HIGHER_UNTIL_THREE_LANE_STRESS_GATE_PASSES"
+    },
+    "modify_attempt4_mid_run": {
+      "projected_speedup": "Potentially material",
+      "scientific_validity": "REJECTED",
+      "reason": "It changes the frozen concurrency/order and formal-service completion path after branches already exist, and would require attempt mixing or a launcher amendment."
+    },
+    "pause_isaac_sim_only": {
+      "projected_speedup": "UNQUANTIFIED_AND_LIKELY_NOT_MATERIAL",
+      "reason": "The host retains substantial CPU, memory, and intermittent GPU headroom; no controlled co-tenancy comparison exists."
+    }
+  },
+  "decision": {
+    "recommended_default": "CONTINUE_ATTEMPT4",
+    "recommended_if_deadline_is_more_important_than_lowest_execution_risk": "STOP_ATTEMPT4_FAIL_CLOSED_AND_BUILD_FRESH_ATTEMPT5_THREE_LANE",
+    "human_authority_required_before_stop": true,
+    "reason": "Stopping a healthy, already-consumed formal attempt is a material and irreversible execution decision. The expected five-to-six-day saving is large enough to offer, but not large enough to infer authorization to discard the current run."
+  },
+  "no_action_taken": {
+    "attempt4_stopped_or_restarted": false,
+    "isaac_sim_stopped_or_reconfigured": false,
+    "third_formal_lane_launched": false,
+    "scientific_outcomes_opened": false
+  }
+}

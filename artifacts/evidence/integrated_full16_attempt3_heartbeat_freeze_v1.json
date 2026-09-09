@@ -1,0 +1,32 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_heartbeat_freeze.v1",
+  "frozen_at": "2026-08-30T22:07:25+08:00",
+  "status": "FROZEN_ATTEMPT3_OUTCOME_BLIND_HEARTBEAT",
+  "attempt": 3,
+  "bindings": {
+    "recorder": {
+      "path": "scripts/record_integrated_full16_attempt3_heartbeat.py",
+      "sha256": "063ef4154bfcc04e881a3e2640f97e64f5cd422ec02b1a056fb83b74015ec1ea"
+    },
+    "tests": {
+      "path": "tests/authority/test_integrated_attempt3_heartbeat.py",
+      "sha256": "1c8d93abf2c31d000c7ed3df86c051df6ddcb7e2aa79860eaf855a610e200643"
+    },
+    "monitor_freeze_v2": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_monitor_freeze_v2.json",
+      "sha256": "a2adf3b13381025f900b9b46050d1f43d57589dd73edbf8849d73e8bc32931ad"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+      "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+    }
+  },
+  "tests_passed": 5,
+  "tests_failed": 0,
+  "reads_experiment_receipts": false,
+  "scientific_outcome_values_read": 0,
+  "scientific_metrics_computed": [],
+  "automatic_process_or_experiment_mutation": false,
+  "records_failure_snapshots_without_mutating_execution": true,
+  "claim_boundary": "Append-only hash chain over the frozen attempt-3 monitor status only. The recorder does not enumerate or open experiment receipts and cannot start, stop, retry, replace, backfill, clean, or score a branch."
+}

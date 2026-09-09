@@ -1,0 +1,25 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_progress_sentinel_freeze.v1",
+  "frozen_at": "2026-08-31T16:03:10+08:00",
+  "status": "FROZEN_ATTEMPT4_OUTCOME_BLIND_PROGRESS_SENTINEL",
+  "attempt": 4,
+  "stall_write_seconds": 900.0,
+  "long_terminal_gap_seconds": 3600.0,
+  "reads_scientific_outcome_values": false,
+  "automatic_process_or_experiment_mutation": false,
+  "bindings": {
+    "sentinel": {
+      "path": "scripts/monitor_integrated_full16_attempt4_progress.py",
+      "sha256": "f6cfff2197dd86a25c533419c92af9837d8275b975798df8eac34c9da9325ae3"
+    },
+    "live_monitor": {
+      "path": "scripts/monitor_integrated_full16_attempt4.py",
+      "sha256": "83fa41975bffe485cd199629958e67273d38782d2b3f5fce355a3ebf29ebc42c"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT4.EXECUTION.FROZEN.json",
+      "sha256": "2d0769e30e967036c1de47c7047cda4fafbb89c99135e85ca97a82834a242761"
+    }
+  },
+  "claim_boundary": "The sentinel may inspect branch marker filenames, mtimes, process state, file descriptors, resource health, and integrity hashes. It may not open or aggregate scientific success values and may not mutate the experiment."
+}

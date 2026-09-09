@@ -1,0 +1,32 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_lane_counter_disclosure_freeze.v1",
+  "status": "FROZEN_DISCLOSURE_AND_QA_BEFORE_ANY_LANE_RESULT",
+  "frozen_at": "2026-08-30T03:38:00+08:00",
+  "matrix_snapshot": {
+    "consumed_branches": 15,
+    "terminal_branches": 13,
+    "terminal_errors": 0,
+    "integrated_receipts": 13,
+    "lane_result_files": 0,
+    "scientific_outcome_values_read_interpreted_or_aggregated": 0
+  },
+  "content_bindings": {
+    "artifacts/evidence/integrated_full16_lane_result_counter_schema_note_v1.json": "75775bd781343f124693cfbb41b4a970a46eba829f81ccd582bec9cb12f4a072",
+    "paper/INTEGRATED_FULL16_FINAL_UPDATE_ADDENDUM_LANE_COUNTER_V1.md": "546899a3225556654180b0d9f4d0c07d114dc7da857e822e78f1bb9a6d437dc5",
+    "tests/authority/test_integrated_lane_counter_disclosure.py": "c9ddac2224fbe4a17af0da5e13a6a8866c587660497fd6b2c762fde49377f4be"
+  },
+  "verification": {
+    "authority_tests_passed": 54,
+    "authority_tests_failed": 0,
+    "dedicated_disclosure_tests_passed": 2,
+    "static_runner_defect_reproduced": true,
+    "final_consumers_ignore_lane_result_route_counters": true
+  },
+  "mutation_boundary": {
+    "frozen_execution_source_changed": false,
+    "running_process_stopped_restarted_or_signaled": false,
+    "branch_retried_replaced_or_backfilled": false,
+    "protocol_endpoint_or_threshold_changed": false
+  },
+  "claim_boundary": "This freeze binds an outcome-blind disclosure, manuscript update addendum, and static QA test for a non-scientific end-of-lane summary defect. Canonical route and scientific claims remain receipt-derived."
+}

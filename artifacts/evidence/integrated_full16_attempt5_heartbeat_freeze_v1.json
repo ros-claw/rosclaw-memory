@@ -1,0 +1,24 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_heartbeat_freeze.v1",
+  "generated_at": "2026-09-05T13:20:33+08:00",
+  "status": "FROZEN_ATTEMPT5_OUTCOME_BLIND_HEARTBEAT",
+  "attempt": 5,
+  "reads_experiment_receipts": false,
+  "scientific_outcome_values_read": 0,
+  "automatic_process_or_experiment_mutation": false,
+  "bindings": {
+    "recorder": {
+      "path": "scripts/record_integrated_full16_attempt5_heartbeat.py",
+      "sha256": "19777798a6a10404242b25663d56ff1b4b701888e1052de0575a38332279a20e"
+    },
+    "monitor": {
+      "path": "scripts/monitor_integrated_full16_attempt5.py",
+      "sha256": "8ebd53e6ab32c683d851eb1e97e4ab631fe3f5d40e46f7142821e3083285d360"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT5.EXECUTION.FROZEN.json",
+      "sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06"
+    }
+  },
+  "claim_boundary": "Hash-chained Attempt-5 operational heartbeat only. It binds outcome-blind monitor state and cannot create a scientific or external-validity claim."
+}

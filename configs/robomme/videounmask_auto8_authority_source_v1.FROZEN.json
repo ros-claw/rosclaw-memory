@@ -1,0 +1,47 @@
+{
+  "schema_version": "rosclaw_memory.videounmask_authority_source_freeze.v1",
+  "protocol_id": "videounmask_auto8_authority_source_v1",
+  "frozen_at": "2026-08-27T00:43:00+08:00",
+  "status": "FROZEN_BEFORE_SOURCE_PIXELS",
+  "contract_sha256": "fba13629243e7155ca6f6a8b41ac06f8e08c0ed290360bfd6c8e944e454c72ea",
+  "source_resets_before_freeze": 0,
+  "source_pixels_before_freeze": 0,
+  "policy_models_actions_or_outcomes_before_freeze": 0,
+  "qualification_outcomes_before_freeze": 0,
+  "retry_or_replacement_authorized": false,
+  "bindings": {
+    "capture_runner": {
+      "path": "scripts/capture_videounmask_auto8_authority_source.py",
+      "sha256": "77ddac470abb33a9f7ebba2c1943f727c78db478994ba4170bcca733317a4c4e"
+    },
+    "cohort_receipt": {
+      "path": "artifacts/experiments/videounmask_auto8_authority_v1/COHORT.json",
+      "sha256": "821c0f8a4a2ede4044f03fb305c74c833f90530f74a2cc320ac975247ffa05c3"
+    },
+    "metadata": {
+      "path": "artifacts/experiments/videounmask_auto8_authority_v1/metadata/record_dataset_VideoUnmask_metadata.json",
+      "sha256": "d9cb9fc4750508c1010a5a885f827dcf8e7c51232e1e8c11baf71dd824611270"
+    },
+    "bound_source_runtime": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory_research/content/robomme_blind_source_runtime_bound_v1.py",
+      "sha256": "7e5f1904fa7a6857d9a0e46923ef69237f672358581f0839e0e2ed272933479f"
+    },
+    "canonical_array_digest": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw/src/rosclaw/memory/policy/branch_replay.py",
+      "sha256": "f4088f805f7c25f52ab03bc226b8f51a0789719d936a17e078bca133752d8658"
+    },
+    "env_runner": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/env_runner.py",
+      "sha256": "57ab5cf4e42bdff12c6bd9bff93927f3e097b190e07dfe9622c1969104a4bd18"
+    },
+    "episode_config_resolver": {
+      "path": "/code/rosclaw/rosclaw_memory/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py",
+      "sha256": "f89f05545ad06abdfb154b0ff25491be9bc89cf85eb14a0fa014444bb037e031"
+    },
+    "videounmask_environment": {
+      "path": "/code/rosclaw/rosclaw_memory/robomme_benchmark/src/robomme/robomme_env/VideoUnmask.py",
+      "sha256": "ffee21ff6946a96a22fdc2123b3d8d672a40f10010a6ef1c2b16c18156feeb75"
+    }
+  },
+  "claim_boundary": "The exact metadata and source-only capture implementation are frozen before the first reset of this cohort. No policy outcome exists at this freeze."
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_terminal_failure.v1",
+  "generated_at": "2026-08-30T21:37:16+08:00",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "attempt": 2,
+  "status": "ATTEMPT_TERMINATED_FAIL_CLOSED",
+  "severity": "CRITICAL",
+  "root_cause_confidence": "HIGH",
+  "claim_boundary": "Outcome-blind infrastructure failure evidence only. No scientific success or outcome field was read, aggregated, compared, or reported while preparing this receipt.",
+  "scientific_result_authorized": false,
+  "scientific_reason": "The frozen intention-to-treat matrix contains terminal technical errors and two interrupted consumed branches; no subset, retry, replacement, backfill, or mixed-attempt analysis is valid.",
+  "attempt_boundary_from_receipt_paths": {
+    "expected_branches": 2400,
+    "consumed_receipts": 564,
+    "normal_terminal_receipts": 183,
+    "terminal_error_receipts": 379,
+    "terminal_union": 562,
+    "integrated_receipts": 562,
+    "provider_receipts": 183,
+    "inflight_consumed_without_terminal": 2,
+    "duplicate_normal_and_error_terminal": 0,
+    "terminal_without_consumed": 0,
+    "zero_length_files": 0,
+    "per_seed": {
+      "7": {
+        "consumed": 85,
+        "normal_terminal": 84,
+        "terminal_error": 0,
+        "integrated": 84,
+        "inflight": 1
+      },
+      "42": {
+        "consumed": 479,
+        "normal_terminal": 99,
+        "terminal_error": 379,
+        "integrated": 478,
+        "inflight": 1
+      },
+      "123": {
+        "consumed": 0,
+        "normal_terminal": 0,
+        "terminal_error": 0,
+        "integrated": 0,
+        "inflight": 0
+      }
+    },
+    "inflight_branch_paths": [
+      "ButtonUnmask/seed-7/episode-34",
+      "StopCube/seed-42/episode-28"
+    ],
+    "terminal_errors_by_task_seed": {
+      "ButtonUnmask:seed-42": 1,
+      "ButtonUnmaskSwap:seed-42": 50,
+      "InsertPeg:seed-42": 50,
+      "MoveCube:seed-42": 50,
+      "PatternLock:seed-42": 50,
+      "PickHighlight:seed-42": 50,
+      "PickXtimes:seed-42": 50,
+      "RouteStick:seed-42": 50,
+      "StopCube:seed-42": 28
+    }
+  },
+  "timeline": {
+    "last_passing_heartbeat": {
+      "recorded_at": "2026-08-30T21:24:42.347151+08:00",
+      "sequence": 165,
+      "entry_sha256": "5ef841bc7dbbd27488f9c65db244a7c2c5b3dad74e513209b5d1a48232eaffb0",
+      "consumed": 183,
+      "normal_terminal": 181,
+      "terminal_error": 0,
+      "integrated": 181
+    },
+    "first_terminal_error": {
+      "file_mtime": "2026-08-30T21:29:07.936678650+08:00",
+      "branch_id": "ButtonUnmask:49:42",
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1/branches/ButtonUnmask/seed-42/episode-49/TERMINAL_ERROR.json",
+      "error_type": "RuntimeError",
+      "error_message": "Failed to load scene: GLTF: Could not open file for reading, /data/conda/robomme/lib/python3.11/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link3.glb"
+    },
+    "first_failed_monitor_gate": {
+      "observed_at": "2026-08-30T21:29:15+08:00",
+      "gate": "monitor_integrated_full16_resources.py",
+      "exit_code": 2,
+      "status": "RESOURCE_ALERT_REQUIRES_DIAGNOSIS",
+      "hard_failure_check": "terminal_errors_zero",
+      "snapshot_consumed": 196,
+      "snapshot_normal_terminal": 183,
+      "snapshot_terminal_error": 11,
+      "snapshot_integrated": 194
+    },
+    "last_terminal_error": {
+      "file_mtime": "2026-08-30T21:33:00.366356017+08:00",
+      "branch_id": "StopCube:27:42",
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1/branches/StopCube/seed-42/episode-27/TERMINAL_ERROR.json",
+      "error_type": "RuntimeError",
+      "error_message": "Failed to find a supported physical device \"cuda:0\""
+    },
+    "last_consumed_receipt": {
+      "file_mtime": "2026-08-30T21:33:00.375356009+08:00",
+      "branch_id": "StopCube:28:42",
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1/branches/StopCube/seed-42/episode-28/CONSUMED.json"
+    },
+    "service_terminal_state": {
+      "inactive_at": "2026-08-30T21:33:02+08:00",
+      "unit": "rosclaw-integrated-full16-v1.service",
+      "active_state": "failed",
+      "sub_state": "failed",
+      "main_pid": 0,
+      "result": "exit-code",
+      "exec_main_status": 2,
+      "restart_count": 0
+    }
+  },
+  "root_cause": {
+    "classification": "PER_ENVIRONMENT_VULKAN_NVIDIA_FD_LEAK_SOFT_LIMIT_EXHAUSTION",
+    "mechanism": "The long-lived simulator lane process retained Vulkan/NVIDIA device file descriptors across environment creations. The seed-42 lane approached its 1024 soft descriptor limit, first failed an otherwise present GLTF asset open, then emitted Vulkan device-initialization failures and finally repeated physical-device discovery failures. The frozen runner caught each exception and continued, causing a rapid cascade instead of terminating on the first technical error.",
+    "pre_containment_process_observations": {
+      "measurement_note": "Captured read-only from /proc before stopping the exact formal service. The process state is no longer independently queryable after containment.",
+      "seed_42_lane": {
+        "pid": 1202943,
+        "open_file_descriptors": 998,
+        "soft_limit": 1024,
+        "hard_limit": 1048576,
+        "threads": 252,
+        "nvidia_or_dri_descriptors": 882,
+        "dev_nvidiactl_descriptors": 425,
+        "render_node_descriptor_counts": {
+          "renderD128": 108,
+          "renderD129": 106,
+          "renderD130": 105,
+          "renderD131": 105
+        }
+      },
+      "seed_7_lane": {
+        "pid": 1202074,
+        "open_file_descriptors": 885,
+        "soft_limit": 1024,
+        "hard_limit": 1048576,
+        "threads": 231,
+        "nvidia_or_dri_descriptors": 773,
+        "dev_nvidiactl_descriptors": 352,
+        "render_node_descriptors_per_node": 87
+      }
+    },
+    "negative_evidence": {
+      "asset_current_path": "/data/conda/robomme/lib/python3.11/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link3.glb",
+      "asset_exists_after_failure": true,
+      "asset_size_bytes": 1105564,
+      "asset_mode": "0664",
+      "asset_mtime": "2026-06-28T05:25:42.190991898+08:00",
+      "asset_sha256": "f904d2d91255086a5706ca9c039cac62de4b7877b4a91b8ef387f461b9fa915b",
+      "kernel_nvidia_xid_or_uncorrectable_ecc_count_in_boot": 0,
+      "policy_ports_reachable_during_diagnosis": [8707, 8807, 8742, 8842],
+      "gpu_oom_observed": false,
+      "policy_server_loss_observed": false,
+      "asset_deletion_or_mutation_observed": false,
+      "isaac_sim_changed_or_stopped": false
+    },
+    "alternative_explanations_rejected": [
+      "missing or modified GLTF asset",
+      "policy server termination",
+      "GPU out-of-memory",
+      "NVIDIA Xid or ECC hardware failure",
+      "user-authorized Isaac Sim termination"
+    ]
+  },
+  "containment": {
+    "action": "Stopped only rosclaw-integrated-full16-v1.service after the attempt was already irrecoverably invalid and terminal errors were rapidly consuming the frozen schedule.",
+    "automatic_retry_restart_replace_or_backfill": false,
+    "attempt_resume_authorized": false,
+    "old_output_tree_mutation_authorized": false,
+    "isaac_sim_was_not_stopped_or_reconfigured": true,
+    "reason": "Prevent further invalid terminal-error receipts, protect the not-yet-started seed-123 lane, and preserve the exact failed attempt boundary. Seed-7 was also approaching the same descriptor limit."
+  },
+  "monitoring_chain": {
+    "heartbeat_entries": 165,
+    "heartbeat_ledger_sha256": "d9115b2f1de4ea9a3ca7702d15627d57aac810320f08b9f0422b90cbd1cb67d7",
+    "heartbeat_tip_sha256": "5ef841bc7dbbd27488f9c65db244a7c2c5b3dad74e513209b5d1a48232eaffb0",
+    "heartbeat_after_first_terminal_error": false,
+    "reason_no_failure_heartbeat_appended": "The stable gate chain stopped when the resource gate returned exit code 2; route reconciliation and ledger append were correctly not run.",
+    "lag_disclosure": "The last monitor and resource snapshots contain 10 and 11 terminal errors respectively, whereas the immutable filesystem boundary contains 379. The difference is expected because the seed-42 cascade continued until exact-service containment; final counts therefore come from receipt paths, not the lagging monitor snapshot."
+  },
+  "required_remediation_before_any_new_formal_attempt": [
+    "Preserve attempt 2 output and logs unchanged.",
+    "Use a separately versioned runner, launcher, execution freeze, output root, log root, and service name.",
+    "Fail fast on the first terminal technical error and prevent later lanes from starting.",
+    "Recycle simulator client processes at deterministic predeclared shard boundaries so Vulkan/NVIDIA descriptors cannot accumulate across the full lane.",
+    "Add an outcome-blind file-descriptor guard with a frozen hard threshold below the process soft limit.",
+    "Pass a non-formal stress preflight that covers more than 100 environment creations or otherwise demonstrates bounded descriptor use across process recycling.",
+    "Do not inspect scientific outcomes, retune routing, alter models, retry failed branches, backfill missing branches, or mix attempt 2 artifacts into the new attempt."
+  ],
+  "bindings": {
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json",
+      "sha256": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999"
+    },
+    "lane_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_lane.py",
+      "sha256": "33817bde7bab01c6a15328d551bf7e832febbb4cf3778f54c110771b0f0fc15f"
+    },
+    "launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16.sh",
+      "sha256": "2fd7adadb4d3d85b06b5842800cbdc5be27e4285fd85b7864651c556205c4f96"
+    },
+    "seed_42_client_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1/client-seed-42.log",
+      "sha256": "920e6ce888645af52e629c04e48792c2fcb5322a6e752edc80f9d51b546b1365"
+    },
+    "seed_7_client_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1/client-seed-7.log",
+      "sha256": "8be84183b2567f97c7e577686d51689e174e2b546b9a63ea96348d9de512536a"
+    },
+    "first_error_receipt": {
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1/branches/ButtonUnmask/seed-42/episode-49/TERMINAL_ERROR.json",
+      "sha256": "9fc39eab9cf25edca1ec93242b131a3ee93d49b8e740c0c938ca24fd3db59b23"
+    },
+    "last_error_receipt": {
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1/branches/StopCube/seed-42/episode-27/TERMINAL_ERROR.json",
+      "sha256": "00ddd269f2e4204fe444a075f1fe8adfd4e3ddc782d5c236fbadccc029894b50"
+    },
+    "last_valid_monitor_report": {
+      "path": "reports/final_two_tracks_20260830/INTEGRATED_FULL16_LIVE_EXECUTION_REPORT.md",
+      "sha256_before_failure_update": "5acba021a85b2d82b1516eb6ad4ed7cc3ead6375fba20181d420c00906b7795f"
+    }
+  }
+}

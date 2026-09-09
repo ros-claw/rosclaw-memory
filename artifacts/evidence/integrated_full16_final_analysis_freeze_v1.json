@@ -1,0 +1,82 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_final_analysis_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "status": "FROZEN_FINAL_ANALYSIS_BEFORE_COMPLETE_MATRIX",
+  "frozen_at": "2026-08-30T02:57:08+08:00",
+  "matrix_boundary_at_freeze": {
+    "consumed_branches": 10,
+    "terminal_branches": 8,
+    "terminal_errors": 0,
+    "integrated_receipts": 8,
+    "expected_branches": 2400
+  },
+  "scientific_outcomes_aggregated_at_freeze": 0,
+  "content_bindings": {
+    "scripts/analyze_integrated_full16_final_v1.py": "1c9f869ba9a184201f47a4295f8b9e6c4959d14ef9211028f5d8b638c4fa5c8d",
+    "tests/authority/test_integrated_final_analysis.py": "2b5b11e8cbe2f82e1ad15770c0f9c756319f8c7989aaeaea4a520a55f6c96a7f",
+    "release/evidence-v1/PRECOMMIT_FULL16_V1_BASELINES.json": "0eca0337c3e0b268841c9aa95dd1d4641223dd498e6670d4dc750b23630a2d0e",
+    "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+    "scripts/audit_selective_authority_integrated_full16_schema_amended_v2.py": "76577b832edd73c2d53435f8a5f3ae43997fbcc228becbdb58841b1368841b04",
+    "artifacts/evidence/integrated_full16_frozen_auditor_schema_amendment_v2.json": "a631e7d6ff8235eb44d721e75f9dd0c2f6dbbb68ad9fe17dd3e1c9971846aa42",
+    "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999",
+    "configs/robomme/selective_authority_integrated_full16_v1.json": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254"
+  },
+  "endpoints": {
+    "binary_rate_intervals": "Wilson 95%",
+    "groupings": [
+      "overall",
+      "policy_seed",
+      "task",
+      "RoboMME_suite",
+      "authority_route",
+      "provider"
+    ],
+    "paired_comparators": [
+      "frozen task-majority 1225/2400",
+      "matched FrameSamp 1079/2400",
+      "exact composition projection 1283/2400"
+    ],
+    "paired_statistics": [
+      "gains",
+      "harms",
+      "exact two-sided McNemar",
+      "task-episode cluster bootstrap interval"
+    ],
+    "runtime_harm_primary_definition": "integrated failure where the exact frozen composition projection succeeded",
+    "operational_steps": [
+      "mean",
+      "median",
+      "p95",
+      "maximum"
+    ]
+  },
+  "bootstrap": {
+    "cluster_unit": "task_episode_retaining_three_seed_triplet",
+    "cluster_count": 800,
+    "replicates": 10000,
+    "seed": 20260830,
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "completion_gate": {
+    "terminal_receipts": 2400,
+    "integrated_receipts": 2400,
+    "terminal_errors": 0,
+    "schema_amended_scientific_audit_must_pass": true,
+    "score_threshold": null,
+    "accept_score_whatever_its_value": true
+  },
+  "verification_at_freeze": {
+    "analysis_tests_passed": 4,
+    "analysis_tests_failed": 0,
+    "incomplete_invalid_json_receipt_not_parsed": true,
+    "complete_zero_success_matrix_accepted": true,
+    "large_discordance_exact_test_overflow_guarded": true
+  },
+  "running_experiment_change": false,
+  "model_checkpoint_route_or_outcome_change": false,
+  "retry_restart_replace_or_backfill_capability": false,
+  "claim_boundary": "The final analysis was frozen after 8/2400 terminal receipts but before any integrated success value was read or aggregated. This is not a pristine pre-outcome analysis freeze and must be disclosed. The analyzer cannot read an incomplete matrix, accepts the complete score whatever its value, changes no running branch, and cannot strengthen same-host results into external, leaderboard, organizer-heldout, or real-robot claims."
+}

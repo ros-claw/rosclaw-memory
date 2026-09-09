@@ -1,0 +1,96 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_readiness.v1",
+  "status": "READY_TO_LAUNCH",
+  "launch_authorized": true,
+  "expected_branches": 2400,
+  "checks": [
+    {
+      "name": "binding:protocol",
+      "passed": true,
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.json",
+      "expected_sha256": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254",
+      "actual_sha256": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254"
+    },
+    {
+      "name": "binding:authority_registry",
+      "passed": true,
+      "path": "release/evidence-v1/selective_specialist_registry_v1.FROZEN.json",
+      "expected_sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48",
+      "actual_sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48"
+    },
+    {
+      "name": "binding:task_majority_mapping",
+      "passed": true,
+      "path": "configs/robomme/task_majority_v1_frozen.json",
+      "expected_sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044",
+      "actual_sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044"
+    },
+    {
+      "name": "binding:single_system_runner",
+      "passed": true,
+      "path": "src/rosclaw_memory/integrations/robomme/integrated_runner.py",
+      "expected_sha256": "f3343c43862a17428218ef43982abb696e179f7fb20b45a7d1986e8f21fa18aa",
+      "actual_sha256": "f3343c43862a17428218ef43982abb696e179f7fb20b45a7d1986e8f21fa18aa"
+    },
+    {
+      "name": "binding:formal_baseline_seal",
+      "passed": true,
+      "path": "release/evidence-v1/PRECOMMIT_FULL16_V1_BASELINES.SEALED.json",
+      "expected_sha256": "896e3b1cdd6d86b06818044a924b559e4140313f4150ee5b04cf46c446b798b5",
+      "actual_sha256": "896e3b1cdd6d86b06818044a924b559e4140313f4150ee5b04cf46c446b798b5"
+    },
+    {
+      "name": "binding:patternlock_public_result",
+      "passed": true,
+      "path": "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+      "expected_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0",
+      "actual_sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0"
+    },
+    {
+      "name": "binding:model_manifest",
+      "passed": true,
+      "path": "assets/model_manifest.json",
+      "expected_sha256": "f320dc9786c87056d2ef3c0823b5fe796aa0f3c1513506ff3b8cff17cde966a2",
+      "actual_sha256": "f320dc9786c87056d2ef3c0823b5fe796aa0f3c1513506ff3b8cff17cde966a2"
+    },
+    {
+      "name": "binding:migration_map_at_freeze",
+      "passed": true,
+      "path": "MIGRATION_MAP.json",
+      "expected_sha256": "f520a4e9814954fae65455714b235395f5e4cda1efacead1232be7387db7dd75",
+      "actual_sha256": "f520a4e9814954fae65455714b235395f5e4cda1efacead1232be7387db7dd75"
+    },
+    {
+      "name": "binding:evidence_audit_at_freeze",
+      "passed": true,
+      "path": "artifacts/evidence/audit_all.json",
+      "expected_sha256": "b831b51c9214de170d3952d69c1d0b8d976673f90af04dbde00740fd216742e0",
+      "actual_sha256": "b831b51c9214de170d3952d69c1d0b8d976673f90af04dbde00740fd216742e0"
+    },
+    {
+      "name": "evidence_audit_status",
+      "passed": true
+    },
+    {
+      "name": "source_migration_status",
+      "passed": true
+    },
+    {
+      "name": "second_layer_execution_freeze",
+      "passed": true,
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json",
+      "execution_binding_count": 58,
+      "model_tree_count": 4
+    }
+  ],
+  "blockers": [],
+  "projection": {
+    "successes": 1283,
+    "trials": 2400,
+    "rate": 0.5345833333333333,
+    "status": "PROJECTION_ONLY"
+  },
+  "integrated_result": null,
+  "organizer_submission_eligibility": "UNRESOLVED_SYSTEM_OR_PORTFOLIO_CATEGORY",
+  "claim_boundary": "No Integrated Selective Full16 result exists unless this preflight passes before outcomes and all 2400 branches run once through the frozen common runner."
+}

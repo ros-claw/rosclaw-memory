@@ -1,0 +1,48 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_finalizer_freeze.v1",
+  "frozen_at": "2026-08-30T22:13:43+08:00",
+  "status": "FROZEN_ATTEMPT3_FINALIZER_BEFORE_COMPLETE_MATRIX",
+  "attempt": 3,
+  "expected_branches": 2400,
+  "bindings": {
+    "finalizer": {
+      "path": "scripts/finalize_integrated_full16_attempt3_once.py",
+      "sha256": "fa697d35c566188c9a89e4f6ef0a27c1ad88a1cb7b794d5e9408fc6f2eb1c95b"
+    },
+    "tests": {
+      "path": "tests/authority/test_integrated_attempt3_finalizer.py",
+      "sha256": "ee7f69fa271b5f647a7e738fb59defc881ebb5d49bf792cd385d5b67351cad3a"
+    },
+    "auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16_attempt3.py",
+      "sha256": "1efd9acddcd6dc0edb083ad327cfa5ee0d356616c7b3a1b8ba28571dc25afdbb"
+    },
+    "analyzer": {
+      "path": "scripts/analyze_integrated_full16_attempt3_final.py",
+      "sha256": "a77b495cf2a1bd6b4fae8870603cc6d8c0c4374c06501db541dbdc01a8e93426"
+    },
+    "analysis_freeze": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_final_analysis_freeze_v1.json",
+      "sha256": "c4b76d606f6d19f6756417496b8e77fa340901fded372adeaf174e67840693d8"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+      "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+    }
+  },
+  "complete_gate": {
+    "consumed_branches": 2400,
+    "normal_terminal_branches": 2400,
+    "terminal_errors": 0,
+    "integrated_receipts": 2400,
+    "shard_status_files": 48,
+    "lane_result_files": 3,
+    "formal_process_count": 0,
+    "runtime_model_preflight_required": true
+  },
+  "automatic_retry_restart_replace_or_backfill": false,
+  "score_threshold": null,
+  "tests_passed": 4,
+  "tests_failed": 0,
+  "claim_boundary": "One-shot same-host attempt-3 finalization only. Before the complete gate it counts file names and process argv without opening scientific receipts. After the gate it accepts every complete valid score, runs or verifies the independent audit and frozen analysis, and content-addresses both outputs."
+}

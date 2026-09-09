@@ -1,0 +1,24 @@
+{
+  "formal_integrated_branches_consumed": 0,
+  "public_or_test_branches_consumed": 0,
+  "receipt": {
+    "branch_id": "InsertPeg:0:7",
+    "episode": 0,
+    "execution_receipt_hash": "afd74f4d4b46842da069d9cb6fcc41066593ed5181853cd308c488e0a4a7ac02",
+    "rollout_seed": 7,
+    "route": {
+      "authority_reason": "no evidence-qualified specialist for task",
+      "authority_receipt_hash": "26d4928ca4286f8642183578d70bcc3c9e37aff897d63495842874033a99ba87",
+      "decision": "bypass",
+      "provider_id": "framesamp",
+      "specialist_id": null
+    },
+    "steps": 243,
+    "success": true,
+    "task_id": "InsertPeg",
+    "technical_error": null
+  },
+  "schema_version": "rosclaw_memory.integrated_provider_train_smoke.v1",
+  "source_split": "train",
+  "status": "PASS"
+}

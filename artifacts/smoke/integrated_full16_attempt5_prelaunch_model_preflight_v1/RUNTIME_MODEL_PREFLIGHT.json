@@ -1,0 +1,14 @@
+{
+  "execution_freeze_sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06",
+  "formal_branches_consumed": 0,
+  "generated_at": "2026-09-05T13:23:24.656853+08:00",
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_runtime_preflight.v1",
+  "scientific_outcomes_observed": 0,
+  "status": "PASS_MODEL_TREES_BEFORE_FORMAL_OUTPUT",
+  "verified_model_trees": {
+    "framesamp_policy_checkpoint": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede",
+    "memer_adapter": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f",
+    "qwen_base": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6",
+    "symbolic_policy_checkpoint": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+  }
+}

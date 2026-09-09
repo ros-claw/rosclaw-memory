@@ -1,0 +1,251 @@
+{
+  "attempt": 5,
+  "attempt4_artifacts_imported_into_attempt5": 0,
+  "authority_registry_changed": false,
+  "bindings": {
+    "attempt4_terminal_failure": {
+      "path": "artifacts/evidence/integrated_full16_attempt4_seed123_policy_boot_oom_terminal_failure_v1.json",
+      "sha256": "7fd73c213fdf6ad76fdc07afa52ad419e2d299774537e1ca06270af165b099c6"
+    },
+    "attempt5_auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16_attempt5.py",
+      "sha256": "9fe578028ee738a0d61bff24f2fed76e990909c0cd16de7dc792d0449cec454c"
+    },
+    "attempt5_capacity_receipt": {
+      "path": "artifacts/smoke/integrated_full16_attempt5_three_lane_capacity_v1/CAPACITY_QUALIFICATION.json",
+      "sha256": "16e8b1b6d50d90e56c966023cf119581c4a68b0268fee1890c640aba7545f024"
+    },
+    "attempt5_capacity_script": {
+      "path": "scripts/qualify_integrated_full16_attempt5_capacity.py",
+      "sha256": "448f6a8dfc303a69f612bd2f8c21f52bb5fff9787b99f39d22cb0c0b5cc11c12"
+    },
+    "attempt5_heartbeat": {
+      "path": "scripts/record_integrated_full16_attempt5_heartbeat.py",
+      "sha256": "19777798a6a10404242b25663d56ff1b4b701888e1052de0575a38332279a20e"
+    },
+    "attempt5_lane_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_lane_attempt5.sh",
+      "sha256": "c67a43c4b104068b3d412cb6ca4b2f0547d795f321eba7c292d0425277cea01e"
+    },
+    "attempt5_launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16_attempt5.sh",
+      "sha256": "7c316fb036a0064a6bdc4140eec136fdf93379220f0b98ec08f9e5df7af9597d"
+    },
+    "attempt5_monitor": {
+      "path": "scripts/monitor_integrated_full16_attempt5.py",
+      "sha256": "8ebd53e6ab32c683d851eb1e97e4ab631fe3f5d40e46f7142821e3083285d360"
+    },
+    "attempt5_progress_sentinel": {
+      "path": "scripts/monitor_integrated_full16_attempt5_progress.py",
+      "sha256": "52813c015f9eb0aa8a31288f0125b775fd3359a6d2c713070609b1ae653005f0"
+    },
+    "attempt5_shard_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_shard_v4.py",
+      "sha256": "2785b8f2ad7dbfbc80708dfc9f61d54fd15e569493f0da6e1c6f32c433375c5a"
+    },
+    "authority_registry": {
+      "path": "release/evidence-v1/selective_specialist_registry_v1.FROZEN.json",
+      "sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48"
+    },
+    "execution_freezer": {
+      "path": "scripts/freeze_selective_authority_integrated_full16_attempt5_execution.py",
+      "sha256": "64f8446411d0487c04b98b695e6bfced786af13d963109faba600fb47b2e3353"
+    },
+    "integrated_runner": {
+      "path": "src/rosclaw_memory/integrations/robomme/integrated_runner.py",
+      "sha256": "f3343c43862a17428218ef43982abb696e179f7fb20b45a7d1986e8f21fa18aa"
+    },
+    "memer_api": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer_local.py",
+      "sha256": "370326e71373ee35ddea9eb70274bcb042bdd0debd554d9808a4fc7bfced3cbe"
+    },
+    "provider_bridge": {
+      "path": "src/rosclaw_memory/integrations/robomme/provider_bridge.py",
+      "sha256": "45a9b510dd49de3dc84f93f1b77799439e5c4a58b9d3abf08ad0ee8c87f5925d"
+    },
+    "provider_construction": {
+      "path": "scripts/run_selective_authority_integrated_full16_lane_attempt4.py",
+      "sha256": "61cc8c12ea20b46a116738ff5875c5ee3405c5723633b1a300025f545086a1f8"
+    },
+    "runtime_providers": {
+      "path": "src/rosclaw_memory/integrations/robomme/runtime_providers.py",
+      "sha256": "3b5af6493af5df5268ef22e24c44eda0fbbc1f6c7750f4ff2b62a2ccb86d2fe2"
+    },
+    "scientific_protocol": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.json",
+      "sha256": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254"
+    },
+    "scientific_protocol_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.FROZEN.json",
+      "sha256": "fd5bf75ad88f6f49f555dc09b69246f5a03ba155573f4078aaf67d9269377175"
+    },
+    "task_majority_mapping": {
+      "path": "configs/robomme/task_majority_v1_frozen.json",
+      "sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044"
+    }
+  },
+  "claim_boundary": "Same-host native Integrated Full16 Attempt-5 execution freeze. It preserves the frozen scientific protocol, weights, prompts, routing, tasks, episodes, and seeds; changes only prospectively qualified execution lifecycle and concurrency; starts from 0/2400; and creates no external clean-room, organizer, leaderboard, SOTA, or real-robot claim.",
+  "concurrency_topology_changed_from_attempt4": true,
+  "expected_branches": 2400,
+  "formal_log_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/logs/selective_authority_integrated_full16_v1_attempt5",
+  "formal_log_root_existed_at_freeze": false,
+  "formal_output_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/selective_authority_integrated_full16_v1_attempt5",
+  "formal_output_root_existed_at_freeze": false,
+  "frozen_at": "2026-09-05T13:20:18.342894+08:00",
+  "gpu_allocation": {
+    "isaac_sim_may_share_all_four_gpus": true,
+    "isaac_sim_stop_or_reconfiguration_authorized": false,
+    "minimum_qualified_free_mib": 23063,
+    "minimum_required_free_mib": 14000,
+    "qualified_peak_free_mib": {
+      "0": 24437,
+      "1": 24717,
+      "2": 24681,
+      "3": 23063
+    },
+    "seed_123": {
+      "client_gpu": 0,
+      "framesamp_gpu": 2,
+      "symbolic_gpu": 3
+    },
+    "seed_42": {
+      "client_gpu": 2,
+      "framesamp_gpu": 1,
+      "symbolic_gpu": 3
+    },
+    "seed_7": {
+      "client_gpu": 1,
+      "framesamp_gpu": 0,
+      "symbolic_gpu": 3
+    },
+    "xla_python_client_mem_fraction": 0.3,
+    "xla_python_client_preallocate": false
+  },
+  "historical_result_inputs_supplied_to_runner": 0,
+  "infrastructure_change_from_attempt4": {
+    "changes": [
+      "Every policy server and lane supervisor starts as its own POSIX session/process group.",
+      "Cleanup signals the complete process group with a bounded SIGTERM-to-SIGKILL escalation.",
+      "All three frozen seed lanes start concurrently from a new empty root after all six policy ports are ready.",
+      "The balanced nine-model topology passed a prospective capacity gate with at least 23063 MiB free on every GPU."
+    ],
+    "reason": "Prevent policy descendants from surviving a wrapper-only stop and remove the serial phase transition that triggered the seed-123 boot OOM.",
+    "result_dependent_routing_prompt_model_or_threshold_change": false,
+    "scientific_or_algorithmic_change": false
+  },
+  "integrated_outcomes_before_execution_freeze": 0,
+  "launch_authorized": true,
+  "model_or_checkpoint_changed": false,
+  "model_trees": {
+    "framesamp_policy_checkpoint": {
+      "file_count": 18,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/perceptual-framesamp-modul/79999",
+      "total_bytes": 11877152238,
+      "tree_sha256": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede"
+    },
+    "memer_adapter": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+      "total_bytes": 1307158867,
+      "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+    },
+    "qwen_base": {
+      "file_count": 29,
+      "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+      "total_bytes": 8887294194,
+      "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+    },
+    "symbolic_policy_checkpoint": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+      "total_bytes": 11549674596,
+      "tree_sha256": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+    }
+  },
+  "models": {
+    "action_chunk_horizon": 16,
+    "base_maximum_steps": 1300,
+    "dataset": "test",
+    "framesamp": "perceptual-framesamp-modul/79999",
+    "memer": "symbolic-grounded-subgoal/79999 + MemER checkpoint-1300",
+    "patternlock": "symbolic-grounded-subgoal/79999 + frozen V1R1 structured trajectory",
+    "patternlock_maximum_steps": 700
+  },
+  "offline_model_binding": {
+    "absolute_base_model_path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+    "environment_variable": "ROBOMME_QWEN3_VL_BASE_MODEL",
+    "outbound_network_required": false,
+    "remote_identifier_passed_to_ptengine": false,
+    "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+  },
+  "parent_execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT4.EXECUTION.FROZEN.json",
+    "sha256": "2d0769e30e967036c1de47c7047cda4fafbb89c99135e85ca97a82834a242761"
+  },
+  "policy_seed_task_episode_schedule_changed": false,
+  "ports": {
+    "123": {
+      "framesamp": 8723,
+      "symbolic": 8823
+    },
+    "42": {
+      "framesamp": 8742,
+      "symbolic": 8842
+    },
+    "7": {
+      "framesamp": 8707,
+      "symbolic": 8807
+    }
+  },
+  "post_terminal_blinding_disclosure": {
+    "branch_level_outcome_receipts_read_during_monitoring_or_diagnosis": 0,
+    "partial_scientific_result_authorized": false,
+    "post_terminal_diagnostic_mistake": {
+      "aggregate_outcome_values_exposed": 2,
+      "branch_outcome_values_exposed": 0,
+      "description": "During preparation of this terminal receipt, a diagnostic command printed each completed lane-result JSON instead of only hashing it. This exposed one aggregate successes field from each of the two terminal lane summaries after Attempt 4 was already invalid and stopped.",
+      "mitigation": "The values are omitted from this evidence and all reports. The next primary attempt must retain the exact frozen scientific protocol and behavior; only infrastructure lifecycle and prospectively frozen resource scheduling may change.",
+      "occurred": true,
+      "values_reported_or_used_for_claims": false,
+      "values_used_for_algorithm_routing_prompt_model_or_threshold_changes": false
+    },
+    "scientific_metrics_computed_for_attempt4": []
+  },
+  "process_isolation": {
+    "all_seed_lanes_start_after_all_six_policy_ports_ready": true,
+    "completed_shard_reentry": false,
+    "concurrent_seed_lanes": 3,
+    "cross_lane_first_failure_fail_fast": true,
+    "episodes_per_shard": "0..49 exactly once",
+    "fd_guard_is_outcome_blind": true,
+    "fd_guard_source": "/proc/self/fd",
+    "fd_hard_stop": 768,
+    "fd_soft_limit_at_diagnosis": 1024,
+    "later_seed_launch_after_failure": false,
+    "partial_shard_resume": false,
+    "policy_servers_persist_across_shards": true,
+    "shard_identity": "task_id + policy_seed",
+    "shard_size": 50,
+    "shards_per_seed": 16,
+    "simulator_clients_exit_after_each_shard": true,
+    "strategy": "ONE_FRESH_SIMULATOR_CLIENT_PROCESS_PER_TASK_SEED_SHARD",
+    "terminal_error_fail_fast": true,
+    "total_shards": 48
+  },
+  "process_lifecycle": {
+    "launch_contract": "one POSIX session and PGID per server/lane supervisor",
+    "policy_and_lane_process_group_cleanup": true,
+    "qualification_ports_released": 6,
+    "qualification_sigkill_required": 0,
+    "qualified_process_groups": 9,
+    "termination_contract": "SIGTERM entire PGID, bounded wait, then SIGKILL entire PGID",
+    "wrapper_pid_only_termination": false
+  },
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "provider_behavior_changed": false,
+  "retry_replacement_backfill_authorized": false,
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_execution_freeze.v1",
+  "scientific_protocol_changed": false,
+  "status": "ATTEMPT5_EXECUTION_FROZEN_BEFORE_OUTCOMES",
+  "task_mapping_changed": false
+}

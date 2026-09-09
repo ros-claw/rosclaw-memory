@@ -1,0 +1,30 @@
+{
+  "schema_version": "rosclaw_memory.videounmask_authority_source_contract.v1",
+  "protocol_id": "videounmask_auto8_authority_source_v1",
+  "status": "TO_BE_FROZEN_BEFORE_SOURCE_PIXELS",
+  "objective": "Capture exactly one natural source history for each of 30 metadata-only, workspace-unseen hard VideoUnmask seeds without loading a policy or observing an action or branch outcome.",
+  "source_split": "blind_v8_auto8_authority",
+  "episode_count": 30,
+  "cohort_receipt_path": "artifacts/experiments/videounmask_auto8_authority_v1/COHORT.json",
+  "metadata_path": "artifacts/experiments/videounmask_auto8_authority_v1/metadata/record_dataset_VideoUnmask_metadata.json",
+  "capture": {
+    "task_id": "VideoUnmask",
+    "episodes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
+    "expected_initial_frame_count": 67,
+    "history_frame_count": 66,
+    "current_frame_count": 1,
+    "builder_dataset_enum": "train",
+    "difficulty": "hard"
+  },
+  "authorization": {
+    "source_resets_exact": 30,
+    "policy_model_loads": 0,
+    "policy_actions": 0,
+    "branch_outcomes": 0,
+    "writer_or_retrieval": false,
+    "oracle_or_hidden_state": false,
+    "public_test_access": false,
+    "retry_or_replacement": false
+  },
+  "claim_boundary": "This source-only stage commits public observation histories for a new generated TRAIN holdout. It contains no policy efficacy result and authorizes no specialist."
+}

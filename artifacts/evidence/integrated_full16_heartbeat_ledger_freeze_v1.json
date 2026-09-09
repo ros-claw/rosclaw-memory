@@ -1,0 +1,47 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_heartbeat_ledger_freeze.v1",
+  "status": "FROZEN_OUTCOME_BLIND_HASH_CHAIN_BEFORE_COMPLETE_MATRIX",
+  "frozen_at": "2026-08-30T03:48:00+08:00",
+  "matrix_snapshot": {
+    "consumed_branches": 16,
+    "terminal_branches": 14,
+    "terminal_errors": 0,
+    "integrated_receipts": 14,
+    "scientific_outcome_values_read_interpreted_or_aggregated": 0
+  },
+  "contract": {
+    "reads_only_outcome_blind_monitor_status_files": true,
+    "reads_experiment_receipts_or_scientific_outcomes": false,
+    "automatic_process_or_experiment_mutation": false,
+    "score_threshold": null,
+    "append_only_jsonl": true,
+    "entry_hash_algorithm": "canonical-json-sha256",
+    "each_entry_binds_previous_entry": true,
+    "duplicate_source_snapshots_are_not_appended": true,
+    "existing_chain_is_fully_reverified_before_append": true,
+    "file_lock_and_fsync_before_status_publication": true
+  },
+  "content_bindings": {
+    "scripts/record_integrated_full16_monitor_ledger.py": "0b19029462058260db9dd9f92a8826abf299312e26b83c646dd0c75a74e9a0a4",
+    "tests/authority/test_integrated_heartbeat_ledger.py": "9e184edd71dd6e25e9e75ffbf1d8b768dd11270b150e3bf76a89a1db6b97e2cc",
+    "scripts/monitor_final_two_tracks.py": "80fcaef207f919428260575c3d8094a3c5665b45f5120b30285d6e619c81d94f",
+    "scripts/monitor_integrated_full16_resources.py": "d3ab767506e4aa2f10988314bf993a9113b795f0fd52ed88a57a9784f44aed26",
+    "scripts/reconcile_integrated_full16_lane_route_counters.py": "24a1fdf0bb085ff0a719a2beb499bd544ed88eca0df3e39eef49ab960734158e",
+    "artifacts/evidence/integrated_full16_live_integrity_monitor_v3.json": "c25d55b5b23c7fc48ec7181bd14a73780d73b99607d36cfc30b360407c7ae247",
+    "artifacts/evidence/integrated_full16_resource_sentinel_freeze_v1.json": "1971ab0f0cd4dad809ac86244bf5ece0175782686cfb7381cde0542a1e810b5d",
+    "artifacts/evidence/integrated_full16_lane_route_reconciliation_freeze_v1.json": "8eaa31a1ad076bc72ffe3dba75a626e2de5d4432a2c8458f7ca9d221d567dbd4",
+    "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999"
+  },
+  "verification": {
+    "dedicated_tests_passed": 5,
+    "complete_authority_tests_passed": 63,
+    "complete_authority_tests_failed": 0,
+    "first_append_and_hash_verification_tested": true,
+    "duplicate_source_deduplication_tested": true,
+    "historical_chain_tampering_fails_closed": true,
+    "nonzero_source_outcome_guard_fails_closed": true,
+    "ast_guard_proves_no_named_success_or_outcome_field_access": true,
+    "runtime_self_verifies_source_scripts_and_freezes": true
+  },
+  "claim_boundary": "The ledger is an operational provenance chain. It cannot inspect, infer, aggregate, select, repair, retry, replace, or report a scientific benchmark outcome."
+}

@@ -1,0 +1,18 @@
+{
+  "abstain_count": 0,
+  "augment_count": 50,
+  "bypass_count": 750,
+  "execution_freeze_sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06",
+  "expected_branches": 800,
+  "historical_result_inputs_supplied": 0,
+  "policy_seed": 123,
+  "process_shards": 16,
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "replacement_count": 0,
+  "retry_count": 0,
+  "schema_version": "rosclaw_memory.integrated_full16_lane_result.v2",
+  "status": "COMPLETE",
+  "successes": 423,
+  "technical_errors": 0,
+  "terminal_branches": 800
+}

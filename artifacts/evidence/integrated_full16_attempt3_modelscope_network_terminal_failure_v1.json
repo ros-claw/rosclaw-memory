@@ -1,0 +1,91 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_terminal_failure.v1",
+  "generated_at": "2026-08-31T15:31:00+08:00",
+  "status": "TERMINAL_ATTEMPT3_INVALID_INCOMPLETE_MATRIX",
+  "attempt": 3,
+  "execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+    "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+  },
+  "service_failure": {
+    "failed_at": "2026-08-31T11:20:13+08:00",
+    "main_pid": 1948120,
+    "main_exit_status": 2,
+    "restart_count": 0,
+    "first_failed_lane_pid": 1950307,
+    "first_failed_lane_status": 1,
+    "fail_fast_cleanup_completed_at": "2026-08-31T11:20:15+08:00"
+  },
+  "terminal_boundary": {
+    "expected_branches": 2400,
+    "consumed": 100,
+    "normal_terminal": 99,
+    "terminal_error": 0,
+    "integrated": 99,
+    "interrupted_consumed": 1,
+    "per_seed": {
+      "7": {
+        "consumed": 50,
+        "normal_terminal": 49,
+        "integrated": 49,
+        "interrupted_branch": "BinFill:49:7"
+      },
+      "42": {
+        "consumed": 50,
+        "normal_terminal": 50,
+        "integrated": 50,
+        "next_process_failed_before_consumption": "ButtonUnmask:0:42"
+      },
+      "123": {
+        "consumed": 0,
+        "normal_terminal": 0,
+        "integrated": 0
+      }
+    }
+  },
+  "root_cause": {
+    "classification": "TASK_BOUNDARY_MODEL_BOOT_NETWORK_DEPENDENCY",
+    "confidence": "HIGH",
+    "summary": "After seed 42 completed the frozen 50-episode BinFill shard, the fresh ButtonUnmask shard process initialized the same frozen MemER model. The MemER wrapper passed the remote identifier Qwen/Qwen3-VL-4B-Instruct to ms-swift even though an exact local model tree existed. The launcher set HF_HUB_OFFLINE and TRANSFORMERS_OFFLINE but did not bind an absolute local base-model path or prevent ModelScope metadata access. ms-swift therefore called www.modelscope.cn; DNS resolution failed and the new shard process exited before consuming ButtonUnmask episode 0.",
+    "not_primary_causes": [
+      "scientific outcome",
+      "GPU out-of-memory",
+      "FD hard-stop violation",
+      "simulator terminal-error cascade",
+      "receipt-integrity failure"
+    ],
+    "trigger_exception": "requests.exceptions.ConnectionError caused by urllib3 NameResolutionError and socket.gaierror [Errno -3] Temporary failure in name resolution",
+    "failed_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt3/client-seed-42-ButtonUnmask.log",
+      "sha256": "1f4c8d2758c324e77ba44cac4df6cde5018f37f8c999218458b0eda13dc234ab"
+    },
+    "interrupted_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt3/client-seed-7-BinFill.log",
+      "sha256": "2997ca16a97ed9121620386e43d0d040f61b8560acea10256c458eee80841f5f"
+    }
+  },
+  "terminal_monitor_bindings": {
+    "status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_STATUS.json",
+      "sha256": "cd2cb8d790398c1dc1d83091da2ba68e3eb7f831697a005904179baa5b9131e1"
+    },
+    "progress": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_PROGRESS_STATUS.json",
+      "sha256": "4ad449f741f440ed7bcc9e662619f44a6aded95c0820870a572bfdcfdcedca84"
+    },
+    "heartbeat_ledger": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_HEARTBEAT.jsonl",
+      "sha256": "961d8513579ee01cc37df4b3e520635d4297761dff6af3f56e38ed7ff385ad1a",
+      "terminal_sequence": 32,
+      "terminal_tip_sha256": "7fa05927393e8fdb6e988d15f65f04fe267b6412d0716cee2bef52833ae09d41"
+    }
+  },
+  "scientific_claim_boundary": {
+    "scientific_outcome_values_read_or_aggregated": 0,
+    "partial_success_rate_authorized": false,
+    "attempt3_may_resume": false,
+    "retry_replace_or_backfill_authorized": false,
+    "attempt_mixing_authorized": false,
+    "required_next_run": "A new attempt with an empty output root after an outcome-blind task-boundary offline-model boot qualification and a new execution freeze."
+  }
+}

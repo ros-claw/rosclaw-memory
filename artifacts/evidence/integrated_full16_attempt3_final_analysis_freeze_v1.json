@@ -1,0 +1,51 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_final_analysis_freeze.v1",
+  "frozen_at": "2026-08-30T22:10:43+08:00",
+  "status": "FROZEN_ATTEMPT3_FINAL_ANALYSIS_BEFORE_COMPLETE_MATRIX",
+  "attempt": 3,
+  "expected_branches": 2400,
+  "bindings": {
+    "analyzer": {
+      "path": "scripts/analyze_integrated_full16_attempt3_final.py",
+      "sha256": "a77b495cf2a1bd6b4fae8870603cc6d8c0c4374c06501db541dbdc01a8e93426"
+    },
+    "tests": {
+      "path": "tests/authority/test_integrated_attempt3_final_analysis.py",
+      "sha256": "8f769636469477c2d7ad5a507a003c60d51894eb875f52e31980d475cc554ef4"
+    },
+    "frozen_endpoint_library": {
+      "path": "scripts/analyze_integrated_full16_final_v1.py",
+      "sha256": "1c9f869ba9a184201f47a4295f8b9e6c4959d14ef9211028f5d8b638c4fa5c8d"
+    },
+    "attempt3_auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16_attempt3.py",
+      "sha256": "1efd9acddcd6dc0edb083ad327cfa5ee0d356616c7b3a1b8ba28571dc25afdbb"
+    },
+    "baseline": {
+      "path": "release/evidence-v1/PRECOMMIT_FULL16_V1_BASELINES.json",
+      "sha256": "0eca0337c3e0b268841c9aa95dd1d4641223dd498e6670d4dc750b23630a2d0e"
+    },
+    "patternlock": {
+      "path": "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_RESULT.json",
+      "sha256": "f3072f6888f710a8f584f0b28a99724cb4abc127ded7e23b4984d9885285f4f0"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+      "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+    }
+  },
+  "frozen_endpoints": [
+    "overall, seed, task, suite, route and provider rates with Wilson 95% intervals",
+    "paired comparison to frozen task-majority and matched FrameSamp baselines",
+    "paired comparison to exact composition projection",
+    "exact two-sided McNemar tests",
+    "10000-replicate task-episode cluster bootstrap with seed 20260830",
+    "runtime harms, rescues and operational step distribution"
+  ],
+  "scientific_outcomes_aggregated_at_freeze": 0,
+  "score_threshold": null,
+  "running_experiment_change": false,
+  "tests_passed": 5,
+  "tests_failed": 0,
+  "claim_boundary": "Attempt-3 final analyzer remains filename-only until 2400 normal terminal receipts, 2400 integrated receipts, 48 clean shard-status files, three lane results, zero terminal errors, and a passing independent attempt-3 audit all exist."
+}

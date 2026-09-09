@@ -1,0 +1,38 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_qwen_runtime_identity.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "checked_at": "2026-08-30T02:05:00+08:00",
+  "execution_freeze_sha256": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999",
+  "frozen_model_root": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+  "runtime_resolved_model_root": "/home/dell/.cache/modelscope/hub/models/Qwen/Qwen3-VL-4B-Instruct",
+  "frozen_tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6",
+  "runtime_tree_sha256": "be0bfd655860f7cf35f2e2f6d9803503b47c0aa5dc0916e62aae8d8b16596dd4",
+  "whole_tree_hash_difference_explanation": "The two roots contain different repository/cache metadata files. The model-consumed payload listed below was compared byte-for-byte.",
+  "byte_identical_model_files": [
+    "README.md",
+    "chat_template.json",
+    "config.json",
+    "generation_config.json",
+    "merges.txt",
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors",
+    "model.safetensors.index.json",
+    "preprocessor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "video_preprocessor_config.json",
+    "vocab.json"
+  ],
+  "byte_identical_model_file_count": 13,
+  "comparison_command": "cmp -s runtime_file frozen_file for each listed file",
+  "all_model_payload_files_byte_identical": true,
+  "network_observation": {
+    "client_pids": [1202074, 1202943],
+    "observed_external_connections": 0,
+    "observed_connections": [
+      "127.0.0.1:44948 -> 127.0.0.1:8807",
+      "127.0.0.1:41010 -> 127.0.0.1:8842"
+    ]
+  },
+  "status": "PASS_RUNTIME_MODEL_PAYLOAD_IDENTICAL"
+}

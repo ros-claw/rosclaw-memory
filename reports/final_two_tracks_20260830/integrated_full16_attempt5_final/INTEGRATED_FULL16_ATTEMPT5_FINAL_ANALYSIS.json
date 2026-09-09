@@ -1,0 +1,705 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_final_analysis.v1",
+  "generated_at": "2026-09-09T13:53:22.835486+08:00",
+  "status": "PASS_ATTEMPT5_FINAL_ANALYSIS",
+  "valid": true,
+  "attempt": 5,
+  "execution_scope": "same-host native Integrated Full16",
+  "gate_counts": {
+    "consumed": 2400,
+    "normal_terminal": 2400,
+    "terminal_error": 0,
+    "provider": 2400,
+    "integrated": 2400,
+    "shards": 48,
+    "lanes": 3
+  },
+  "independent_audit_path": "artifacts/experiments/selective_authority_integrated_full16_v1_attempt5/INTEGRATED_RESULT_ATTEMPT5.json",
+  "independent_audit_sha256": "9cc70caa595b966de08e412857148337a44e2d27967b09f9c938af7cd22f69b5",
+  "execution_freeze_path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT5.EXECUTION.FROZEN.json",
+  "execution_freeze_sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06",
+  "analysis_freeze_path": "artifacts/evidence/integrated_full16_final_analysis_freeze_v1.json",
+  "analysis_freeze_status": "FROZEN_FINAL_ANALYSIS_BEFORE_COMPLETE_MATRIX",
+  "frozen_endpoint_library_sha256": "1c9f869ba9a184201f47a4295f8b9e6c4959d14ef9211028f5d8b638c4fa5c8d",
+  "endpoints": {
+    "overall": {
+      "successes": 1288,
+      "trials": 2400,
+      "rate": 0.5366666666666666,
+      "wilson_95": [
+        0.5166739941047394,
+        0.5565421488959492
+      ]
+    },
+    "per_seed": {
+      "123": {
+        "successes": 423,
+        "trials": 800,
+        "rate": 0.52875,
+        "wilson_95": [
+          0.4941048127068992,
+          0.5631204019112745
+        ]
+      },
+      "42": {
+        "successes": 432,
+        "trials": 800,
+        "rate": 0.54,
+        "wilson_95": [
+          0.5053543911069884,
+          0.5742632987965575
+        ]
+      },
+      "7": {
+        "successes": 433,
+        "trials": 800,
+        "rate": 0.54125,
+        "wilson_95": [
+          0.506605427988722,
+          0.5755003147243098
+        ]
+      }
+    },
+    "per_task": {
+      "BinFill": {
+        "successes": 95,
+        "trials": 150,
+        "rate": 0.6333333333333333,
+        "wilson_95": [
+          0.5537823804885079,
+          0.7062255543466717
+        ]
+      },
+      "ButtonUnmask": {
+        "successes": 115,
+        "trials": 150,
+        "rate": 0.7666666666666667,
+        "wilson_95": [
+          0.6928421847843321,
+          0.827173684886027
+        ]
+      },
+      "ButtonUnmaskSwap": {
+        "successes": 29,
+        "trials": 150,
+        "rate": 0.19333333333333333,
+        "wilson_95": [
+          0.13811889170191843,
+          0.2638628581771686
+        ]
+      },
+      "InsertPeg": {
+        "successes": 11,
+        "trials": 150,
+        "rate": 0.07333333333333333,
+        "wilson_95": [
+          0.041438815160384994,
+          0.12653579336704038
+        ]
+      },
+      "MoveCube": {
+        "successes": 122,
+        "trials": 150,
+        "rate": 0.8133333333333334,
+        "wilson_95": [
+          0.7434428016958636,
+          0.8675758451668085
+        ]
+      },
+      "PatternLock": {
+        "successes": 141,
+        "trials": 150,
+        "rate": 0.94,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      },
+      "PickHighlight": {
+        "successes": 102,
+        "trials": 150,
+        "rate": 0.68,
+        "wilson_95": [
+          0.6016560026038712,
+          0.7493547094236214
+        ]
+      },
+      "PickXtimes": {
+        "successes": 115,
+        "trials": 150,
+        "rate": 0.7666666666666667,
+        "wilson_95": [
+          0.6928421847843321,
+          0.827173684886027
+        ]
+      },
+      "RouteStick": {
+        "successes": 96,
+        "trials": 150,
+        "rate": 0.64,
+        "wilson_95": [
+          0.5605741640813748,
+          0.7124341674955637
+        ]
+      },
+      "StopCube": {
+        "successes": 67,
+        "trials": 150,
+        "rate": 0.44666666666666666,
+        "wilson_95": [
+          0.36942801041509465,
+          0.5265688156508335
+        ]
+      },
+      "SwingXtimes": {
+        "successes": 96,
+        "trials": 150,
+        "rate": 0.64,
+        "wilson_95": [
+          0.5605741640813748,
+          0.7124341674955637
+        ]
+      },
+      "VideoPlaceButton": {
+        "successes": 42,
+        "trials": 150,
+        "rate": 0.28,
+        "wilson_95": [
+          0.2143304064763908,
+          0.3566565010455629
+        ]
+      },
+      "VideoPlaceOrder": {
+        "successes": 52,
+        "trials": 150,
+        "rate": 0.3466666666666667,
+        "wilson_95": [
+          0.2751950896082086,
+          0.4257957853313349
+        ]
+      },
+      "VideoRepick": {
+        "successes": 47,
+        "trials": 150,
+        "rate": 0.31333333333333335,
+        "wilson_95": [
+          0.24454914102020436,
+          0.3914397502105443
+        ]
+      },
+      "VideoUnmask": {
+        "successes": 121,
+        "trials": 150,
+        "rate": 0.8066666666666666,
+        "wilson_95": [
+          0.7361371418228314,
+          0.8618811082980816
+        ]
+      },
+      "VideoUnmaskSwap": {
+        "successes": 37,
+        "trials": 150,
+        "rate": 0.24666666666666667,
+        "wilson_95": [
+          0.18458162955288543,
+          0.3214032942602734
+        ]
+      }
+    },
+    "per_suite": {
+      "Behavior": {
+        "successes": 370,
+        "trials": 600,
+        "rate": 0.6166666666666667,
+        "wilson_95": [
+          0.5771380492953796,
+          0.654710887134757
+        ]
+      },
+      "Counting": {
+        "successes": 373,
+        "trials": 600,
+        "rate": 0.6216666666666667,
+        "wilson_95": [
+          0.5822034687931601,
+          0.6595818506268394
+        ]
+      },
+      "Persistent": {
+        "successes": 302,
+        "trials": 600,
+        "rate": 0.5033333333333333,
+        "wilson_95": [
+          0.46343287218454526,
+          0.54319138314203
+        ]
+      },
+      "Referential": {
+        "successes": 243,
+        "trials": 600,
+        "rate": 0.405,
+        "wilson_95": [
+          0.3664460144054968,
+          0.4447627087871065
+        ]
+      }
+    },
+    "per_route": {
+      "augment": {
+        "successes": 141,
+        "trials": 150,
+        "rate": 0.94,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      },
+      "bypass": {
+        "successes": 1147,
+        "trials": 2250,
+        "rate": 0.5097777777777778,
+        "wilson_95": [
+          0.4891228325906604,
+          0.5303993923767614
+        ]
+      }
+    },
+    "per_provider": {
+      "framesamp": {
+        "successes": 287,
+        "trials": 900,
+        "rate": 0.3188888888888889,
+        "wilson_95": [
+          0.2892658896050828,
+          0.35005138576602557
+        ]
+      },
+      "memer": {
+        "successes": 860,
+        "trials": 1350,
+        "rate": 0.6370370370370371,
+        "wilson_95": [
+          0.6110312335363657,
+          0.6622651687782009
+        ]
+      },
+      "structured_trajectory_patternlock_v12": {
+        "successes": 141,
+        "trials": 150,
+        "rate": 0.94,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      }
+    },
+    "authority_decisions": {
+      "augment": 150,
+      "bypass": 2250
+    },
+    "provider_counts": {
+      "framesamp": 900,
+      "memer": 1350,
+      "structured_trajectory_patternlock_v12": 150
+    },
+    "comparisons": {
+      "frozen_task_majority": {
+        "comparator": "frozen_task_majority_1225_of_2400",
+        "integrated_successes": 1288,
+        "comparator_successes": 1225,
+        "trials": 2400,
+        "delta_successes": 63,
+        "delta_rate": 0.02625,
+        "paired_table": {
+          "both_success": 1086,
+          "integrated_gain": 202,
+          "integrated_harm": 139,
+          "both_failure": 973
+        },
+        "exact_mcnemar_two_sided_p": 0.000762615935886885,
+        "paired_cluster_bootstrap": {
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "cluster_count": 800,
+          "replicates": 10000,
+          "seed": 20260830,
+          "observed_delta": 0.02625,
+          "ci_95": [
+            0.009166666666666667,
+            0.0425
+          ]
+        }
+      },
+      "matched_framesamp": {
+        "comparator": "matched_framesamp_1079_of_2400",
+        "integrated_successes": 1288,
+        "comparator_successes": 1079,
+        "trials": 2400,
+        "delta_successes": 209,
+        "delta_rate": 0.08708333333333333,
+        "paired_table": {
+          "both_success": 835,
+          "integrated_gain": 453,
+          "integrated_harm": 244,
+          "both_failure": 868
+        },
+        "exact_mcnemar_two_sided_p": 2.054296758010259e-15,
+        "paired_cluster_bootstrap": {
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "cluster_count": 800,
+          "replicates": 10000,
+          "seed": 20260830,
+          "observed_delta": 0.08708333333333332,
+          "ci_95": [
+            0.05708333333333334,
+            0.11708333333333332
+          ]
+        }
+      },
+      "exact_composition_projection": {
+        "comparator": "projection_only_1283_of_2400",
+        "integrated_successes": 1288,
+        "comparator_successes": 1283,
+        "trials": 2400,
+        "delta_successes": 5,
+        "delta_rate": 0.0020833333333333333,
+        "paired_table": {
+          "both_success": 1146,
+          "integrated_gain": 142,
+          "integrated_harm": 137,
+          "both_failure": 975
+        },
+        "exact_mcnemar_two_sided_p": 0.810790822396576,
+        "paired_cluster_bootstrap": {
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "cluster_count": 800,
+          "replicates": 10000,
+          "seed": 20260830,
+          "observed_delta": 0.002083333333333332,
+          "ci_95": [
+            -0.011666666666666667,
+            0.01583333333333333
+          ]
+        }
+      }
+    },
+    "runtime_harm_primary_endpoint": {
+      "definition": "integrated failure where exact frozen composition projection succeeded",
+      "comparator": "projection_only_1283_of_2400",
+      "harms": 137,
+      "rescues": 142,
+      "net_success_change": 5,
+      "harm_rate_all_branches": 0.05708333333333333,
+      "conditional_harm_rate_given_projected_success": 0.10678098207326578
+    },
+    "operational_steps": {
+      "count": 2400,
+      "mean": 346.65875,
+      "median": 227.0,
+      "p95": 1301.0,
+      "maximum": 1301
+    }
+  },
+  "patternlock_reproduction": {
+    "attempt5_successes": 141,
+    "frozen_successes": 140,
+    "trials": 150,
+    "both_success": 140,
+    "gain": 1,
+    "harm": 0,
+    "both_failure": 9,
+    "agreement_rate": 0.9933333333333333,
+    "mcnemar_two_sided_p": 1.0
+  },
+  "per_task_comparator_detail": [
+    {
+      "task": "BinFill",
+      "suite": "Counting",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 95,
+      "trials": 150,
+      "integrated_rate": 0.6333333333333333,
+      "task_majority_successes": 87,
+      "task_majority_rate": 0.58,
+      "framesamp_successes": 60,
+      "framesamp_rate": 0.4,
+      "projection_successes": 87,
+      "projection_rate": 0.58,
+      "delta_vs_majority": 0.05333333333333334,
+      "delta_vs_framesamp": 0.23333333333333334,
+      "delta_vs_projection": 0.05333333333333334
+    },
+    {
+      "task": "ButtonUnmask",
+      "suite": "Persistent",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 115,
+      "trials": 150,
+      "integrated_rate": 0.7666666666666667,
+      "task_majority_successes": 115,
+      "task_majority_rate": 0.7666666666666667,
+      "framesamp_successes": 37,
+      "framesamp_rate": 0.24666666666666667,
+      "projection_successes": 115,
+      "projection_rate": 0.7666666666666667,
+      "delta_vs_majority": 0.0,
+      "delta_vs_framesamp": 0.52,
+      "delta_vs_projection": 0.0
+    },
+    {
+      "task": "ButtonUnmaskSwap",
+      "suite": "Persistent",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 29,
+      "trials": 150,
+      "integrated_rate": 0.19333333333333333,
+      "task_majority_successes": 25,
+      "task_majority_rate": 0.16666666666666666,
+      "framesamp_successes": 25,
+      "framesamp_rate": 0.16666666666666666,
+      "projection_successes": 25,
+      "projection_rate": 0.16666666666666666,
+      "delta_vs_majority": 0.02666666666666667,
+      "delta_vs_framesamp": 0.02666666666666667,
+      "delta_vs_projection": 0.02666666666666667
+    },
+    {
+      "task": "InsertPeg",
+      "suite": "Behavior",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 11,
+      "trials": 150,
+      "integrated_rate": 0.07333333333333333,
+      "task_majority_successes": 8,
+      "task_majority_rate": 0.05333333333333334,
+      "framesamp_successes": 8,
+      "framesamp_rate": 0.05333333333333334,
+      "projection_successes": 8,
+      "projection_rate": 0.05333333333333334,
+      "delta_vs_majority": 0.02,
+      "delta_vs_framesamp": 0.02,
+      "delta_vs_projection": 0.02
+    },
+    {
+      "task": "MoveCube",
+      "suite": "Behavior",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 122,
+      "trials": 150,
+      "integrated_rate": 0.8133333333333334,
+      "task_majority_successes": 125,
+      "task_majority_rate": 0.8333333333333334,
+      "framesamp_successes": 116,
+      "framesamp_rate": 0.7733333333333333,
+      "projection_successes": 125,
+      "projection_rate": 0.8333333333333334,
+      "delta_vs_majority": -0.02,
+      "delta_vs_framesamp": 0.04,
+      "delta_vs_projection": -0.02
+    },
+    {
+      "task": "PatternLock",
+      "suite": "Behavior",
+      "provider": "structured_trajectory_patternlock_v12",
+      "decision": "augment",
+      "successes": 141,
+      "trials": 150,
+      "integrated_rate": 0.94,
+      "task_majority_successes": 82,
+      "task_majority_rate": 0.5466666666666666,
+      "framesamp_successes": 82,
+      "framesamp_rate": 0.5466666666666666,
+      "projection_successes": 140,
+      "projection_rate": 0.9333333333333333,
+      "delta_vs_majority": 0.3933333333333333,
+      "delta_vs_framesamp": 0.3933333333333333,
+      "delta_vs_projection": 0.006666666666666667
+    },
+    {
+      "task": "PickHighlight",
+      "suite": "Referential",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 102,
+      "trials": 150,
+      "integrated_rate": 0.68,
+      "task_majority_successes": 110,
+      "task_majority_rate": 0.7333333333333333,
+      "framesamp_successes": 30,
+      "framesamp_rate": 0.2,
+      "projection_successes": 110,
+      "projection_rate": 0.7333333333333333,
+      "delta_vs_majority": -0.05333333333333334,
+      "delta_vs_framesamp": 0.48,
+      "delta_vs_projection": -0.05333333333333334
+    },
+    {
+      "task": "PickXtimes",
+      "suite": "Counting",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 115,
+      "trials": 150,
+      "integrated_rate": 0.7666666666666667,
+      "task_majority_successes": 118,
+      "task_majority_rate": 0.7866666666666666,
+      "framesamp_successes": 132,
+      "framesamp_rate": 0.88,
+      "projection_successes": 118,
+      "projection_rate": 0.7866666666666666,
+      "delta_vs_majority": -0.02,
+      "delta_vs_framesamp": -0.11333333333333333,
+      "delta_vs_projection": -0.02
+    },
+    {
+      "task": "RouteStick",
+      "suite": "Behavior",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 96,
+      "trials": 150,
+      "integrated_rate": 0.64,
+      "task_majority_successes": 96,
+      "task_majority_rate": 0.64,
+      "framesamp_successes": 96,
+      "framesamp_rate": 0.64,
+      "projection_successes": 96,
+      "projection_rate": 0.64,
+      "delta_vs_majority": 0.0,
+      "delta_vs_framesamp": 0.0,
+      "delta_vs_projection": 0.0
+    },
+    {
+      "task": "StopCube",
+      "suite": "Counting",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 67,
+      "trials": 150,
+      "integrated_rate": 0.44666666666666666,
+      "task_majority_successes": 73,
+      "task_majority_rate": 0.4866666666666667,
+      "framesamp_successes": 73,
+      "framesamp_rate": 0.4866666666666667,
+      "projection_successes": 73,
+      "projection_rate": 0.4866666666666667,
+      "delta_vs_majority": -0.04,
+      "delta_vs_framesamp": -0.04,
+      "delta_vs_projection": -0.04
+    },
+    {
+      "task": "SwingXtimes",
+      "suite": "Counting",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 96,
+      "trials": 150,
+      "integrated_rate": 0.64,
+      "task_majority_successes": 90,
+      "task_majority_rate": 0.6,
+      "framesamp_successes": 135,
+      "framesamp_rate": 0.9,
+      "projection_successes": 90,
+      "projection_rate": 0.6,
+      "delta_vs_majority": 0.04,
+      "delta_vs_framesamp": -0.26,
+      "delta_vs_projection": 0.04
+    },
+    {
+      "task": "VideoPlaceButton",
+      "suite": "Referential",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 42,
+      "trials": 150,
+      "integrated_rate": 0.28,
+      "task_majority_successes": 42,
+      "task_majority_rate": 0.28,
+      "framesamp_successes": 87,
+      "framesamp_rate": 0.58,
+      "projection_successes": 42,
+      "projection_rate": 0.28,
+      "delta_vs_majority": 0.0,
+      "delta_vs_framesamp": -0.3,
+      "delta_vs_projection": 0.0
+    },
+    {
+      "task": "VideoPlaceOrder",
+      "suite": "Referential",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 52,
+      "trials": 150,
+      "integrated_rate": 0.3466666666666667,
+      "task_majority_successes": 48,
+      "task_majority_rate": 0.32,
+      "framesamp_successes": 66,
+      "framesamp_rate": 0.44,
+      "projection_successes": 48,
+      "projection_rate": 0.32,
+      "delta_vs_majority": 0.02666666666666667,
+      "delta_vs_framesamp": -0.09333333333333334,
+      "delta_vs_projection": 0.02666666666666667
+    },
+    {
+      "task": "VideoRepick",
+      "suite": "Referential",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 47,
+      "trials": 150,
+      "integrated_rate": 0.31333333333333335,
+      "task_majority_successes": 47,
+      "task_majority_rate": 0.31333333333333335,
+      "framesamp_successes": 47,
+      "framesamp_rate": 0.31333333333333335,
+      "projection_successes": 47,
+      "projection_rate": 0.31333333333333335,
+      "delta_vs_majority": 0.0,
+      "delta_vs_framesamp": 0.0,
+      "delta_vs_projection": 0.0
+    },
+    {
+      "task": "VideoUnmask",
+      "suite": "Persistent",
+      "provider": "memer",
+      "decision": "bypass",
+      "successes": 121,
+      "trials": 150,
+      "integrated_rate": 0.8066666666666666,
+      "task_majority_successes": 124,
+      "task_majority_rate": 0.8266666666666667,
+      "framesamp_successes": 50,
+      "framesamp_rate": 0.3333333333333333,
+      "projection_successes": 124,
+      "projection_rate": 0.8266666666666667,
+      "delta_vs_majority": -0.02,
+      "delta_vs_framesamp": 0.47333333333333333,
+      "delta_vs_projection": -0.02
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "suite": "Persistent",
+      "provider": "framesamp",
+      "decision": "bypass",
+      "successes": 37,
+      "trials": 150,
+      "integrated_rate": 0.24666666666666667,
+      "task_majority_successes": 35,
+      "task_majority_rate": 0.23333333333333334,
+      "framesamp_successes": 35,
+      "framesamp_rate": 0.23333333333333334,
+      "projection_successes": 35,
+      "projection_rate": 0.23333333333333334,
+      "delta_vs_majority": 0.013333333333333334,
+      "delta_vs_framesamp": 0.013333333333333334,
+      "delta_vs_projection": 0.013333333333333334
+    }
+  ],
+  "score_acceptance_rule": "ACCEPT_COMPLETE_VALID_MATRIX_REGARDLESS_OF_SCORE",
+  "claim_boundary": "Same-host native Attempt-5 result. Frozen historical rows are paired comparators, not concurrent randomized controls. This creates no external-clean-room, organizer-heldout, leaderboard, SOTA, or real-robot claim."
+}

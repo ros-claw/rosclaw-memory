@@ -1,0 +1,61 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_prelaunch_verification.v1",
+  "generated_at": "2026-08-31T16:00:30+08:00",
+  "status": "PASS_ATTEMPT4_NEW_FORMAL_LAUNCH_AUTHORIZED",
+  "attempt": 4,
+  "parent_attempt": {
+    "attempt": 3,
+    "status": "TERMINAL_INFRASTRUCTURE_FAILURE_NO_RESUME_NO_SCORE",
+    "failure_evidence_sha256": "3a12be373406677374e288cdbccac0658e1107db58521b1965745b11c34afa12",
+    "outputs_reused": 0
+  },
+  "execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT4.EXECUTION.FROZEN.json",
+    "sha256": "2d0769e30e967036c1de47c7047cda4fafbb89c99135e85ca97a82834a242761",
+    "status": "ATTEMPT4_EXECUTION_FROZEN_BEFORE_OUTCOMES"
+  },
+  "offline_boot_qualification": {
+    "fresh_network_denied_processes": 2,
+    "network_violations": 0,
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0,
+    "receipt_sha256": "6090b614a282dba281a1e390ea86281184cdb04b3153b238e77a26e03b6a611e",
+    "evidence_sha256": "2690fba2b10955c57e85640a503ad4563c4bf0cb1c82d4e7eabd85acfb739c61"
+  },
+  "runtime_model_preflight": {
+    "path": "artifacts/smoke/integrated_full16_attempt4_prelaunch_model_preflight_v1/RUNTIME_MODEL_PREFLIGHT.json",
+    "sha256": "3cf13cdab884fa03858433e039af2e0c778a18100d96de68eabdf93e7142b7c4",
+    "status": "PASS_MODEL_TREES_BEFORE_FORMAL_OUTPUT",
+    "verified_model_tree_count": 4,
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0
+  },
+  "verification": {
+    "authority_tests": {
+      "passed": 137,
+      "failed": 0
+    },
+    "attempt4_targeted_tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "python_sources_compile": true,
+    "launcher_bash_syntax_valid": true,
+    "release_repo_diff_check": "PASS",
+    "policy_repo_diff_check": "PASS",
+    "formal_output_root_absent": true,
+    "formal_log_root_absent": true,
+    "frozen_policy_ports_unoccupied": true,
+    "attempt4_formal_branches_consumed": 0,
+    "scientific_outcome_values_read_or_aggregated": 0
+  },
+  "launch_discipline": {
+    "new_empty_output_and_log_roots": true,
+    "retry_replacement_backfill_authorized": false,
+    "attempt_mixing_authorized": false,
+    "scientific_protocol_model_weights_prompt_routing_schedule_changed": false,
+    "infrastructure_change_only": "Bind the already-frozen Qwen base model by exact local absolute path and fail closed before any remote metadata access.",
+    "shared_gpu_use_with_isaac_sim_authorized": true
+  },
+  "claim_boundary": "This receipt authorizes one new Attempt-4 formal execution. It contains no scientific outcome and does not rehabilitate or score Attempt-3."
+}

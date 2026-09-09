@@ -1,0 +1,83 @@
+{
+  "branch_count": 180,
+  "checks": {
+    "Q0_ALL_180_BRANCHES_UNIQUE_CONSUMED_AND_TERMINAL": true,
+    "Q1_ZERO_TECHNICAL_LOSS_RETRY_REPLACEMENT_OR_FORBIDDEN_ACCESS": true,
+    "Q2_AUTO8_AGGREGATE_STRICTLY_EXCEEDS_MEMER": false,
+    "Q3_PAIRED_RESCUES_STRICTLY_EXCEED_HARMS": false,
+    "Q4_ONE_SIDED_EXACT_P_LE_0_05": false,
+    "Q5_NO_SEED_LANE_WORSE_BY_MORE_THAN_2_OF_30": true,
+    "Q6_AUTO8_OVERALL_SUCCESS_RATE_AT_LEAST_0_80": false,
+    "Q7_FROZEN_BEFORE_QUALIFICATION_OUTCOMES": true
+  },
+  "claim_boundary": "A pass authorizes one task-specific VideoUnmask specialist in a new registry; it does not establish whole-benchmark SOTA, organizer-heldout performance, broad cross-task retrieval, or external clean-room reproduction.",
+  "decision": "DO_NOT_QUALIFY_SECOND_AUTHORITY_SPECIALIST",
+  "file_errors": [],
+  "freeze_sha256": "302c94b0f27f89b092372c6978ba50c49e9cc8ae39be278205fceef452ec7455",
+  "generated_at": "2026-08-27T13:39:43.374575+08:00",
+  "metrics": {
+    "auto8_minus_memer_rate": 0.0,
+    "auto8_minus_memer_successes": 0,
+    "auto8_success_rate": 0.7333333333333333,
+    "auto8_successes": 66,
+    "discordant_pairs": 36,
+    "harms": 18,
+    "memer_success_rate": 0.7333333333333333,
+    "memer_successes": 66,
+    "one_sided_exact_pvalue": 0.5660302997857798,
+    "per_seed": [
+      {
+        "auto8_minus_memer": -1,
+        "auto8_successes": 21,
+        "harms": 6,
+        "memer_successes": 22,
+        "policy_seed": 7,
+        "rescues": 5
+      },
+      {
+        "auto8_minus_memer": 1,
+        "auto8_successes": 23,
+        "harms": 6,
+        "memer_successes": 22,
+        "policy_seed": 42,
+        "rescues": 7
+      },
+      {
+        "auto8_minus_memer": 0,
+        "auto8_successes": 22,
+        "harms": 6,
+        "memer_successes": 22,
+        "policy_seed": 123,
+        "rescues": 6
+      }
+    ],
+    "rescues": 18,
+    "trials_per_condition": 90
+  },
+  "protocol_id": "videounmask_auto8_authority_qualification_v1",
+  "protocol_sha256": "0e105ff83d44fd16626e812473aa07ac3f496403cf4083e5b6fdf6ef9eacab49",
+  "registry_v2_authorized": false,
+  "schema_version": "rosclaw_memory.videounmask_authority_qualification_result.v1",
+  "seed_results": [
+    {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/outcomes/seed-7/SEED_RESULT.json",
+      "seed": 7,
+      "sha256": "9095d86815b02e60dfee841e868a3a843c524e2e03cdae6fca70af1541fa75fc",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/outcomes/seed-42/SEED_RESULT.json",
+      "seed": 42,
+      "sha256": "28bd7ea6f2c0b9fbddf59404f49e54da8d2e63906628f9ba1ba2187a579be919",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/outcomes/seed-123/SEED_RESULT.json",
+      "seed": 123,
+      "sha256": "08c4497d6ab4f52b04f1188ae7d00643ecca4ba4f05d01af3370c892194de84a",
+      "status": "COMPLETE"
+    }
+  ],
+  "status": "DO_NOT_QUALIFY_SECOND_AUTHORITY_SPECIALIST",
+  "unique_branch_count": 180
+}

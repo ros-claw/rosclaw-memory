@@ -1,0 +1,316 @@
+{
+  "bindings": {
+    "authority_registry": {
+      "path": "release/evidence-v1/selective_specialist_registry_v1.FROZEN.json",
+      "sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48"
+    },
+    "checkpoint_manifest": {
+      "path": "assets/checkpoints/patternlock_v1r1.manifest.json",
+      "sha256": "0edd60045ba494cd83ff2f1c3cf8a470717ccc8b1ff91d911b7d79e98624c2b3"
+    },
+    "durable_provider_bridge": {
+      "path": "src/rosclaw_memory/integrations/robomme/provider_bridge.py",
+      "sha256": "45a9b510dd49de3dc84f93f1b77799439e5c4a58b9d3abf08ad0ee8c87f5925d"
+    },
+    "environment_BinFill": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/BinFill.py",
+      "sha256": "8aea134ab670d23703bf01662df0a95a578a3b415918492b02522bc28a72cbb9"
+    },
+    "environment_ButtonUnmask": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/ButtonUnmask.py",
+      "sha256": "7fae02b3bd250a083b1b08ce3f088d8dc1ebba71de8d0ece879ed5f48aaa5615"
+    },
+    "environment_ButtonUnmaskSwap": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/ButtonUnmaskSwap.py",
+      "sha256": "d71057b3c66ef05e0bc0ed1c51753ddde41f34435910bef185d08c1f0913112d"
+    },
+    "environment_InsertPeg": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/InsertPeg.py",
+      "sha256": "06e3e58b842cf3d66d1c1fd0801d1ed510e91d6a88d4f8bdaa110ecb704339ff"
+    },
+    "environment_MoveCube": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/MoveCube.py",
+      "sha256": "1ebf42689c91dfd5ae9ea121e6ef80d9ee627608cb4ce4369dcdd46627fbbdea"
+    },
+    "environment_PatternLock": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PatternLock.py",
+      "sha256": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023"
+    },
+    "environment_PickHighlight": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PickHighlight.py",
+      "sha256": "f4201c641c2cbbb4e8830b59f5d989c93f3b0221906fd57e962dc4ef65cb228e"
+    },
+    "environment_PickXtimes": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PickXtimes.py",
+      "sha256": "9ceb2ee672bfea57e1b038b4a2d70b2eafcf6711c9903c461e8682ded673c30d"
+    },
+    "environment_RouteStick": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/RouteStick.py",
+      "sha256": "4a02a052be72971032df4a0f6cb1acdcf552abfc86d4de31762fe4e04a30472e"
+    },
+    "environment_StopCube": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/StopCube.py",
+      "sha256": "8e93578daafc119e586e1dec03ed4c46568f0519374ce82776e4da7627a2e32c"
+    },
+    "environment_SwingXtimes": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/SwingXtimes.py",
+      "sha256": "c16463e666a4783340b3dc96590c463061b01c466d0737f17af1c9f644517a92"
+    },
+    "environment_VideoPlaceButton": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoPlaceButton.py",
+      "sha256": "230add949c26d1f30e9730e681abea936e4028b02a10383dd4c13b41000e2422"
+    },
+    "environment_VideoPlaceOrder": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoPlaceOrder.py",
+      "sha256": "9f28936d7dec87c319fcd917a84a80eac87cb30687f4b9be88d092553e24e9fa"
+    },
+    "environment_VideoRepick": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoRepick.py",
+      "sha256": "e4f4a6856d85de42e25d17398afcc90595dd74e3f17328bff138772d1651ef3c"
+    },
+    "environment_VideoUnmask": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmask.py",
+      "sha256": "ffee21ff6946a96a22fdc2123b3d8d672a40f10010a6ef1c2b16c18156feeb75"
+    },
+    "environment_VideoUnmaskSwap": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmaskSwap.py",
+      "sha256": "dee98c4f048b4c3f3f7eb7ff1956a24efac41ee65d26140b872926bcf38fd34d"
+    },
+    "execution_freezer": {
+      "path": "scripts/freeze_selective_authority_integrated_full16_execution.py",
+      "sha256": "bf7dfdb8be83156cef48de65ac346f35653ddb23389c238cd9a813905eb5f6a2"
+    },
+    "gpu_environment_manifest": {
+      "path": "repro/manifests/patternlock_gpu_environment_v1.json",
+      "sha256": "234216ad9a0d770f24fe170efdfac5554ccac304e690a9091ddf8093b5faed3b"
+    },
+    "independent_auditor": {
+      "path": "scripts/audit_selective_authority_integrated_full16.py",
+      "sha256": "9df52e05241cdb6ccc91c3dca250fc39af48e0a1f723df0368610fa4fb682ce5"
+    },
+    "integrated_runner": {
+      "path": "src/rosclaw_memory/integrations/robomme/integrated_runner.py",
+      "sha256": "f3343c43862a17428218ef43982abb696e179f7fb20b45a7d1986e8f21fa18aa"
+    },
+    "lane_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_lane.py",
+      "sha256": "33817bde7bab01c6a15328d551bf7e832febbb4cf3778f54c110771b0f0fc15f"
+    },
+    "launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16.sh",
+      "sha256": "2fd7adadb4d3d85b06b5842800cbdc5be27e4285fd85b7864651c556205c4f96"
+    },
+    "official_client": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/eval.py",
+      "sha256": "766224fffeddcbdb7a043e67f8b7e2caca8cc3480e875f4058a073aab800c376"
+    },
+    "official_client_utils": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/utils.py",
+      "sha256": "46adc8118b02a79e40a3cc448b7dac6d418e69699cccf97095e301a8de45fdde"
+    },
+    "official_env_runner": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/env_runner.py",
+      "sha256": "57ab5cf4e42bdff12c6bd9bff93927f3e097b190e07dfe9622c1969104a4bd18"
+    },
+    "official_memer_api": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer.py",
+      "sha256": "679804a9d5feb13cfed56e3239c341f7881b61305086e958f2a3669d39279376"
+    },
+    "official_subgoal_predictor": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_predictor.py",
+      "sha256": "621dd6304b63e2aac62540189abbd01dbfbb6cfd101997b8fb07c2c709dc641f"
+    },
+    "patternlock_config": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/patternlock_official_test_selective_v1r1.json",
+      "sha256": "d5fc2b4fdda538c585b60c80875f0169198e28b369d3c1d775f9df13bff2d12b"
+    },
+    "patternlock_freeze": {
+      "path": "/code/rosclaw/rosclaw_memory/configs/robomme/patternlock_official_test_selective_v1r1.FROZEN.json",
+      "sha256": "a14db7e16f445e8b1d982585653d16a386b1960bf02b6bcc26ab77c9f91b7435"
+    },
+    "patternlock_predictor": {
+      "path": "/code/rosclaw/rosclaw_memory/scripts/memory_research/run_structured_trajectory_closed_loop_patternlock_screen_v9.py",
+      "sha256": "590becd60ff16cbd96f03b04f50705f47c4a1e6ef239a7c7094eb21b9a62ac38"
+    },
+    "patternlock_source_preflight": {
+      "path": "release/evidence-v1/PATTERNLOCK_OFFICIAL_TEST_SELECTIVE_V1R1_PREFLIGHT.json",
+      "sha256": "743a7f55948cd640a201927a4cc078c4d64d65ff2377e6e833fac1ae42eac6ce"
+    },
+    "policy_config": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/policy_config.py",
+      "sha256": "2c500e6ea1b42569fb3574994e9b5ca8c8cf7e9825f702744e5e66e2abdedcd1"
+    },
+    "policy_implementation": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/policy.py",
+      "sha256": "fd7852a99853908b388363094077b5c6ee550a8eb2779982bc52d61cdd7671c7"
+    },
+    "policy_server": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/scripts/serve_policy.py",
+      "sha256": "8174f5ba7dd8a0e84c0ad39315ec6617c1f30a1911b154c590f5d486a620163f"
+    },
+    "robomme_policy_implementation": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py",
+      "sha256": "03399267aaded399cc29fdc69d8e4a9d5d34b120b589f9202a79dc2c92ee88cb"
+    },
+    "runtime_providers": {
+      "path": "src/rosclaw_memory/integrations/robomme/runtime_providers.py",
+      "sha256": "3b5af6493af5df5268ef22e24c44eda0fbbc1f6c7750f4ff2b62a2ccb86d2fe2"
+    },
+    "scientific_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.FROZEN.json",
+      "sha256": "fd5bf75ad88f6f49f555dc09b69246f5a03ba155573f4078aaf67d9269377175"
+    },
+    "scientific_protocol": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.json",
+      "sha256": "0ec6563f3bff91c58a3025bb829a50b44548e2cdd54fd1313db0659892a50254"
+    },
+    "task_majority_mapping": {
+      "path": "configs/robomme/task_majority_v1_frozen.json",
+      "sha256": "3c7f9e7af617d39b12d0b19b7b384843df32d35545c96b1e8ad0c567f2986044"
+    },
+    "test_metadata_BinFill": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_BinFill_metadata.json",
+      "sha256": "eb5899cba506534b697c00f7be6991bd48126612db0ea09683048da2d8d85fdc"
+    },
+    "test_metadata_ButtonUnmask": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_ButtonUnmask_metadata.json",
+      "sha256": "11157cab24a6c510d508cae284f46d5c4bdeaeca721abe770ef01a7442074520"
+    },
+    "test_metadata_ButtonUnmaskSwap": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_ButtonUnmaskSwap_metadata.json",
+      "sha256": "e87e93d226ee452000a3680de64d642c76f6f58ec1536dc7c1b84ca630c9d928"
+    },
+    "test_metadata_InsertPeg": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_InsertPeg_metadata.json",
+      "sha256": "e452dc94c45119b17bc18ef5b74666e645879e94d54f9c3eb0c24e0298ee8b4b"
+    },
+    "test_metadata_MoveCube": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_MoveCube_metadata.json",
+      "sha256": "544c912f8e5010a79bf6fb8b2a63f9996ba1422d21fdacfd01f49d4f76e6a19e"
+    },
+    "test_metadata_PatternLock": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_PatternLock_metadata.json",
+      "sha256": "793903e2974e0b006c7ad5632fbff9f0242694b9b23dbee25126dd1a610043cf"
+    },
+    "test_metadata_PickHighlight": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_PickHighlight_metadata.json",
+      "sha256": "3addfb9bcd429d4a0fce55e7644563200ebb6aa6ecd4767879f0faa00be5663d"
+    },
+    "test_metadata_PickXtimes": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_PickXtimes_metadata.json",
+      "sha256": "ef90bad0a0879431ab949a8f74103c0056c968dc9b67de6131edc2649db5f912"
+    },
+    "test_metadata_RouteStick": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_RouteStick_metadata.json",
+      "sha256": "035056eb89c12b6e1680f751468050ad46b64b0fce96831915b06b4bbe13aba5"
+    },
+    "test_metadata_StopCube": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_StopCube_metadata.json",
+      "sha256": "51939196d43a2613ddee75f86177a00ba405fe3ed83139d88aafdd0dde52fa46"
+    },
+    "test_metadata_SwingXtimes": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_SwingXtimes_metadata.json",
+      "sha256": "bdfe0b23b54b369b340ac7ed2ea0ebcbab6a71dc6811e11cea987e686482afb8"
+    },
+    "test_metadata_VideoPlaceButton": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_VideoPlaceButton_metadata.json",
+      "sha256": "fee6e76497d6b65c4e5b0f562c5ec927b23c70fe6a767bdad2dcde84420621c9"
+    },
+    "test_metadata_VideoPlaceOrder": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_VideoPlaceOrder_metadata.json",
+      "sha256": "3e4f337b2f60312bfc8770fd5def22d1153f5fecb921b55796714cd95858d18e"
+    },
+    "test_metadata_VideoRepick": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_VideoRepick_metadata.json",
+      "sha256": "88bd7aec451c2633b87e55bf61a569435ac14322a0e94bf86e19bd6b0ee5ee78"
+    },
+    "test_metadata_VideoUnmask": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_VideoUnmask_metadata.json",
+      "sha256": "4f17d2506b048acbe3895408f44715ee3962ae4ae4ef12f0bf6f73f600938c9e"
+    },
+    "test_metadata_VideoUnmaskSwap": {
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_metadata/test/record_dataset_VideoUnmaskSwap_metadata.json",
+      "sha256": "f9e5bc38f6af1a236ce387345ac181abd9d25e217baef35b5c1263c6474addf2"
+    }
+  },
+  "claim_boundary": "This freezes same-host native Integrated Full16 execution before its outcomes. It does not claim an external clean-room or organizer result.",
+  "expected_branches": 2400,
+  "frozen_at": "2026-08-30T01:55:04.046486+08:00",
+  "historical_result_inputs_supplied_to_runner": 0,
+  "integrated_outcomes_before_execution_freeze": 0,
+  "launch_authorized": true,
+  "model_trees": {
+    "framesamp_policy_checkpoint": {
+      "file_count": 18,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/perceptual-framesamp-modul/79999",
+      "total_bytes": 11877152238,
+      "tree_sha256": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede"
+    },
+    "memer_adapter": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+      "total_bytes": 1307158867,
+      "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+    },
+    "qwen_base": {
+      "file_count": 29,
+      "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+      "total_bytes": 8887294194,
+      "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+    },
+    "symbolic_policy_checkpoint": {
+      "file_count": 19,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+      "total_bytes": 11549674596,
+      "tree_sha256": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+    }
+  },
+  "models": {
+    "action_chunk_horizon": 16,
+    "base_maximum_steps": 1300,
+    "dataset": "test",
+    "framesamp": "perceptual-framesamp-modul/79999",
+    "memer": "symbolic-grounded-subgoal/79999 + MemER checkpoint-1300",
+    "patternlock": "symbolic-grounded-subgoal/79999 + frozen V1R1 structured trajectory",
+    "patternlock_maximum_steps": 700
+  },
+  "overwrite_authorized": false,
+  "ports": {
+    "123": {
+      "framesamp": 8723,
+      "symbolic": 8823
+    },
+    "42": {
+      "framesamp": 8742,
+      "symbolic": 8842
+    },
+    "7": {
+      "framesamp": 8707,
+      "symbolic": 8807
+    }
+  },
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "provider_bridge_contract": {
+    "branch_consumed_before_provider_call": true,
+    "forbidden_outcome_or_evaluator_inputs": true,
+    "provider_receipts_content_addressed": true,
+    "terminal_error_is_not_retryable": true,
+    "trace_and_video_content_addressed": true
+  },
+  "repositories": {
+    "policy": {
+      "commit": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+      "dirty_at_freeze": true,
+      "note": "Relevant modified files are individually content-addressed.",
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning"
+    },
+    "robomme": {
+      "commit": "af4d14d5c1eaa4f731706b962d59b0f68a6758e7",
+      "dirty_at_freeze": false,
+      "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/third_party/robomme_benchmark"
+    }
+  },
+  "retry_replacement_backfill_authorized": false,
+  "schema_version": "rosclaw_memory.integrated_full16_execution_freeze.v1",
+  "status": "EXECUTION_FROZEN_BEFORE_OUTCOMES"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_monitor_freeze.v2",
+  "frozen_at": "2026-08-30T22:01:05+08:00",
+  "status": "FROZEN_LIVE_OUTCOME_BLIND_MONITOR_EXACT_ARGV",
+  "attempt": 3,
+  "execution_freeze_sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143",
+  "supersedes_monitor_freeze": {
+    "path": "artifacts/evidence/integrated_full16_attempt3_monitor_freeze_v1.json",
+    "sha256": "4b520f44b2095e763606d1a9dadb7a483cd7b8711d1aef84a52a7c265c9926f2",
+    "reason": "The V1 monitor used substring process matching. A simultaneous diagnostic shell containing the runner filename was counted as a third client. V2 requires an exact argv program basename; execution and receipt interpretation are unchanged."
+  },
+  "thresholds": {
+    "expected_branches": 2400,
+    "fd_hard_stop": 768,
+    "terminal_errors_allowed": 0,
+    "service_restarts_allowed": 0,
+    "monitor_cadence_hours": 4
+  },
+  "bindings": {
+    "monitor_source": {
+      "path": "scripts/monitor_integrated_full16_attempt3.py",
+      "sha256": "96844e493c2680e92ec575d56983057ae0dcd14ce7e82cc35492add75fa72bc6"
+    },
+    "monitor_tests": {
+      "path": "tests/authority/test_integrated_attempt3_monitor.py",
+      "sha256": "b85a973fb84d53f7690bc771eaed449fbb6f06733b123b0ab47a19ad110c216d"
+    },
+    "first_live_status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_STATUS.json",
+      "sha256": "19d0f752b9ad5892605456fa8a6360bf45196aace6cf0f5b33c9dd2afe2a9d56"
+    },
+    "first_live_integrity": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT3_LIVE_INTEGRITY.json",
+      "sha256": "b510e1ea539f105024f16fc5cf806d46506b98c1ce74082e43d3e073de57b4d6"
+    }
+  },
+  "first_live_verification": {
+    "status": "HEALTHY_RUNNING",
+    "consumed": 2,
+    "normal_terminal": 0,
+    "terminal_error": 0,
+    "integrated": 0,
+    "inflight": 2,
+    "real_simulator_client_processes": 2,
+    "maximum_client_open_file_descriptors": 129,
+    "integrity_status": "PASS_LIVE_INTEGRITY",
+    "resource_status": "PASS_RESOURCE_HEALTH",
+    "hard_failure_checks": [],
+    "service_restart_count": 0,
+    "monitor_tests_passed": 5,
+    "monitor_tests_failed": 0
+  },
+  "scientific_outcome_values_interpreted_or_aggregated": 0,
+  "scientific_metrics_computed": [],
+  "execution_source_or_behavior_changed": false,
+  "automatic_process_stop_start_retry_replace_backfill_or_cleanup": false,
+  "claim_boundary": "Operational monitoring correction only. Exact argv matching removes an observer false positive; no branch, provider, model, route, scientific field, threshold, or formal execution process is changed."
+}

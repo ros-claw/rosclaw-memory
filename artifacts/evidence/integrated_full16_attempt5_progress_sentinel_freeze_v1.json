@@ -1,0 +1,24 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_progress_sentinel_freeze.v1",
+  "generated_at": "2026-09-05T13:20:33+08:00",
+  "status": "FROZEN_ATTEMPT5_OUTCOME_BLIND_PROGRESS_SENTINEL",
+  "attempt": 5,
+  "stall_write_seconds": 900.0,
+  "reads_scientific_outcome_values": false,
+  "automatic_process_or_experiment_mutation": false,
+  "bindings": {
+    "sentinel": {
+      "path": "scripts/monitor_integrated_full16_attempt5_progress.py",
+      "sha256": "52813c015f9eb0aa8a31288f0125b775fd3359a6d2c713070609b1ae653005f0"
+    },
+    "live_monitor": {
+      "path": "scripts/monitor_integrated_full16_attempt5.py",
+      "sha256": "8ebd53e6ab32c683d851eb1e97e4ab631fe3f5d40e46f7142821e3083285d360"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT5.EXECUTION.FROZEN.json",
+      "sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06"
+    }
+  },
+  "claim_boundary": "Outcome-blind progress and stall supervision only. No scientific success field is opened, interpreted, aggregated, or reported."
+}

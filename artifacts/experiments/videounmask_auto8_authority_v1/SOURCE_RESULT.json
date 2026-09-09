@@ -1,0 +1,237 @@
+{
+  "branch_outcome_count": 0,
+  "contract_sha256": "fba13629243e7155ca6f6a8b41ac06f8e08c0ed290360bfd6c8e944e454c72ea",
+  "freeze_sha256": "179b5a73e752ae92b0507b9d9f8639b1bed3b7662bc8dd36ddd91a2c873beb89",
+  "generated_at": "2026-08-27T00:50:11.897116+08:00",
+  "metadata_sha256": "d9cb9fc4750508c1010a5a885f827dcf8e7c51232e1e8c11baf71dd824611270",
+  "oracle_or_hidden_state_access_count": 0,
+  "policy_action_count": 0,
+  "policy_model_load_count": 0,
+  "protocol_id": "videounmask_auto8_authority_source_v1",
+  "receipts": [
+    {
+      "arrays": "episode-00/source.npz",
+      "arrays_sha256": "ed421583b966c82c229319aa8e8f108641afe9256eca4d6c48147f599eb21970",
+      "episode": 0,
+      "manifest": "episode-00/source.json",
+      "manifest_sha256": "d6d52bac256800b337f5376b1973d3f28797bc38b777aac847841cba4c90560c"
+    },
+    {
+      "arrays": "episode-01/source.npz",
+      "arrays_sha256": "c55ee2922f6fd6fbe2375aec086f95c2e979d9f2d301d66b8962d019e7786385",
+      "episode": 1,
+      "manifest": "episode-01/source.json",
+      "manifest_sha256": "8ba27d063bf193a2e34b9f8eca5a865e5405f5bfa6d9e402f85e24e0b7beba86"
+    },
+    {
+      "arrays": "episode-02/source.npz",
+      "arrays_sha256": "1bf8be31a756d2ec1b8890bc68cbec7de7202554635f976df1e49ef10f1f6901",
+      "episode": 2,
+      "manifest": "episode-02/source.json",
+      "manifest_sha256": "bb5f201f44ca4c766d7440ed0835a6644ae51fc3bc0abcdd46692cc8641a2737"
+    },
+    {
+      "arrays": "episode-03/source.npz",
+      "arrays_sha256": "4903f07d447db6ffd37b58b6aabd7cb3a7e9625d856510a7dc0febb5b9d9989b",
+      "episode": 3,
+      "manifest": "episode-03/source.json",
+      "manifest_sha256": "17c379f36d13cab38ef1247ef74f010799910f10e2fdab35d5da710243298b14"
+    },
+    {
+      "arrays": "episode-04/source.npz",
+      "arrays_sha256": "1d2583dcd7f0cbad7b8dc832e77ffe02b47d4e6ad172a06bd4cc282898601523",
+      "episode": 4,
+      "manifest": "episode-04/source.json",
+      "manifest_sha256": "58121f5ac414aec4be0e3c8cebce08d2dec0f73d4f9787ddbb69aaa25bdc9dd9"
+    },
+    {
+      "arrays": "episode-05/source.npz",
+      "arrays_sha256": "03c24660d93fd856c9dfbff38092a1c6e9102300158f693193311f9bcb0101ce",
+      "episode": 5,
+      "manifest": "episode-05/source.json",
+      "manifest_sha256": "36e64b62f6569203c85606619ba371d8ceb7bc55727a7a40fe26a6a2c7ea2789"
+    },
+    {
+      "arrays": "episode-06/source.npz",
+      "arrays_sha256": "f81c59c1b5bcf872196123e6b15dcad4bd1e3b1395e952691ff8c733d8c9564c",
+      "episode": 6,
+      "manifest": "episode-06/source.json",
+      "manifest_sha256": "f732d5a928136bf7147b7735d1de535d338c2961a7ef7cd87697d4088e0e9bc8"
+    },
+    {
+      "arrays": "episode-07/source.npz",
+      "arrays_sha256": "fb8c816e4a7a3397c582c83d3566ac573cb79680521473f99b8213f316aca3a2",
+      "episode": 7,
+      "manifest": "episode-07/source.json",
+      "manifest_sha256": "0ddc71d47655f852df7d829f4a8b6992cf28fb6a3a3112eac69eae03a535c695"
+    },
+    {
+      "arrays": "episode-08/source.npz",
+      "arrays_sha256": "b4b3d7c156626e5e67a85ae1c492efafd36b926b2dc86c763a9678596e88299b",
+      "episode": 8,
+      "manifest": "episode-08/source.json",
+      "manifest_sha256": "77b778d4fd9b2b22d1035eb4ecae44666b6b01a8e7be1bfacae41df0b4ff71df"
+    },
+    {
+      "arrays": "episode-09/source.npz",
+      "arrays_sha256": "856076fcb57534d39419c68bd910b09cada8b09a2dc65ffeeb8a2646643383b9",
+      "episode": 9,
+      "manifest": "episode-09/source.json",
+      "manifest_sha256": "2d49d0ff4afaf93ab0a933acb98ddfa312865678936f80e1d70d2026f315df7e"
+    },
+    {
+      "arrays": "episode-10/source.npz",
+      "arrays_sha256": "572a6016bd254f7a88c6f2d6b574ad0b6ce0115ec9f3fbd6ec3e1247f6d4a6e9",
+      "episode": 10,
+      "manifest": "episode-10/source.json",
+      "manifest_sha256": "29984a585933d6e0eedc6e89c32d0ddc7cfb0ea585527f6d0bdfad9d908d786b"
+    },
+    {
+      "arrays": "episode-11/source.npz",
+      "arrays_sha256": "40b791ead89fd1c25f31721314d523e1fda218d9e6d1f8429396f8df20d289b8",
+      "episode": 11,
+      "manifest": "episode-11/source.json",
+      "manifest_sha256": "cbffec33022bcf7325b8c0d1ca65f3ef63c97b6fd959a9e4e8a412523f3c6a9c"
+    },
+    {
+      "arrays": "episode-12/source.npz",
+      "arrays_sha256": "41346cc2423832e701dc756bf72c37ebbeaf5225b1472a691fd6d99fcd4309ab",
+      "episode": 12,
+      "manifest": "episode-12/source.json",
+      "manifest_sha256": "51365a6cfb949d9e3e0350ced15627d976ae9ae192f0f727694e3577560ef0d3"
+    },
+    {
+      "arrays": "episode-13/source.npz",
+      "arrays_sha256": "499a2cb2bc50919ce3fa8021ab518451c97203a8409990b470c0f833643c9747",
+      "episode": 13,
+      "manifest": "episode-13/source.json",
+      "manifest_sha256": "a6425f7aa57adb840cb39339fe5bdcb056581eea6aa7796b8d1ae8a938f412d0"
+    },
+    {
+      "arrays": "episode-14/source.npz",
+      "arrays_sha256": "26d26601d484cdbfc1d64a46acdf9e35826d09940f3f88f19cfbf081767fb1d5",
+      "episode": 14,
+      "manifest": "episode-14/source.json",
+      "manifest_sha256": "737e9a7ce14d65e729541b3d4fcf7ab4d46f2bb20662a6b0c8bd0113f96be104"
+    },
+    {
+      "arrays": "episode-15/source.npz",
+      "arrays_sha256": "57de78eae9eeda86e417ff4e07f0e97d1f2263fd36b895bf7fc6c45a1bc6ccb1",
+      "episode": 15,
+      "manifest": "episode-15/source.json",
+      "manifest_sha256": "5ed79cc235368ef8eb4d4d6af3806912b0f4a3a5ec7f2869e61e9a87d98a8c35"
+    },
+    {
+      "arrays": "episode-16/source.npz",
+      "arrays_sha256": "4bba2962c5f95a606307db09a685bf3dfb03201c28fff742ba7cd305a59b8514",
+      "episode": 16,
+      "manifest": "episode-16/source.json",
+      "manifest_sha256": "fefca09289f39dfd93a71774a2f85024cddf1b6b83f5993361429ace9f8a146c"
+    },
+    {
+      "arrays": "episode-17/source.npz",
+      "arrays_sha256": "3f735528c86bb097bc4e7c45869239af9279f5e19f033084ef482305eb92f0eb",
+      "episode": 17,
+      "manifest": "episode-17/source.json",
+      "manifest_sha256": "6e4fa4629b7fd10102ebda71c85435356e0e97eeaee1deccb9f959b2f80bfc12"
+    },
+    {
+      "arrays": "episode-18/source.npz",
+      "arrays_sha256": "5636d460251ee3c7214134ac63a4377cf83849165e32ce879dda1b5cdc665348",
+      "episode": 18,
+      "manifest": "episode-18/source.json",
+      "manifest_sha256": "283f0bf9c57bc364f8e0062e3b1e77f2f259d2286bc03959cb6383e022b1c6c5"
+    },
+    {
+      "arrays": "episode-19/source.npz",
+      "arrays_sha256": "67d9e97616420d12d8a01411924a809d9e79c3ae710d1f44f7939c304bb9f3f5",
+      "episode": 19,
+      "manifest": "episode-19/source.json",
+      "manifest_sha256": "7d99759211ca8e4555f0c4e21712ed2ddff3a7bbea923676af036c5eb97281de"
+    },
+    {
+      "arrays": "episode-20/source.npz",
+      "arrays_sha256": "aa5c848760cd258100ee78e1f0da796bb317de0ba01d4cd1269cf717e685d659",
+      "episode": 20,
+      "manifest": "episode-20/source.json",
+      "manifest_sha256": "3408ec6aaa8e4d691a56c7dee6a92be926fcc6baac124654c49ff0a2bd3a1a68"
+    },
+    {
+      "arrays": "episode-21/source.npz",
+      "arrays_sha256": "4673dc124663e73b0707b4487ad2b8728e5498b49df2526071b4d4f5b8854fa3",
+      "episode": 21,
+      "manifest": "episode-21/source.json",
+      "manifest_sha256": "cda75352efd525cbc05948f4c4f53ddbfe6e1ad4847ae21bf874aa9b9a3dd350"
+    },
+    {
+      "arrays": "episode-22/source.npz",
+      "arrays_sha256": "97eab42ce583d78570cda72137dc3173ed98ba91701bdd2b139afb0ae28aa13e",
+      "episode": 22,
+      "manifest": "episode-22/source.json",
+      "manifest_sha256": "fd51a6b7e9249a0c6406f51a27168b1c13659dd3136ee1da48be785e89986a2f"
+    },
+    {
+      "arrays": "episode-23/source.npz",
+      "arrays_sha256": "1d3c749115e430dac5dec40ef70132e441f17aa6d0f7877f32ef23964cda1334",
+      "episode": 23,
+      "manifest": "episode-23/source.json",
+      "manifest_sha256": "6fec33658b7b63ccc5388ed8cac83a094c9fb5722ea66f989ad9d16d9152ed94"
+    },
+    {
+      "arrays": "episode-24/source.npz",
+      "arrays_sha256": "55d0a6961fbeb857b1fc06b13e24dcdc841213c686d07d9cb6ef742beb7ef42d",
+      "episode": 24,
+      "manifest": "episode-24/source.json",
+      "manifest_sha256": "9b62b5a87b3fc4941a6a57d3b8b6a6bd0290596b12a4eb782bddeaf3b24f7a19"
+    },
+    {
+      "arrays": "episode-25/source.npz",
+      "arrays_sha256": "d293d0e4563832bb763e1b66c634957fb87f264bc1b7be7732095e4035ea1fb7",
+      "episode": 25,
+      "manifest": "episode-25/source.json",
+      "manifest_sha256": "9672f4747e2cd89de3dff0e9d21ec8ee4b4cd0df652f859b284bafa120527514"
+    },
+    {
+      "arrays": "episode-26/source.npz",
+      "arrays_sha256": "05e5cb9b99ce650596c5c23a76f6daf595d8a1e9b1c6e1a32f50061de3f46d58",
+      "episode": 26,
+      "manifest": "episode-26/source.json",
+      "manifest_sha256": "75afdb0e4426f0a49150bde6ffa8a09510e2900ab123be2f2dab8a39b047af10"
+    },
+    {
+      "arrays": "episode-27/source.npz",
+      "arrays_sha256": "d22b81775755b7793bbecaec3d0f3c5ae267b591499cd760facb6de95f686137",
+      "episode": 27,
+      "manifest": "episode-27/source.json",
+      "manifest_sha256": "73dc2a6dcf0cf867a203842293f38847a68fc28b3f624bf17d88b6c4c8ca0546"
+    },
+    {
+      "arrays": "episode-28/source.npz",
+      "arrays_sha256": "ebb0c576f3468dedde8f18dd3eeb9c6ab5d1d5bcb7ac393fbe80cc25b200336f",
+      "episode": 28,
+      "manifest": "episode-28/source.json",
+      "manifest_sha256": "3b38c49e8277f9a0797fd64f11947f196ebe1bf107c0632909c016bc75bf12aa"
+    },
+    {
+      "arrays": "episode-29/source.npz",
+      "arrays_sha256": "cc634c75413f6f16058ab3063cec4a23e5fde45826503fabb969bb55ce2cf36c",
+      "episode": 29,
+      "manifest": "episode-29/source.json",
+      "manifest_sha256": "914278a33f2d42edab32aa61e3e4993e325f316c87b68ee21dbc0dc906372611"
+    }
+  ],
+  "runtime_receipt": {
+    "builder_dataset_enum": "train",
+    "generic_adapter": "robomme-blind-source-runtime-bound-v1",
+    "logical_source_split": "blind_v8_auto8_authority",
+    "metadata_path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/metadata/record_dataset_VideoUnmask_metadata.json",
+    "metadata_sha256": "d9cb9fc4750508c1010a5a885f827dcf8e7c51232e1e8c11baf71dd824611270",
+    "official_override_api_used": true,
+    "oracle_label_adapter": "canonical_integer_bbox_v2",
+    "override_metadata_root": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/metadata"
+  },
+  "schema_version": "rosclaw_memory.videounmask_authority_source_result.v1",
+  "source_reset_count": 30,
+  "status": "PASS_SOURCE_ONLY_CAPTURE",
+  "valid": true
+}

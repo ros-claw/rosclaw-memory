@@ -37,6 +37,21 @@ R0 and R1 audit historical evidence. R2, R3 and R4 generate new simulator
 outcomes. A lower or different R2/R3 score is retained and reported; it never
 overwrites the original 140/150 result.
 
+Integrated Full16 Attempt 5 is a separate same-host native execution track,
+not an R3 clean-room claim. It generated 2400/2400 unique terminal and
+integrated receipts from an empty attempt root, with 48/48 clean shards, three
+complete lanes, and zero technical error, retry, replacement, backfill,
+historical-result input, or earlier-attempt import. Its score is 1288/2400
+(53.67%). The exact pre-execution composition projection remains 1283/2400;
+the +0.21-point paired difference has cluster 95% CI [-1.17,+1.58].
+
+The Integrated result is bound by
+`artifacts/experiments/selective_authority_integrated_full16_v1_attempt5/INTEGRATED_RESULT_ATTEMPT5.json`,
+the Attempt 5 execution freeze, and the frozen-endpoint final analysis. Its
+3.7-GB native execution tree remains local and is not duplicated into Git;
+independent audit receipts and content identities bind the retained branch
+evidence.
+
 R2 completed on 2026-08-25 in one terminal attempt. It produced 150/150 unique
 terminal branch records, 150 traces and 150 videos with zero retry,
 replacement, backfill, forbidden model-input access or technical error. The
@@ -142,15 +157,33 @@ execution remains network-free and the checkpoint count remains 19.
 
 ## External R3 handoff
 
-R3 remains pending and requires a different clean host. The operator must:
+R3 remains pending and requires a different clean host. The authoritative
+score-blinded operator bundle is
+`artifacts/repro/handoff/r3_patternlock_blind_operator_kit_v3.tar.gz`
+(SHA-256
+`7b35ba01f79dee0487481d7e15eebcc5860be46070795675662f5cefcf61f518`).
+It contains no previous score, expected score, historical outcome or failure
+episode list. Earlier local kit versions remain append-only provenance and are
+superseded by v3.
 
-1. fresh-clone the final release commit/tag after it is created;
-2. verify the image archive SHA above, load it, and verify the image content ID;
-3. independently retrieve the 19-file checkpoint and pass the full SHA gate;
-4. expose no prior workspace, cache, public outcome, rollout or failure list;
+The handoff uses two stages. Before outcome sealing, the operator receives only
+the blinded kit, OCI archive and independent checkpoint retrieval instructions.
+The operator must:
+
+1. verify the image archive SHA above and load the exact image content ID;
+2. independently retrieve the 19-file checkpoint;
+3. expose no prior workspace, cache, public outcome, rollout or failure list;
+4. launch through `scripts/run_patternlock_gpu_container_r3.py`, which
+   independently checks the exact loaded image, all 19 checkpoint hashes and
+   the frozen base launcher before Docker starts, then seals
+   `R3_HOST_LAUNCH_VERIFICATION.json` beside the result;
 5. start the frozen 150-branch schedule once from an empty output directory;
-6. retain the observed result without algorithm retuning and sign
-   `REPRODUCIBILITY_CERTIFICATE.json` only after terminal validation.
+6. retain the observed result without algorithm retuning and seal the signed
+   operator attestation.
+
+Only after this blinded execution is sealed does the operator fresh-clone and
+resolve tag `v0.1.0rc1`, run the threshold-free external validator, compare the
+historical evidence, and populate `REPRODUCIBILITY_CERTIFICATE.json`.
 
 The annotated release-candidate tag `v0.1.0rc1` is the fresh-clone source
 identity for handoff. The certificate intentionally leaves its external
@@ -158,3 +191,9 @@ identity for handoff. The certificate intentionally leaves its external
 different host, records the commit, retains the observed result and signs the
 certificate. The R2 image/archive alone does not substitute for that clone
 identity.
+
+The first R3 target remains the 150-branch PatternLock image because it is the
+already hardened, portable GPU recipe. After that independent run, an external
+Integrated Full16 execution may use the Attempt 5 execution freeze and provider
+bridge, but it must receive its own different-host certificate and must not be
+described as covered by the PatternLock R3 certificate.

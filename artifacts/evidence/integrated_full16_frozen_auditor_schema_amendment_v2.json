@@ -1,0 +1,56 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_frozen_auditor_schema_amendment.v2",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "frozen_at": "2026-08-30T02:16:13+08:00",
+  "status": "FROZEN_SCHEMA_ONLY_AMENDMENT",
+  "execution_freeze_sha256": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999",
+  "frozen_auditor_path": "scripts/audit_selective_authority_integrated_full16.py",
+  "frozen_auditor_sha256": "9df52e05241cdb6ccc91c3dca250fc39af48e0a1f723df0368610fa4fb682ce5",
+  "amended_auditor_path": "scripts/audit_selective_authority_integrated_full16_schema_amended_v2.py",
+  "amended_auditor_sha256": "76577b832edd73c2d53435f8a5f3ae43997fbcc228becbdb58841b1368841b04",
+  "discovery_boundary": {
+    "consumed_branches": 6,
+    "terminal_branches": 4,
+    "terminal_errors": 0,
+    "expected_branches": 2400,
+    "aggregate_success_count_or_rate_computed": false,
+    "monitor_scientific_outcomes_inspected": 0
+  },
+  "defect": {
+    "field": "integrated receipt route.decision",
+    "runtime_serialization": {
+      "augment": "augment",
+      "bypass": "bypass",
+      "abstain": "abstain"
+    },
+    "frozen_auditor_expected_representation": {
+      "augment": "AUGMENT",
+      "bypass": "BYPASS",
+      "abstain": "ABSTAIN"
+    },
+    "root_cause": "The runner serializes MemoryAuthorityDecision.value while the frozen auditor compared enum names as uppercase string literals.",
+    "impact_if_unamended": "Every correctly routed branch would be reported as a frozen-route mismatch and the lowercase decision counters would fail the uppercase completion counters."
+  },
+  "amendment_scope": {
+    "allowed": [
+      "Compare route.decision against MemoryAuthorityDecision.value.",
+      "Count augment, bypass, and abstain using their serialized lowercase values.",
+      "Require the original frozen auditor's only errors to be the known route representation mismatch."
+    ],
+    "forbidden": [
+      "Change or suppress any non-route error from the frozen auditor.",
+      "Change provider identity, branch identity, hashes, technical-error handling, success values, thresholds, denominators, or scientific decisions.",
+      "Retry, replace, backfill, overwrite, or reorder any branch."
+    ]
+  },
+  "scientific_threshold_or_outcome_change": false,
+  "branch_execution_change": false,
+  "post_outcome_algorithm_change": false,
+  "original_auditor_retained": true,
+  "final_audit_contract": [
+    "Run and preserve the original frozen auditor result unchanged.",
+    "Run the bound schema-amended auditor only after the complete matrix.",
+    "Accept an amended PASS only if all 2400 original errors are exactly the known schema mismatch, no other original error exists, all 2400 lowercase routes match the frozen mapping, and every other original gate passes."
+  ],
+  "claim_boundary": "This is a transparent representation-only auditor amendment frozen after 4/2400 terminal branches and before any aggregate success metric was computed. It weakens the pre-outcome auditor claim and must be disclosed; it does not alter the running experiment or authorize a clean-room or organizer claim."
+}

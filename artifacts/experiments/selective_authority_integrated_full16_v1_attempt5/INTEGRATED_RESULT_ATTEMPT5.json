@@ -1,0 +1,115 @@
+{
+  "attempt": 5,
+  "authority_decisions": {
+    "augment": 150,
+    "bypass": 2250
+  },
+  "claim_boundary": "Same-host native Integrated Full16 Attempt 5. Scientific values are authorized only after all 2400 unique branches, 48 clean shards, three complete lanes, and zero technical errors pass.",
+  "errors": [],
+  "execution_freeze_sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06",
+  "execution_freeze_status": "ATTEMPT5_EXECUTION_FROZEN_BEFORE_OUTCOMES",
+  "expected_branches": 2400,
+  "historical_result_inputs_supplied": 0,
+  "per_seed": {
+    "123": {
+      "successes": 423,
+      "trials": 800
+    },
+    "42": {
+      "successes": 432,
+      "trials": 800
+    },
+    "7": {
+      "successes": 433,
+      "trials": 800
+    }
+  },
+  "per_task": {
+    "BinFill": {
+      "successes": 95,
+      "trials": 150
+    },
+    "ButtonUnmask": {
+      "successes": 115,
+      "trials": 150
+    },
+    "ButtonUnmaskSwap": {
+      "successes": 29,
+      "trials": 150
+    },
+    "InsertPeg": {
+      "successes": 11,
+      "trials": 150
+    },
+    "MoveCube": {
+      "successes": 122,
+      "trials": 150
+    },
+    "PatternLock": {
+      "successes": 141,
+      "trials": 150
+    },
+    "PickHighlight": {
+      "successes": 102,
+      "trials": 150
+    },
+    "PickXtimes": {
+      "successes": 115,
+      "trials": 150
+    },
+    "RouteStick": {
+      "successes": 96,
+      "trials": 150
+    },
+    "StopCube": {
+      "successes": 67,
+      "trials": 150
+    },
+    "SwingXtimes": {
+      "successes": 96,
+      "trials": 150
+    },
+    "VideoPlaceButton": {
+      "successes": 42,
+      "trials": 150
+    },
+    "VideoPlaceOrder": {
+      "successes": 52,
+      "trials": 150
+    },
+    "VideoRepick": {
+      "successes": 47,
+      "trials": 150
+    },
+    "VideoUnmask": {
+      "successes": 121,
+      "trials": 150
+    },
+    "VideoUnmaskSwap": {
+      "successes": 37,
+      "trials": 150
+    }
+  },
+  "process_isolation": {
+    "expected_shards": 48,
+    "fd_hard_stop": 768,
+    "maximum_observed_fd": 571,
+    "observed_shards": 48
+  },
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "provider_counts": {
+    "framesamp": 900,
+    "memer": 1350,
+    "structured_trajectory_patternlock_v12": 150
+  },
+  "replacement_count": 0,
+  "retry_count": 0,
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_result.v1",
+  "status": "PASS_INTEGRATED_FULL16_ATTEMPT5",
+  "success_rate": 0.5366666666666666,
+  "successes": 1288,
+  "technical_errors": 0,
+  "terminal_integrated_receipts": 2400,
+  "unique_branch_identities": 2400,
+  "valid": true
+}

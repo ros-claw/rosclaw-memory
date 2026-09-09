@@ -9,6 +9,7 @@ historical evidence is allowed to influence future physical action.
 
 | Frozen evidence | Result | Status |
 |---|---:|---|
+| Integrated Full16 Attempt 5 | **1288/2400 = 53.67%** | Verified same-host native execution |
 | RoboMME PatternLock public official-test | **140/150 = 93.33%** | Verified local task result |
 | PatternLock same-host GPU Docker R2 | **142/150 = 94.67%** | Verified rehearsal; not external clean-room |
 | Published descriptive non-oracle reference | 53.56% | Comparison only |
@@ -16,7 +17,9 @@ historical evidence is allowed to influence future physical action.
 | Selective Full16 | **1283/2400 = 53.46%** | Exact projection only |
 
 These are not organizer-heldout or official leaderboard scores. The selective
-Full16 number is a matched frozen composition, not an integrated Full16 run.
+Full16 projection remains a matched frozen composition; the separately executed
+Integrated Full16 result is 1288/2400. Its comparators are paired historical
+rows, not concurrent randomized controls.
 See [CLAIMS.md](docs/CLAIMS.md) before citing any number.
 
 ## Selective Memory Authority
@@ -74,13 +77,27 @@ the frozen base portfolio through `BYPASS`.
   on 146/150 paired branch keys. This is R2 evidence, not external clean-room.
 - **Entity/spatial memory is a second system case:** VideoUnmask official-val
   completed 138/180 with Correct Memory versus 0/180 with No Memory; its local
-  public-test result was 117/150. It is not registered as a v1 specialist.
+  public-test result was 117/150. In a later prospective competitive authority
+  gate, Auto8 tied MemER at 66/90 with 18 rescues and 18 harms (one-sided
+  p=.566), so it correctly remains outside registry v1.
 - **Portfolio diversity matters:** the frozen task-majority portfolio exceeded
   matched FrameSamp by 6.08 percentage points, clustered bootstrap 95% interval
   +3.29 to +8.92 points.
+- **The end-to-end Authority system now runs across Full16:** Attempt 5 completed
+  all 2400 branches at 1288/2400 with zero retry, replacement, backfill,
+  technical error, or prior-attempt import. It exceeds matched frozen FrameSamp
+  by 8.71 points (cluster 95% interval +5.71 to +11.71) and is within 0.21
+  points of the pre-execution composition projection (interval -1.17 to +1.58).
+  The latter comparison contains 142 gains and 137 harms, so aggregate
+  calibration must not be mistaken for branch replay.
 
-All values above are recomputed by one CPU-only command from committed branch
-artifacts; the command fails on changed denominators, hashes or claim status.
+The original v1 values are recomputed by the CPU-only evidence audit. The
+additive Attempt 5 auditor independently verifies the complete matrix,
+denominators, hashes, and claim boundary against the frozen analysis
+implementation. The VideoUnmask qualification auditor independently recomputes
+all 180 terminals and binds the non-promotion decision. The original v1 ledger
+remains immutable; the Attempt 5 final audit and analysis bind the later
+integrated evidence.
 
 ## Verify the science without a GPU
 
@@ -152,6 +169,7 @@ is documented in [`NOTICE`](NOTICE).
 - [Experiments](docs/EXPERIMENTS.md)
 - [Reproducibility](docs/REPRODUCIBILITY.md)
 - [R2 GPU rehearsal report](reports/r2_gpu_rehearsal_v1_20260825/ROSCLAW_MEMORY_R2_GPU_REHEARSAL_V1_20260825.html)
+- [Integrated Full16 final analysis](reports/final_two_tracks_20260830/integrated_full16_attempt5_final/INTEGRATED_FULL16_ATTEMPT5_FINAL_ANALYSIS.json)
 - [Claims](docs/CLAIMS.md)
 - [Limitations](docs/LIMITATIONS.md)
 - [RoboMME](docs/ROBOMME.md)

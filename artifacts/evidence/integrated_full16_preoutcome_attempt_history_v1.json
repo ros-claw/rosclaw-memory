@@ -1,0 +1,59 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_preoutcome_attempt_history.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "generated_at": "2026-08-30T02:00:00+08:00",
+  "scientific_protocol_changed": false,
+  "model_or_checkpoint_changed": false,
+  "routing_or_seed_schedule_changed": false,
+  "formal_output_root_exists_before_attempt_2": false,
+  "formal_branches_consumed_before_attempt_2": 0,
+  "formal_terminal_branches_before_attempt_2": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-08-27T13:45:20+08:00",
+      "terminated_at": "2026-08-27T13:48:40+08:00",
+      "execution_freeze_sha256": "bbd17f900f84309c3e38592b600f81e30875adc0a4090af0a6c011c878aadb74",
+      "launcher_sha256": "b18e18e3e0ad8f1f02fd7e0f19c9038df85c05e29b0ab80f56189b0547734125",
+      "formal_branches_consumed": 0,
+      "formal_terminal_branches": 0,
+      "status": "TERMINATED_PRE_OUTCOME_INFRASTRUCTURE_FAILURE",
+      "failure": "The symbolic seed-42 policy server exhausted GPU memory while loading the frozen checkpoint and before any formal client branch ran.",
+      "allocator_failure": "RESOURCE_EXHAUSTED while allocating 2415919104 bytes",
+      "archived_execution_freeze": "artifacts/evidence/integrated_full16_execution_freeze_attempt1_preoutcome_oom.json",
+      "archived_readiness": "artifacts/evidence/integrated_full16_readiness_attempt1_preoutcome_oom.json",
+      "archived_logs": "artifacts/logs/selective_authority_integrated_full16_v1_attempt1_preoutcome_oom"
+    },
+    {
+      "attempt": 2,
+      "execution_freeze_sha256": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999",
+      "launcher_sha256": "2fd7adadb4d3d85b06b5842800cbdc5be27e4285fd85b7864651c556205c4f96",
+      "status": "EXECUTION_FROZEN_BEFORE_OUTCOMES",
+      "infrastructure_only_change": {
+        "field": "XLA_PYTHON_CLIENT_MEM_FRACTION",
+        "from": 0.44,
+        "to": 0.30,
+        "reason": "Allow two frozen policy servers to coexist with the separately authorized Isaac Sim workload without changing policy outputs or benchmark semantics."
+      },
+      "prefreeze_policy_boot_test": {
+        "formal_or_public_episode_consumed": false,
+        "isaac_sim_remained_running": true,
+        "gpu": 0,
+        "framesamp_server_ready": true,
+        "symbolic_server_ready": true,
+        "observed_compute_memory_mib": {
+          "isaac_sim": 7533,
+          "framesamp_server": 14836,
+          "symbolic_server": 8478,
+          "remote_desktop": 266
+        }
+      },
+      "authority_tests": {
+        "passed": 31,
+        "failed": 0,
+        "command": "PYTHONPATH=src /data/conda/robomme/bin/python -m pytest -q tests/authority"
+      }
+    }
+  ],
+  "discipline_statement": "Attempt 2 is not a branch retry, replacement, backfill, or post-outcome algorithm change because attempt 1 terminated before creation of the formal output root and before any branch was consumed."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_live_integrity_monitor_freeze.v3",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "status": "FROZEN_OPERATIONAL_MONITOR_V3",
+  "frozen_at": "2026-08-30T02:44:12+08:00",
+  "pre_scientific_snapshot_boundary": {
+    "consumed_branches": 7,
+    "terminal_branches": 5,
+    "terminal_errors": 0,
+    "integrated_receipts": 5,
+    "scientific_outcome_values_interpreted_or_aggregated": 0
+  },
+  "content_bindings": {
+    "scripts/audit_integrated_full16_live_integrity.py": "51e265b830bb96f82c96a71c3bc7927840032121dc608ab09c6693d7668f216a",
+    "scripts/monitor_final_two_tracks.py": "80fcaef207f919428260575c3d8094a3c5665b45f5120b30285d6e619c81d94f",
+    "tests/authority/test_integrated_live_integrity_auditor.py": "9df4ceb0207829ae5da54cf2e1d7bfe4266815440acc7637a021591cd6306cd3"
+  },
+  "verification": {
+    "authority_test_count": 37,
+    "authority_test_failures": 0,
+    "live_snapshot_status": "PASS_LIVE_INTEGRITY",
+    "live_snapshot_integrity_issues": 0,
+    "live_snapshot_publication_warnings": 0,
+    "tamper_detection_tested": true,
+    "named_success_or_outcome_access_guard_tested": true
+  },
+  "scope": {
+    "scientific_protocol_change": false,
+    "branch_execution_change": false,
+    "model_or_checkpoint_change": false,
+    "authority_or_provider_route_change": false,
+    "outcome_or_threshold_change": false,
+    "retry_restart_replace_or_backfill_capability": false,
+    "final_scientific_auditor_change": false
+  },
+  "claim_boundary": "This content-addresses a concurrent operational integrity monitor added after 5/2400 terminal branches and before any scientific outcome aggregation. It hashes complete immutable receipts only to verify integrity, never accesses success or outcome by field name, computes no scientific metric, changes no running branch, and does not strengthen the pre-outcome freeze claim for the final scientific auditor."
+}

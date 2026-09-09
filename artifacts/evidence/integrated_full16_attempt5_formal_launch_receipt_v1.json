@@ -1,0 +1,84 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_formal_launch_receipt.v1",
+  "generated_at": "2026-09-05T13:28:17+08:00",
+  "status": "HEALTHY_ATTEMPT5_FORMAL_EXECUTION_LAUNCHED",
+  "attempt": 5,
+  "service": {
+    "unit": "rosclaw-integrated-full16-attempt5.service",
+    "started_at": "2026-09-05T13:24:27+08:00",
+    "main_pid": 340665,
+    "active_state": "active",
+    "sub_state": "running",
+    "restart_policy": "no",
+    "restart_count": 0,
+    "kill_mode": "control-group"
+  },
+  "launch_gate": {
+    "prelaunch_verification": {
+      "path": "artifacts/evidence/integrated_full16_attempt5_prelaunch_verification_v1.json",
+      "sha256": "d113f2e851da84334efb31a477c50f64c6f3b9eebff0092f4fa0d4d7fbe6a065",
+      "status": "PASS_ATTEMPT5_NEW_FORMAL_LAUNCH_AUTHORIZED"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT5.EXECUTION.FROZEN.json",
+      "sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06"
+    },
+    "runtime_model_preflight": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt5/RUNTIME_MODEL_PREFLIGHT.json",
+      "sha256": "e3102a84d578e16de008ad4fa55136a17de0ce261cdf06dbfc0dbb74baa73eab",
+      "verified_model_trees": 4,
+      "status": "PASS_MODEL_TREES_BEFORE_FORMAL_OUTPUT"
+    }
+  },
+  "initial_operational_snapshot": {
+    "observed_at": "2026-09-05T13:26:47.325883+08:00",
+    "status": "HEALTHY_RUNNING",
+    "expected_branches": 2400,
+    "consumed": 3,
+    "normal_terminal": 0,
+    "terminal_error": 0,
+    "integrated": 0,
+    "inflight": 3,
+    "per_seed_consumed": {
+      "7": 1,
+      "42": 1,
+      "123": 1
+    },
+    "all_six_policy_ports_ready": true,
+    "lane_supervisor_process_groups": 3,
+    "maximum_client_open_file_descriptors": 129,
+    "fd_hard_stop": 768,
+    "minimum_gpu_free_mib": 23075,
+    "integrity_status": "PASS_LIVE_INTEGRITY",
+    "resource_status": "PASS_RESOURCE_HEALTH",
+    "hard_failure_checks": [],
+    "attempt5_log_failure_signatures": 0
+  },
+  "monitoring": {
+    "monitor_status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT5_STATUS.json",
+      "sha256": "601ae28d01d9d3063ebee4b078b74079d6ae2dfd26a6c92766c059940180c3fb"
+    },
+    "progress_status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT5_PROGRESS_STATUS.json",
+      "sha256": "401bd02f88e4eda9af2515188198896c0dcfd0b61eff3734ccaf26ee0258cd59"
+    },
+    "heartbeat": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT5_HEARTBEAT.jsonl",
+      "sha256": "894ea270846e3d704e29dde986383d1155ed7725df055906073d343e1c191843",
+      "sequence": 1,
+      "tip_sha256": "9947a12092a3b210a342f7ff3996389b9383598a796f330e72c89124baa81f28"
+    },
+    "progress_interval_minutes": 15,
+    "full_monitor_interval_hours": 4,
+    "heartbeat_offset_after_full_monitor_minutes": 5
+  },
+  "scientific_boundary": {
+    "scientific_outcome_values_read_or_aggregated_for_attempt5": 0,
+    "partial_result_reporting_authorized": false,
+    "retry_replacement_backfill_or_resume_authorized": false,
+    "attempt_mixing_authorized": false,
+    "first_scientific_audit_gate": "2400 normal terminals, 2400 integrated receipts, 48 clean shards, three lane results, zero technical errors, and formal service exit"
+  },
+  "claim_boundary": "This is a same-host formal-launch and operational-health receipt, not an Integrated Full16 scientific result, external clean-room result, leaderboard result, SOTA claim, or real-robot claim."
+}

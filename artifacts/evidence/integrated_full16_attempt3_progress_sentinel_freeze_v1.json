@@ -1,0 +1,59 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt3_progress_sentinel_freeze.v1",
+  "status": "FROZEN_ATTEMPT3_OUTCOME_BLIND_PROGRESS_SENTINEL",
+  "frozen_at": "2026-08-30T22:41:16+08:00",
+  "attempt": 3,
+  "matrix_snapshot": {
+    "consumed_branches": 9,
+    "normal_terminal_branches": 7,
+    "terminal_errors": 0,
+    "integrated_receipts": 7,
+    "inflight_branches": 2
+  },
+  "stall_write_seconds": 900.0,
+  "long_terminal_gap_seconds": 3600.0,
+  "reads_scientific_outcome_values": false,
+  "automatic_process_or_experiment_mutation": false,
+  "bindings": {
+    "sentinel": {
+      "path": "scripts/monitor_integrated_full16_attempt3_progress.py",
+      "sha256": "19c48031541dc6a04497cc660ffbb96c43e48fc57b7f5b1cb091e1e4242da4a4"
+    },
+    "tests": {
+      "path": "tests/authority/test_integrated_attempt3_progress.py",
+      "sha256": "40c10587b657940fc05f554643a59538dede5ac7c96c7505cf42e2b398d461a1"
+    },
+    "live_monitor": {
+      "path": "scripts/monitor_integrated_full16_attempt3.py",
+      "sha256": "96844e493c2680e92ec575d56983057ae0dcd14ce7e82cc35492add75fa72bc6"
+    },
+    "monitor_freeze": {
+      "path": "artifacts/evidence/integrated_full16_attempt3_monitor_freeze_v2.json",
+      "sha256": "a2adf3b13381025f900b9b46050d1f43d57589dd73edbf8849d73e8bc32931ad"
+    },
+    "execution_freeze": {
+      "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+      "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+    }
+  },
+  "verification": {
+    "complete_authority_tests_passed": 129,
+    "complete_authority_tests_failed": 0,
+    "dedicated_progress_tests_passed": 5,
+    "invalid_receipt_content_not_parsed": true,
+    "stall_requires_stale_write_and_old_inflight_branch": true,
+    "long_branch_with_recent_writes_is_warning_only": true,
+    "complete_status_propagates": true,
+    "ast_guard_proves_no_named_success_or_outcome_access": true,
+    "python_compile_passed": true,
+    "diff_check_passed": true
+  },
+  "diagnostic_contract": {
+    "stall_alert_requires_no_output_write_for_seconds": 900.0,
+    "stall_alert_requires_inflight_branch_older_than_seconds": 900.0,
+    "long_terminal_gap_with_recent_writes_is_not_failure": true,
+    "eta_is_not_reported": true,
+    "reason_eta_not_reported": "The schedule changes from two concurrent lanes to one seed-123 lane and early task runtimes are not representative."
+  },
+  "claim_boundary": "Operational progress/stall evidence only. The sentinel observes filenames, mtimes, process/resource state, and the frozen live monitor; it reads no success value and cannot stop, start, retry, replace, backfill, or clean the formal experiment."
+}

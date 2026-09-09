@@ -21,4 +21,6 @@ The frozen v1 registry defaults to `BYPASS`. It contains one qualified entry:
 Failure of qualification returns `BYPASS`; unsafe runtime returns `ABSTAIN`.
 An unqualified specialist cannot inherit authority merely because retrieval is
 confident. VideoUnmask remains a mechanism/system demonstration in v1 and is
-not retrospectively added to the registry.
+not retrospectively added to the registry. Its later prospective competitive
+gate tied MemER at 66/90, with 18 rescues and 18 harms, and therefore failed the
+frozen admission rule; this result does not authorize a post-outcome retry.

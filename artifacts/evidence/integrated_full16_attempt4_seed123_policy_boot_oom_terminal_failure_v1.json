@@ -1,0 +1,190 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_terminal_failure.v1",
+  "generated_at": "2026-09-05T13:04:53+08:00",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "attempt": 4,
+  "status": "TERMINAL_ATTEMPT4_INVALID_INCOMPLETE_MATRIX",
+  "severity": "CRITICAL",
+  "claim_boundary": "Terminal infrastructure-failure evidence. Attempt 4 is incomplete and is not an Integrated Full16 scientific result. No branch-level scientific outcome receipt was opened during monitoring or failure diagnosis, no partial score is authorized, and no Attempt-4 branch may be retried, replaced, backfilled, resumed, or mixed into a later primary result.",
+  "execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT4.EXECUTION.FROZEN.json",
+    "sha256": "2d0769e30e967036c1de47c7047cda4fafbb89c99135e85ca97a82834a242761"
+  },
+  "service_failure": {
+    "unit": "rosclaw-integrated-full16-attempt4.service",
+    "failed_at": "2026-09-04T09:42:50.670+08:00",
+    "main_pid_during_execution": 2786691,
+    "main_exit_status": 1,
+    "restart_count": 0,
+    "systemd_result": "exit-code",
+    "systemd_terminal_recorded_at": "2026-09-04T09:42:53+08:00",
+    "systemd_cpu_time": "1w 14h 44min 43.947s",
+    "last_error": "policy server 8233 exited before port 8823 was ready"
+  },
+  "terminal_boundary_from_receipt_paths": {
+    "expected_branches": 2400,
+    "consumed": 1600,
+    "normal_terminal": 1600,
+    "terminal_error": 0,
+    "terminal_union": 1600,
+    "integrated": 1600,
+    "inflight_consumed_without_terminal": 0,
+    "clean_shards": 32,
+    "complete_lane_results": 2,
+    "per_seed": {
+      "7": {
+        "consumed": 800,
+        "normal_terminal": 800,
+        "terminal_error": 0,
+        "integrated": 800,
+        "clean_shards": 16,
+        "lane_finalized_at": "2026-09-04T09:20:07.124489454+08:00"
+      },
+      "42": {
+        "consumed": 800,
+        "normal_terminal": 800,
+        "terminal_error": 0,
+        "integrated": 800,
+        "clean_shards": 16,
+        "lane_finalized_at": "2026-09-04T09:41:13.430801517+08:00"
+      },
+      "123": {
+        "consumed": 0,
+        "normal_terminal": 0,
+        "terminal_error": 0,
+        "integrated": 0,
+        "branch_directories": 0,
+        "policy_boot_failed_before_formal_consumption": true
+      }
+    },
+    "duplicate_normal_and_error_terminal": 0,
+    "terminal_without_consumed": 0,
+    "zero_length_files": 0
+  },
+  "timeline": {
+    "seed_7_lane_finalized": "2026-09-04T09:20:07.124489454+08:00",
+    "seed_42_lane_finalized": "2026-09-04T09:41:13.430801517+08:00",
+    "seed_123_framesamp_server_listening_before": "2026-09-04T09:41:57.029255323+08:00",
+    "seed_123_symbolic_first_oom": "2026-09-04T09:42:36.129680+08:00",
+    "seed_123_symbolic_second_oom": "2026-09-04T09:42:46.265740+08:00",
+    "formal_service_failed": "2026-09-04T09:42:50.670+08:00"
+  },
+  "root_cause": {
+    "classification": "POLICY_SERVER_DESCENDANT_LIFECYCLE_LEAK_CAUSING_SEED123_BOOT_OOM",
+    "confidence": "HIGH_WITH_POST_FAILURE_PROCESS_SNAPSHOT_UNAVAILABLE",
+    "summary": "The frozen launcher started each policy server as a background subshell and recorded the subshell PID. Its phase-transition stop_current_servers function sent SIGTERM only to those recorded wrapper PIDs and waited only for those PIDs; it did not signal their descendant process groups. An isolated no-model reproduction of the same subshell-to-uv-run topology demonstrated that the uv child remains alive and is reparented to PID 1 after the recorded wrapper is killed. At the phase transition, the new seed-123 FrameSamp server restored successfully and listened on port 8723, while the new Symbolic server on the same GPU failed during checkpoint restoration with XLA RESOURCE_EXHAUSTED. The lifecycle defect and failure sequence jointly support leaked seed-7/42 policy descendants as the primary cause of the transient GPU-memory exhaustion.",
+    "direct_failure": {
+      "component": "seed-123 symbolic-grounded-subgoal policy server",
+      "stage": "Orbax checkpoint restore and jax.device_put",
+      "exception": "jaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 1207959552 bytes.",
+      "allocator_requests_bytes": [
+        1207959552,
+        2415919104
+      ],
+      "framesamp_server_ready": true,
+      "symbolic_server_ready": false
+    },
+    "process_lifecycle_reproduction": {
+      "performed_at": "2026-09-05T13:03:00+08:00",
+      "formal_models_or_simulator_used": false,
+      "formal_output_accessed_or_mutated": false,
+      "topology": "background subshell -> uv run -> Python sleep probe",
+      "observed_wrapper_pid": 327806,
+      "observed_uv_child_pid": 327809,
+      "child_survived_wrapper_sigterm": true,
+      "child_reparented_to_pid": 1,
+      "probe_cleanup_completed": true,
+      "conclusion": "Killing and waiting for only the recorded background-subshell PID is insufficient to terminate the launched uv process tree."
+    },
+    "supporting_negative_evidence": {
+      "seed_123_formal_branches_consumed": 0,
+      "terminal_error_receipts": 0,
+      "seed_7_and_seed_42_lane_finalization_clean": true,
+      "current_policy_or_formal_client_processes_after_systemd_cgroup_cleanup": 0,
+      "current_gpu_used_mib_after_cleanup": [
+        291,
+        11,
+        42,
+        10
+      ]
+    },
+    "residual_uncertainty": "The failed service was transient and systemd removed its cgroup after cleanup, so a /proc snapshot of the leaked production descendants at the exact OOM instant is unavailable. The direct launcher-semantics reproduction establishes the cleanup defect, while the logs establish the OOM; their causal linkage is strongly supported but not reconstructed from a contemporaneous production process tree."
+  },
+  "scientific_blinding_disclosure": {
+    "branch_level_outcome_receipts_read_during_monitoring_or_diagnosis": 0,
+    "scientific_metrics_computed_for_attempt4": [],
+    "partial_scientific_result_authorized": false,
+    "post_terminal_diagnostic_mistake": {
+      "occurred": true,
+      "description": "During preparation of this terminal receipt, a diagnostic command printed each completed lane-result JSON instead of only hashing it. This exposed one aggregate successes field from each of the two terminal lane summaries after Attempt 4 was already invalid and stopped.",
+      "aggregate_outcome_values_exposed": 2,
+      "branch_outcome_values_exposed": 0,
+      "values_reported_or_used_for_claims": false,
+      "values_used_for_algorithm_routing_prompt_model_or_threshold_changes": false,
+      "mitigation": "The values are omitted from this evidence and all reports. The next primary attempt must retain the exact frozen scientific protocol and behavior; only infrastructure lifecycle and prospectively frozen resource scheduling may change."
+    }
+  },
+  "terminal_monitor_bindings": {
+    "status": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT4_STATUS.json",
+      "sha256": "5ef3ee2b9ee0b2497bfdedc1cad335731f04893a3cdc1eabae200b1b39e2d136"
+    },
+    "progress": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT4_PROGRESS_STATUS.json",
+      "sha256": "34723d284f92abdc429cbb1cf052979a8ba011418d971d06929e02fc6711f18c"
+    },
+    "integrity": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT4_LIVE_INTEGRITY.json",
+      "sha256": "9e1935bd3aed8cffd102dbea66854c634477bff6bd6ccd151dd7b35982536319",
+      "status": "PASS_LIVE_INTEGRITY"
+    },
+    "heartbeat_ledger": {
+      "path": "artifacts/monitoring/INTEGRATED_FULL16_ATTEMPT4_HEARTBEAT.jsonl",
+      "sha256": "2055cf9298fb7de61453977c1db28b784cca7cf4618239a86b513a7f7c28791e",
+      "terminal_sequence": 31,
+      "terminal_tip_sha256": "7cbeb52e829e9547ae570714a6163b420a21bf7318c2c029c70662c6c6fd94b9"
+    }
+  },
+  "bindings": {
+    "launcher": {
+      "path": "scripts/launch_selective_authority_integrated_full16_attempt4.sh",
+      "sha256": "6bbf00f531c07ee0bc27e7941465d16c1f5931d40408303552496a2ac825e2ee"
+    },
+    "shard_runner": {
+      "path": "scripts/run_selective_authority_integrated_full16_shard_v3.py",
+      "sha256": "9fd13e86dc201190e1befc11c49a0ab80b8b572a20597b9dee122b1dce56efbc"
+    },
+    "seed_7_lane_finalizer_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt4/lane-finalize-seed-7.log",
+      "sha256": "0645797a8f55d3cca13a82e776a19a18e81530f217a037d3ae9e34d1c8810cc9"
+    },
+    "seed_42_lane_finalizer_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt4/lane-finalize-seed-42.log",
+      "sha256": "23ba3267016bafbdff0d3462585bc855e9e1bea50a567120138f19fe8ffd60a8"
+    },
+    "seed_123_framesamp_server_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt4/server-framesamp-seed-123.log",
+      "sha256": "175c303726a602869b0ed93a1cb467c193dc46f151b4ddb662def3e5a4079aad"
+    },
+    "seed_123_symbolic_server_log": {
+      "path": "artifacts/logs/selective_authority_integrated_full16_v1_attempt4/server-symbolic-seed-123.log",
+      "sha256": "9f096236fb9064cf7d9355037732440667a79b15be712261e56efd7b9b54b137"
+    },
+    "seed_7_lane_result": {
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1_attempt4/lane-results/seed-7.json",
+      "sha256": "fa788043d7eb059a950fee94d9b3fe905bd6555b8425683d663f96c16c2a24f1"
+    },
+    "seed_42_lane_result": {
+      "path": "artifacts/experiments/selective_authority_integrated_full16_v1_attempt4/lane-results/seed-42.json",
+      "sha256": "0d6cb9a661e0f2642f5c24a7767cacb1d3b7e910f014b80f7e44824a0c48cb4c"
+    }
+  },
+  "disposition": {
+    "attempt4_may_resume": false,
+    "seed123_only_continuation_primary_result_eligible": false,
+    "retry_replace_or_backfill_authorized": false,
+    "attempt_mixing_authorized": false,
+    "scientific_score_authorized": false,
+    "required_next_primary_run": "A separately versioned Attempt 5 from a new empty 0/2400 output root, after a process-group lifecycle fix, a no-model lifecycle regression test, a concurrent resource-capacity qualification, and a new execution freeze."
+  }
+}

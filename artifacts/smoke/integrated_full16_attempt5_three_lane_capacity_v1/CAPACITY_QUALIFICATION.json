@@ -1,0 +1,268 @@
+{
+  "claim_boundary": "Outcome-blind infrastructure qualification only. Six frozen policy servers and three frozen MemER engines were held concurrently; no simulator episode or formal branch was run.",
+  "failure": null,
+  "formal_branches_consumed": 0,
+  "formal_output_or_log_root_created": false,
+  "generated_at": "2026-09-05T13:12:48.138383+08:00",
+  "gpu_topology": {
+    "all_models_held_peak": [
+      {
+        "free_mib": 24437,
+        "index": 0,
+        "temperature_c": 39,
+        "total_mib": 49140,
+        "used_mib": 24105
+      },
+      {
+        "free_mib": 24717,
+        "index": 1,
+        "temperature_c": 39,
+        "total_mib": 49140,
+        "used_mib": 23825
+      },
+      {
+        "free_mib": 24681,
+        "index": 2,
+        "temperature_c": 41,
+        "total_mib": 49140,
+        "used_mib": 23853
+      },
+      {
+        "free_mib": 23063,
+        "index": 3,
+        "temperature_c": 39,
+        "total_mib": 49140,
+        "used_mib": 25480
+      }
+    ],
+    "baseline": [
+      {
+        "free_mib": 48252,
+        "index": 0,
+        "temperature_c": 33,
+        "total_mib": 49140,
+        "used_mib": 291
+      },
+      {
+        "free_mib": 48532,
+        "index": 1,
+        "temperature_c": 32,
+        "total_mib": 49140,
+        "used_mib": 11
+      },
+      {
+        "free_mib": 48491,
+        "index": 2,
+        "temperature_c": 34,
+        "total_mib": 49140,
+        "used_mib": 42
+      },
+      {
+        "free_mib": 48532,
+        "index": 3,
+        "temperature_c": 32,
+        "total_mib": 49140,
+        "used_mib": 10
+      }
+    ],
+    "clients": [
+      {
+        "engine_type": "PtEngine",
+        "gpu": 1,
+        "pid": 333659,
+        "process_group": 333659,
+        "ready": true,
+        "seed": 7
+      },
+      {
+        "engine_type": "PtEngine",
+        "gpu": 2,
+        "pid": 333660,
+        "process_group": 333660,
+        "ready": true,
+        "seed": 42
+      },
+      {
+        "engine_type": "PtEngine",
+        "gpu": 0,
+        "pid": 333661,
+        "process_group": 333661,
+        "ready": true,
+        "seed": 123
+      }
+    ],
+    "minimum_required_free_mib_after_all_nine_models": 14000,
+    "servers": [
+      {
+        "gpu": 0,
+        "label": "framesamp",
+        "pid": 331437,
+        "port": 8707,
+        "process_group": 331437,
+        "ready": true,
+        "seed": 7
+      },
+      {
+        "gpu": 1,
+        "label": "framesamp",
+        "pid": 331823,
+        "port": 8742,
+        "process_group": 331823,
+        "ready": true,
+        "seed": 42
+      },
+      {
+        "gpu": 2,
+        "label": "framesamp",
+        "pid": 332292,
+        "port": 8723,
+        "process_group": 332292,
+        "ready": true,
+        "seed": 123
+      },
+      {
+        "gpu": 3,
+        "label": "symbolic",
+        "pid": 332698,
+        "port": 8807,
+        "process_group": 332698,
+        "ready": true,
+        "seed": 7
+      },
+      {
+        "gpu": 3,
+        "label": "symbolic",
+        "pid": 333089,
+        "port": 8842,
+        "process_group": 333089,
+        "ready": true,
+        "seed": 42
+      },
+      {
+        "gpu": 3,
+        "label": "symbolic",
+        "pid": 333355,
+        "port": 8823,
+        "process_group": 333355,
+        "ready": true,
+        "seed": 123
+      }
+    ]
+  },
+  "logs": {
+    "client-memer-seed-123.log": "eb515e5e1d3640b4c4c1ad0c99b553887b85073651404caf0659b4014f8a3213",
+    "client-memer-seed-42.log": "eb515e5e1d3640b4c4c1ad0c99b553887b85073651404caf0659b4014f8a3213",
+    "client-memer-seed-7.log": "eb515e5e1d3640b4c4c1ad0c99b553887b85073651404caf0659b4014f8a3213",
+    "server-framesamp-seed-123.log": "5f296bc32bbe18391a12c709a667a4417247ad355d8aa3ef5ca08979582baaa5",
+    "server-framesamp-seed-42.log": "2cdf8aa897983ef7ad68c2f32e6c4922c68ca8b0744cea302866dff50af84dea",
+    "server-framesamp-seed-7.log": "f242ff7533fe9e56c0d1d128bb6dba32a49843fd404b36cfec56af027ba3675f",
+    "server-symbolic-seed-123.log": "1df6a2133dde83fee1b1c576f64ce716897b4bd8ab2b8b0a9d9cd49c846a4404",
+    "server-symbolic-seed-42.log": "4f77140bc85e982d988744a32d504cfc071f1978b6b4bc22882657f3dd11b85d",
+    "server-symbolic-seed-7.log": "edc4e3b831045ecec2e70c404814700226a23bff570d91e2e0ecbe3126334260"
+  },
+  "model_tree_sha256": {
+    "framesamp_policy_checkpoint": "5811ab9ea3c920b02c53d008aef41b8e6fe7f7be08099e3cc56f4bd1c9980ede",
+    "memer_adapter": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f",
+    "qwen_base": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6",
+    "symbolic_policy_checkpoint": "d74f5b317445ecb580dadd686c4820a0ac64ba4f2d0e4a169ec9a79c1b8f7058"
+  },
+  "parent_bindings": {
+    "attempt4_execution_freeze": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT4.EXECUTION.FROZEN.json",
+      "sha256": "2d0769e30e967036c1de47c7047cda4fafbb89c99135e85ca97a82834a242761"
+    },
+    "attempt4_terminal_failure": {
+      "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/evidence/integrated_full16_attempt4_seed123_policy_boot_oom_terminal_failure_v1.json",
+      "sha256": "7fd73c213fdf6ad76fdc07afa52ad419e2d299774537e1ca06270af165b099c6"
+    }
+  },
+  "process_lifecycle": {
+    "cleanup": [
+      {
+        "pid": 333661,
+        "process_group_alive_after_cleanup": false,
+        "return_code": -15,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 333660,
+        "process_group_alive_after_cleanup": false,
+        "return_code": -15,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 333659,
+        "process_group_alive_after_cleanup": false,
+        "return_code": -15,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 333355,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 333089,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 332698,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 332292,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 331823,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      },
+      {
+        "pid": 331437,
+        "process_group_alive_after_cleanup": false,
+        "return_code": 143,
+        "session_and_process_group_leader": true,
+        "sigkill_required": false,
+        "sigterm_sent_to_process_group": true
+      }
+    ],
+    "ports_free_after_cleanup": {
+      "8707": true,
+      "8723": true,
+      "8742": true,
+      "8807": true,
+      "8823": true,
+      "8842": true
+    },
+    "strategy": "one new POSIX session/process group per launched model"
+  },
+  "retry_replacement_or_backfill": 0,
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_capacity.v1",
+  "scientific_outcomes_read_or_computed": 0,
+  "status": "PASS_THREE_LANE_MODEL_CAPACITY_AND_PROCESS_GROUP_CLEANUP"
+}

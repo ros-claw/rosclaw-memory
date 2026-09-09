@@ -2,6 +2,12 @@
 
 > Generated from the independently recomputed evidence audit. The JSON ledger is the canonical machine-readable source.
 
+> **Historical-ledger notice (2026-09-09):** the table and canonical JSON hash
+> below are the immutable V1/RC1 ledger and intentionally still label Integrated
+> Full16 as future work. The later, additive Attempt 5 execution is complete and
+> is recorded after the historical table. Do not use the historical
+> `FUTURE_WORK` row as the current project status.
+
 | Experiment | Status | Result | Authorized position |
 |---|---|---:|---|
 | `formal_full16_portfolio_v1` | ESTABLISHED | 1225/2400 = 51.04% | 51.04% formal portfolio<br>44.96% matched FrameSamp<br>+6.08pp with CI strictly above zero |
@@ -23,3 +29,19 @@
 - No entry authorizes organizer-heldout, official leaderboard, whole-benchmark SOTA, or real-robot claims.
 
 Canonical JSON SHA-256: `fae7ada23d7c107548059fa30ea421e6a0e4b8780ccb8a08a8c929efbad14d39`
+
+## Additive Integrated Full16 Attempt 5 evidence
+
+| Experiment | Status | Result | Authorized position |
+|---|---|---:|---|
+| `selective_authority_integrated_full16_v1_attempt5` | `ESTABLISHED_SAME_HOST` | 1288/2400 = 53.67% | Complete actual integrated execution; +8.71pp versus frozen FrameSamp, +2.63pp versus frozen task-majority, and statistically indistinguishable from the pre-outcome 1283/2400 projection |
+
+The independent final audit records 2400/2400 scheduled, consumed, terminal,
+integrated and unique branches, with zero technical error, retry, replacement,
+backfill or imported historical outcome. The content-addressed additive release
+audit is
+`artifacts/experiments/selective_authority_integrated_full16_v1_attempt5/INTEGRATED_RESULT_ATTEMPT5.json`
+(SHA-256
+`9cc70caa595b966de08e412857148337a44e2d27967b09f9c938af7cd22f69b5`).
+This same-host result does not authorize an external clean-room, organizer-heldout,
+official leaderboard, whole-benchmark SOTA or real-robot claim.

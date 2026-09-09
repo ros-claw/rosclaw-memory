@@ -1,0 +1,55 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_lane_route_reconciliation_freeze.v1",
+  "status": "FROZEN_ROUTE_ONLY_RECONCILIATION_BEFORE_COMPLETE_MATRIX",
+  "frozen_at": "2026-08-30T03:42:00+08:00",
+  "matrix_snapshot": {
+    "consumed_branches": 15,
+    "terminal_branches": 13,
+    "terminal_errors": 0,
+    "integrated_receipts": 13,
+    "lane_result_files": 0,
+    "scientific_success_or_outcome_values_read_interpreted_or_aggregated": 0
+  },
+  "contract": {
+    "complete_matrix_gate": {
+      "consumed_branches": 2400,
+      "terminal_branches": 2400,
+      "terminal_errors": 0,
+      "integrated_receipts": 2400,
+      "lane_result_files": 3
+    },
+    "canonical_total_route_counts": {
+      "augment": 150,
+      "bypass": 2250,
+      "abstain": 0
+    },
+    "canonical_per_seed_route_counts": {
+      "augment": 50,
+      "bypass": 750,
+      "abstain": 0
+    },
+    "canonical_source": "2400 per-branch integrated receipts",
+    "raw_lane_route_counters_expected_zero_and_noncanonical": true,
+    "scientific_success_or_outcome_field_access": false,
+    "score_threshold": null,
+    "automatic_retry_restart_replace_backfill_or_runner_mutation": false
+  },
+  "content_bindings": {
+    "configs/robomme/selective_authority_integrated_full16_v1.EXECUTION.FROZEN.json": "a1c7351bad9c8ebf6c14a4cf90d75107860712ebaf1705645a652a6e1a67b999",
+    "artifacts/evidence/integrated_full16_lane_result_counter_schema_note_v1.json": "75775bd781343f124693cfbb41b4a970a46eba829f81ccd582bec9cb12f4a072",
+    "scripts/reconcile_integrated_full16_lane_route_counters.py": "24a1fdf0bb085ff0a719a2beb499bd544ed88eca0df3e39eef49ab960734158e",
+    "tests/authority/test_integrated_lane_route_reconciliation.py": "cb3356ad21033058cdaa7317fc64820bc090ee1416245bf679e7e0d4a12197fd"
+  },
+  "verification": {
+    "dedicated_tests_passed": 4,
+    "complete_authority_tests_passed": 58,
+    "complete_authority_tests_failed": 0,
+    "real_incomplete_matrix_status": "PENDING_COMPLETE_MATRIX_AND_LANE_RESULTS",
+    "real_incomplete_matrix_outcome_values_read": 0,
+    "synthetic_complete_receipt_reconciliation_passed": true,
+    "synthetic_canonical_route_mismatch_failed_closed": true,
+    "runtime_self_verifies_all_content_bindings": true,
+    "ast_guard_proves_no_named_success_or_outcome_field_access": true
+  },
+  "claim_boundary": "This program reconciles route representations only after complete execution. It cannot produce, inspect, repair, or select a scientific score."
+}

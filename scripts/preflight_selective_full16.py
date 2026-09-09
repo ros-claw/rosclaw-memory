@@ -72,19 +72,47 @@ def main() -> None:
 
     execution_path = root / freeze["execution_freeze_path"]
     execution = load(execution_path) if execution_path.is_file() else None
+    required_execution_bindings = {
+        "durable_provider_bridge",
+        "runtime_providers",
+        "lane_runner",
+        "launcher",
+        "independent_auditor",
+    }
+    required_model_trees = {
+        "framesamp_policy_checkpoint",
+        "symbolic_policy_checkpoint",
+        "memer_adapter",
+        "qwen_base",
+    }
+    execution_bindings = execution.get("bindings", {}) if execution else {}
+    model_trees = execution.get("model_trees", {}) if execution else {}
     execution_ready = bool(
         execution
         and execution.get("status") == "EXECUTION_FROZEN_BEFORE_OUTCOMES"
         and execution.get("launch_authorized") is True
-        and execution.get("provider_bridge_sha256")
-        and execution.get("robomme_commit")
-        and execution.get("checkpoint_tree_sha256")
+        and execution.get("integrated_outcomes_before_execution_freeze") == 0
+        and execution.get("historical_result_inputs_supplied_to_runner") == 0
+        and execution.get("retry_replacement_backfill_authorized") is False
+        and required_execution_bindings.issubset(execution_bindings)
+        and required_model_trees.issubset(model_trees)
+        and all(
+            len(str(execution_bindings[name].get("sha256", ""))) == 64
+            for name in required_execution_bindings
+        )
+        and all(
+            len(str(model_trees[name].get("tree_sha256", ""))) == 64
+            and Path(model_trees[name].get("path", "")).is_dir()
+            for name in required_model_trees
+        )
     )
     checks.append(
         {
             "name": "second_layer_execution_freeze",
             "passed": execution_ready,
             "path": freeze["execution_freeze_path"],
+            "execution_binding_count": len(execution_bindings),
+            "model_tree_count": len(model_trees),
         }
     )
     if not execution_ready:

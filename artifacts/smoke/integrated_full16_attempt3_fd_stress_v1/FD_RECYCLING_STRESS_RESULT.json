@@ -1,0 +1,172 @@
+{
+  "claim_boundary": "Non-formal train-split environment lifecycle stress only. It tests descriptor containment across fresh simulator processes and does not execute a policy or observe benchmark outcomes.",
+  "completed_environment_creations": 120,
+  "completed_process_shards": 3,
+  "dataset": "train",
+  "expected_process_shards": 3,
+  "fd_hard_stop": 768,
+  "generated_at": "2026-08-30T21:51:26.849322+08:00",
+  "maximum_worker_fd": 126,
+  "parent_fd_final": {
+    "device_descriptor_counts": {},
+    "nvidia_or_dri_descriptors": 0,
+    "open_file_descriptors": 4
+  },
+  "parent_fd_initial": {
+    "device_descriptor_counts": {},
+    "nvidia_or_dri_descriptors": 0,
+    "open_file_descriptors": 4
+  },
+  "policy_actions_executed": 0,
+  "policy_models_loaded": 0,
+  "process_shard_size": 40,
+  "requested_environment_creations": 120,
+  "schema_version": "rosclaw_memory.attempt3_fd_recycling_stress.v1",
+  "scientific_metrics_computed": [],
+  "status": "PASS_FD_RECYCLING_STRESS",
+  "task_id": "BinFill",
+  "terminal_outcomes_observed": 0,
+  "workers": [
+    {
+      "completed_environment_creations": 40,
+      "episode_offset": 0,
+      "fd_final": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "fd_initial": {
+        "device_descriptor_counts": {},
+        "nvidia_or_dri_descriptors": 0,
+        "open_file_descriptors": 4
+      },
+      "fd_maximum": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "status": "PASS",
+      "technical_error": null
+    },
+    {
+      "completed_environment_creations": 40,
+      "episode_offset": 40,
+      "fd_final": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "fd_initial": {
+        "device_descriptor_counts": {},
+        "nvidia_or_dri_descriptors": 0,
+        "open_file_descriptors": 4
+      },
+      "fd_maximum": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "status": "PASS",
+      "technical_error": null
+    },
+    {
+      "completed_environment_creations": 40,
+      "episode_offset": 80,
+      "fd_final": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "fd_initial": {
+        "device_descriptor_counts": {},
+        "nvidia_or_dri_descriptors": 0,
+        "open_file_descriptors": 4
+      },
+      "fd_maximum": {
+        "device_descriptor_counts": {
+          "/dev/dri/renderD128": 2,
+          "/dev/dri/renderD129": 2,
+          "/dev/dri/renderD130": 2,
+          "/dev/dri/renderD131": 2,
+          "/dev/nvidia-caps/nvidia-cap2": 1,
+          "/dev/nvidia-modeset": 2,
+          "/dev/nvidia-uvm": 2,
+          "/dev/nvidia0": 15,
+          "/dev/nvidia1": 10,
+          "/dev/nvidia2": 10,
+          "/dev/nvidia3": 39,
+          "/dev/nvidiactl": 12
+        },
+        "nvidia_or_dri_descriptors": 99,
+        "open_file_descriptors": 126
+      },
+      "status": "PASS",
+      "technical_error": null
+    }
+  ]
+}

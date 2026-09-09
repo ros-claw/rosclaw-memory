@@ -1,0 +1,77 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_attempt5_prelaunch_verification.v1",
+  "generated_at": "2026-09-05T13:23:45+08:00",
+  "status": "PASS_ATTEMPT5_NEW_FORMAL_LAUNCH_AUTHORIZED",
+  "attempt": 5,
+  "parent_attempt": {
+    "attempt": 4,
+    "status": "TERMINAL_ATTEMPT4_INVALID_INCOMPLETE_MATRIX",
+    "failure_evidence_sha256": "7fd73c213fdf6ad76fdc07afa52ad419e2d299774537e1ca06270af165b099c6",
+    "outputs_reused": 0
+  },
+  "execution_freeze": {
+    "path": "configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT5.EXECUTION.FROZEN.json",
+    "sha256": "b00f71b8d703a407fd95a3a12b058b535b077502acb66150a9efe948b7872f06",
+    "status": "ATTEMPT5_EXECUTION_FROZEN_BEFORE_OUTCOMES"
+  },
+  "capacity_qualification": {
+    "status": "PASS_THREE_LANE_MODEL_CAPACITY_AND_PROCESS_GROUP_CLEANUP",
+    "policy_servers_held_concurrently": 6,
+    "memer_engines_held_concurrently": 3,
+    "minimum_gpu_free_mib": 23063,
+    "required_minimum_gpu_free_mib": 14000,
+    "process_groups_cleaned": 9,
+    "sigkill_required": 0,
+    "ports_released": 6,
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0,
+    "receipt_sha256": "16e8b1b6d50d90e56c966023cf119581c4a68b0268fee1890c640aba7545f024"
+  },
+  "runtime_model_preflight": {
+    "path": "artifacts/smoke/integrated_full16_attempt5_prelaunch_model_preflight_v1/RUNTIME_MODEL_PREFLIGHT.json",
+    "sha256": "d6e0189b3697f049272357e7bba6c37019c308837c5a85be2b742b393bdf71c0",
+    "status": "PASS_MODEL_TREES_BEFORE_FORMAL_OUTPUT",
+    "verified_model_tree_count": 4,
+    "formal_branches_consumed": 0,
+    "scientific_outcomes_observed": 0
+  },
+  "verification": {
+    "authority_tests": {
+      "passed": 142,
+      "failed": 0,
+      "deselected": 1,
+      "deselected_reason": "The historical Attempt-4 prelaunch-only assertion requires its output root to remain absent after Attempt 4 ran; the other three tests in that frozen file passed and the file was not modified."
+    },
+    "attempt5_targeted_tests": {
+      "passed": 6,
+      "failed": 0,
+      "source_sha256": "d5d6719d7c83729e7e2340b4a7e556738d3aaf3b3f331e65242a2246740e54cf"
+    },
+    "python_sources_compile": true,
+    "launcher_and_lane_bash_syntax_valid": true,
+    "git_diff_check": "PASS",
+    "all_execution_freeze_bindings_match": true,
+    "outcome_blind_monitor_status": "PRELAUNCH_READY",
+    "outcome_blind_progress_status": "PRELAUNCH_READY",
+    "formal_output_root_absent": true,
+    "formal_log_root_absent": true,
+    "frozen_policy_ports_unoccupied": 6,
+    "available_code_bytes": 124244062208,
+    "available_data_bytes": 168915361792,
+    "attempt5_formal_branches_consumed": 0,
+    "scientific_outcome_values_read_or_aggregated_for_attempt5": 0
+  },
+  "launch_discipline": {
+    "new_empty_output_and_log_roots": true,
+    "retry_replacement_backfill_authorized": false,
+    "attempt_mixing_authorized": false,
+    "scientific_protocol_weights_prompts_routing_tasks_episodes_or_seeds_changed": false,
+    "infrastructure_changes_only": [
+      "Each policy server and lane supervisor is a separate POSIX session/process group and cleanup targets the entire group.",
+      "All three fixed seed lanes run concurrently under the prospectively qualified balanced GPU topology."
+    ],
+    "shared_gpu_use_with_isaac_sim_authorized": true,
+    "isaac_sim_stopped_or_reconfigured": false
+  },
+  "claim_boundary": "This receipt authorizes one new Attempt-5 same-host formal execution from an empty 0/2400 root. It contains no Attempt-5 scientific outcome and does not rehabilitate, resume, combine, or score Attempt 4."
+}

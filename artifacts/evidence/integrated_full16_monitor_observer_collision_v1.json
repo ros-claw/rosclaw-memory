@@ -1,0 +1,80 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_monitor_observer_collision.v1",
+  "recorded_at": "2026-08-30T20:59:50+08:00",
+  "status": "DISCLOSED_NON_SCIENTIFIC_TELEMETRY_OVERCOUNT",
+  "severity": "LOW",
+  "confidence": "HIGH_INFERRED_FROM_IMPLEMENTATION_AND_PROCESS_IDENTITY",
+  "affected_field": "runner_process_count",
+  "affected_heartbeat_sequence": 156,
+  "observation": {
+    "sequence_155": {
+      "entry_sha256": "3c4f710391e224287a53a06e1c190ddc2217ff38f5022172ba6a8b119dd6e1b6",
+      "consumed_branches": 174,
+      "terminal_branches": 172,
+      "runner_process_count": 2
+    },
+    "sequence_156_scheduled_heartbeat": {
+      "entry_sha256": "6bca2aa6e5d45402f6be114a0b2ca5d1adcc7345f7ff0debac0b47150c85dffb",
+      "previous_entry_sha256": "3c4f710391e224287a53a06e1c190ddc2217ff38f5022172ba6a8b119dd6e1b6",
+      "scheduled_at": "2026-08-30T20:58:01.906625+08:00",
+      "consumed_branches": 174,
+      "terminal_branches": 172,
+      "runner_process_count": 3,
+      "resource_status": "PASS_RESOURCE_HEALTH",
+      "scientific_outcome_values_read_interpreted_or_aggregated": 0,
+      "automatic_process_or_experiment_mutation": false
+    },
+    "sequence_157_next_terminal_heartbeat": {
+      "entry_sha256": "65ade7ade8555c146b211c17cc1061c0d87a23c35b87a2718029ead55a5a4074",
+      "previous_entry_sha256": "6bca2aa6e5d45402f6be114a0b2ca5d1adcc7345f7ff0debac0b47150c85dffb",
+      "recorded_at": "2026-08-30T20:58:13.400883+08:00",
+      "consumed_branches": 175,
+      "terminal_branches": 173,
+      "runner_process_count": 2,
+      "resource_status": "PASS_RESOURCE_HEALTH",
+      "scientific_outcome_values_read_interpreted_or_aggregated": 0,
+      "automatic_process_or_experiment_mutation": false
+    }
+  },
+  "formal_runner_identity": {
+    "service": "rosclaw-integrated-full16-v1.service",
+    "service_main_pid": 1200471,
+    "service_start": "2026-08-30T01:57:24+08:00",
+    "service_nrestarts": 0,
+    "lane_processes": [
+      {
+        "pid": 1202074,
+        "policy_seed": 7,
+        "start": "2026-08-30T01:59:27+08:00"
+      },
+      {
+        "pid": 1202943,
+        "policy_seed": 42,
+        "start": "2026-08-30T01:59:59+08:00"
+      }
+    ]
+  },
+  "cause_analysis": {
+    "classification": "OBSERVER_COMMAND_LINE_SUBSTRING_COLLISION",
+    "mechanism": "Both operational monitors count every /proc/*/cmdline containing the literal runner filename. The active outcome-blind watcher command line contained that same filename while querying for the two formal lane processes, so the scheduled monitor counted the watcher as a third runner.",
+    "monitor_final_two_tracks_sha256": "80fcaef207f919428260575c3d8094a3c5665b45f5120b30285d6e619c81d94f",
+    "monitor_integrated_full16_resources_sha256": "d3ab767506e4aa2f10988314bf993a9113b795f0fd52ed88a57a9784f44aed26",
+    "matching_rule": "count += int(needle in command)",
+    "independent_confirmation": "The systemd service cgroup and exact lane argv inspection identify exactly two formal lane PIDs. After the watcher exited, sequence 157 returned runner_process_count=2 without any service restart or lane replacement. The causal classification is an inference from these observations rather than a separately captured contemporaneous /proc snapshot at 20:57:01."
+  },
+  "impact": {
+    "experiment_execution": "NONE",
+    "scientific_results": "NONE",
+    "receipt_completeness_uniqueness_or_hashes": "NONE",
+    "resource_gate": "NONE; the gate requires at least one runner while incomplete and does not use the count as a scientific value.",
+    "audit_interpretation": "Sequence 156 proves liveness but its runner_process_count must not be interpreted as an exact process cardinality. Exact formal runner identity comes from the service cgroup and lane argv/PID evidence."
+  },
+  "response": {
+    "ledger_entries_preserved_unchanged": true,
+    "frozen_monitor_source_modified": false,
+    "experiment_or_process_mutation": false,
+    "scientific_outcome_values_read_interpreted_or_aggregated": 0,
+    "future_release_action": "After the formal matrix completes, replace substring counting with exact executable/argv matching and add a regression test in the next monitor version; do not alter the frozen in-flight monitor."
+  },
+  "claim_boundary": "Post-observation disclosure for one operational liveness telemetry overcount. It neither repairs nor rewrites the append-only ledger and makes no benchmark-performance claim."
+}

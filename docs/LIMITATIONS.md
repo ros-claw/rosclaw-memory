@@ -8,11 +8,20 @@
   pristine-first-access is not claimed.
 - ROSClaw-Memory is a frozen system/portfolio runtime, not a single generalist
   checkpoint. RoboMME's regular submission template requests one checkpoint.
-- Selective Full16 53.458% is an exact composition, not an integrated runner
-  execution. Its improvement over task-majority has a bootstrap interval whose
-  lower bound is zero.
-- VideoUnmask public test has no matched learned no-memory baseline and is not
-  authority-qualified under the v1 generated-holdout rule.
+- Selective Full16 53.458% is an exact pre-execution composition projection,
+  not the executed score. The separate Integrated Full16 Attempt 5 obtains
+  1288/2400 (53.67%).
+- Attempt 5 comparisons use exact matched task--episode--seed keys but frozen
+  historical rows, not concurrent randomized controls. Relative to projection,
+  aggregate agreement conceals 142 gains and 137 harms.
+- Four infrastructure-invalid attempts precede Attempt 5. None is mixed or
+  scored. Attempt 4 diagnosis exposed two aggregate outcome fields; values were
+  omitted and scientific behavior was unchanged.
+- VideoUnmask public test has no matched learned no-memory baseline. A separate
+  prospective 180-branch authority experiment used competitive MemER, but Auto8
+  tied it at 66/90 with 18 rescues and 18 harms and failed four frozen admission
+  gates. It is therefore not authority-qualified; this cohort cannot be reused
+  for post-outcome tuning.
 - Four PatternLock hard episode-majorities fail. Their frozen traces point to
   execution/progress/terminal sensitivity, but videos and geometry do not
   authorize a unique low-level causal diagnosis.

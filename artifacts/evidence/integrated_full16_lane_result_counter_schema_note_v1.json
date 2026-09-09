@@ -1,0 +1,80 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_lane_result_counter_schema_note.v1",
+  "status": "DISCLOSED_BEFORE_ANY_LANE_RESULT_PUBLICATION",
+  "detected_at": "2026-08-30T03:34:21+08:00",
+  "detection_snapshot": {
+    "consumed_branches": 15,
+    "terminal_branches": 13,
+    "integrated_receipts": 13,
+    "lane_result_files": 0,
+    "scientific_outcome_values_read_interpreted_or_aggregated": 0
+  },
+  "defect": {
+    "producer": "scripts/run_selective_authority_integrated_full16_lane.py",
+    "serialized_route_decision_values": [
+      "augment",
+      "bypass",
+      "abstain"
+    ],
+    "affected_summary_fields": [
+      "augment_count",
+      "bypass_count",
+      "abstain_count"
+    ],
+    "cause": "The per-branch receipt serializes the enum value in lowercase, while the lane-result convenience counters compare it with uppercase literals.",
+    "expected_effect": "Each completed lane-result convenience route counter will be zero even though its 800 per-branch receipts retain the correct lowercase route decisions.",
+    "unaffected_lane_fields": [
+      "status",
+      "policy_seed",
+      "expected_branches",
+      "terminal_branches",
+      "successes",
+      "technical_errors",
+      "execution_freeze_sha256",
+      "retry_count",
+      "replacement_count"
+    ]
+  },
+  "scientific_scope": {
+    "branch_execution_changed": false,
+    "branch_success_or_technical_error_changed": false,
+    "trajectory_trace_or_video_changed": false,
+    "authority_route_or_provider_changed": false,
+    "denominator_or_schedule_changed": false,
+    "retry_replacement_backfill_or_restart_authorized": false,
+    "final_scientific_statistic_changed": false
+  },
+  "canonical_interpretation": {
+    "lane_result_route_counters_are_canonical": false,
+    "canonical_route_source": "artifacts/experiments/selective_authority_integrated_full16_v1/receipts/seed-*/<task>/episode-*.json:route.decision",
+    "required_complete_matrix_counts": {
+      "augment": 150,
+      "bypass": 2250,
+      "abstain": 0
+    },
+    "final_consumers": [
+      "scripts/audit_selective_authority_integrated_full16_schema_amended_v2.py",
+      "scripts/analyze_integrated_full16_final_v1.py",
+      "scripts/finalize_integrated_full16_once.py",
+      "scripts/build_integrated_full16_final_report.py",
+      "paper/scripts/stage_integrated_full16_final_evidence.py"
+    ],
+    "final_consumers_read_lane_result_route_counters": false
+  },
+  "handling": {
+    "running_frozen_runner_edited": false,
+    "running_process_stopped_restarted_or_signaled": false,
+    "published_lane_results_to_be_overwritten": false,
+    "required_final_action": "Preserve the generated lane-result files unchanged, treat the three affected counters as non-canonical, independently recompute route counts from all 2400 per-branch receipts, and disclose this note in the final report and manuscript evidence audit."
+  },
+  "content_bindings": {
+    "scripts/run_selective_authority_integrated_full16_lane.py": "33817bde7bab01c6a15328d551bf7e832febbb4cf3778f54c110771b0f0fc15f",
+    "scripts/audit_selective_authority_integrated_full16.py": "9df52e05241cdb6ccc91c3dca250fc39af48e0a1f723df0368610fa4fb682ce5",
+    "scripts/audit_selective_authority_integrated_full16_schema_amended_v2.py": "76577b832edd73c2d53435f8a5f3ae43997fbcc228becbdb58841b1368841b04",
+    "scripts/analyze_integrated_full16_final_v1.py": "1c9f869ba9a184201f47a4295f8b9e6c4959d14ef9211028f5d8b638c4fa5c8d",
+    "scripts/finalize_integrated_full16_once.py": "3f4a7ec04e8754d541b10be3cc323b9ad0573279f3a128f61d307d2bc36177c8",
+    "scripts/build_integrated_full16_final_report.py": "cb673eff536bbcd69ec8645db841c6344a1db72694aedb9b7d0952fc81267880",
+    "paper/scripts/stage_integrated_full16_final_evidence.py": "778c8f398dd4cd89e5939b09742c422cf5ac997a442a500fde3bc619f2a5b662"
+  },
+  "claim_boundary": "This is a representation-only defect in three end-of-lane convenience counters. It is not a correction to any branch outcome, authority decision, provider execution, frozen protocol, or final statistical endpoint."
+}

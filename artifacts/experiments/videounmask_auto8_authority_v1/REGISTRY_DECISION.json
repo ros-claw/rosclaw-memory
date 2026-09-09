@@ -1,0 +1,16 @@
+{
+  "active_registry_remains": "/code/rosclaw/rosclaw_memory/rosclaw-memory/release/evidence-v1/selective_specialist_registry_v1.FROZEN.json",
+  "active_registry_sha256": "75caea5d62a1d2062dbc72f03b4a40ab60ab99a7a5b72967e7af64a145eebf48",
+  "generated_at": "2026-08-27T13:41:52.814148+08:00",
+  "post_outcome_gate_or_algorithm_change": false,
+  "qualification_decision": "DO_NOT_QUALIFY_SECOND_AUTHORITY_SPECIALIST",
+  "qualification_result_path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/QUALIFICATION_RESULT.json",
+  "qualification_result_sha256": "9f940188fae845c1673e31b423351a0f289250cd16aa3c94bdedcfd340ac4aed",
+  "qualification_seal_path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/experiments/videounmask_auto8_authority_v1/QUALIFICATION_RESULT.SEAL.json",
+  "qualification_seal_sha256": "4794697d8394e8db93bc858b27f8b2378e22a25a4e4ff4d200d77975596a176f",
+  "registry_path": null,
+  "registry_sha256": null,
+  "registry_v2_authorized": false,
+  "schema_version": "rosclaw_memory.authority_registry_decision.v2",
+  "status": "TERMINAL_DO_NOT_ADD_SECOND_SPECIALIST"
+}

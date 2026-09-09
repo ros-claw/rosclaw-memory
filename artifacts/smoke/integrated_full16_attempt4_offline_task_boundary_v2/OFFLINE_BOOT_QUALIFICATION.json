@@ -1,0 +1,757 @@
+{
+  "attempt3_execution_freeze": {
+    "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/configs/robomme/selective_authority_integrated_full16_v1.ATTEMPT3.EXECUTION.FROZEN.json",
+    "sha256": "c952de9c038836b1da605fb1437a6f70e14750cc11a7ba213191646b287ea143"
+  },
+  "base_model": {
+    "path": "/data/liruhao/starVLA/playground/Pretrained_model/Qwen3-VL-4B-Instruct",
+    "tree_sha256": "852f74cb3f71150ca60fa3dd5daad1d616ea5b79ddc734b1cab588ed050dded6"
+  },
+  "formal_branches_consumed": 0,
+  "fresh_processes": [
+    {
+      "duration_seconds": 14.249,
+      "label": "fresh_binfill_boot",
+      "network_syscall_violations": [],
+      "return_code": 0,
+      "status": "PASS",
+      "stderr": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.stderr.log",
+        "sha256": "3a81ff48a76bf5595e393fb861f49de5d58c6df168d28692273d90904fa498b3"
+      },
+      "stdout": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.stdout.log",
+        "sha256": "f47cdef6c8a57be934ee2a21fb631f382ad4f070744d3d56a02de5a7c7d37326"
+      },
+      "strace_files": [
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783309",
+          "sha256": "6ff8562af4c21fc5ca1ccbd259ffb22cc0ef2c8692ab8e436d5a3d32a38a0839"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783310",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783311",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783312",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783313",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783314",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783315",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783316",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783317",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783318",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783319",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783320",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783321",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783322",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783323",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783324",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783325",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783326",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783327",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783328",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783329",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783330",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783331",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783332",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783333",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783334",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783335",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783336",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783337",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783338",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783339",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783340",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783341",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783352",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783369",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783370",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783371",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783372",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783373",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783374",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783375",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783376",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783377",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783378",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783379",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783380",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783381",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783382",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783383",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783384",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783385",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783386",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783387",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783388",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783389",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783390",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783391",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783392",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783393",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783394",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783395",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783396",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783397",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783398",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783399",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783400",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783410",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783411",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783412",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783413",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783414",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783493",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783494",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783495",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783496",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783497",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783498",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783499",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783500",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783501",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783502",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783503",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783504",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783505",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783506",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_binfill_boot.strace.2783507",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        }
+      ]
+    },
+    {
+      "duration_seconds": 14.055,
+      "label": "fresh_buttonunmask_boot",
+      "network_syscall_violations": [],
+      "return_code": 0,
+      "status": "PASS",
+      "stderr": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.stderr.log",
+        "sha256": "11e7957e1e8096f467ce610a6112bf5e1329de39cbb06456a1fb2804b9639243"
+      },
+      "stdout": {
+        "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.stdout.log",
+        "sha256": "cdaae1b70b1db9a140a93d34cc3b0af722ad52a929ae49f519b50dc18f3e4fc2"
+      },
+      "strace_files": [
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783511",
+          "sha256": "3ba1b9a31be906886f1109463b2a6c5d21558f4e4a10ffe5906612aa4c104d7a"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783512",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783513",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783514",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783515",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783516",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783517",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783518",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783519",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783520",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783521",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783522",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783523",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783524",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783525",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783526",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783527",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783528",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783529",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783530",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783531",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783532",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783533",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783534",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783535",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783536",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783537",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783538",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783539",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783540",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783541",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783542",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783554",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783565",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783582",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783583",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783584",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783585",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783586",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783587",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783588",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783589",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783590",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783591",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783592",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783593",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783594",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783595",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783596",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783597",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783598",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783599",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783600",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783601",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783602",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783603",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783604",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783605",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783606",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783607",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783608",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783609",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783610",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783611",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783612",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783613",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783614",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783641",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783642",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783643",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783644",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783655",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783656",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783657",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783658",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783659",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783660",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783661",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783662",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783663",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783664",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783665",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783666",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783667",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783668",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        },
+        {
+          "path": "/code/rosclaw/rosclaw_memory/rosclaw-memory/artifacts/smoke/integrated_full16_attempt4_offline_task_boundary_v2/fresh_buttonunmask_boot.strace.2783669",
+          "sha256": "29d50c6fb633dc49972d8ca854afcecf7e4bb5f479cb870f89ccdf6ff854bf31"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-08-31T15:54:23.554124+08:00",
+  "memer_adapter": {
+    "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/runs/ckpts/vlm_subgoal_predictor/memer/grounded_subgoal/checkpoint-1300",
+    "tree_sha256": "c375b26076d5df130e42986b0d8fe0472b734ae70120e431d8b19d656f64726f"
+  },
+  "memer_api": {
+    "path": "/code/rosclaw_mme_vla_zero_ft/robomme_policy_learning/examples/robomme/subgoal_prediction/qwenvl/api_memer_local.py",
+    "sha256": "370326e71373ee35ddea9eb70274bcb042bdd0debd554d9808a4fc7bfced3cbe"
+  },
+  "network_policy": {
+    "proxy": "loopback rejection endpoint",
+    "python_socket_guard": "deny every non-loopback DNS lookup and connect",
+    "strace_assertion": "zero AF_INET/AF_INET6 connect or sendto syscalls"
+  },
+  "retry_or_replacement": false,
+  "schema_version": "rosclaw_memory.integrated_full16_attempt4_offline_boot.v1",
+  "scientific_outcomes_observed": 0,
+  "status": "PASS_TWO_FRESH_NETWORK_DENIED_MEMER_BOOTS",
+  "task_transition_simulated": [
+    "BinFill",
+    "ButtonUnmask"
+  ]
+}

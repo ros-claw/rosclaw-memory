@@ -1,0 +1,47 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_finalizer_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "status": "FROZEN_FINALIZER_BEFORE_COMPLETE_MATRIX",
+  "frozen_at": "2026-08-30T03:00:06+08:00",
+  "matrix_boundary_at_freeze": {
+    "consumed_branches": 10,
+    "terminal_branches": 8,
+    "terminal_errors": 0,
+    "integrated_receipts": 8,
+    "runner_process_count": 2,
+    "expected_branches": 2400
+  },
+  "scientific_outcomes_aggregated_at_freeze": 0,
+  "content_bindings": {
+    "scripts/finalize_integrated_full16_once.py": "3f4a7ec04e8754d541b10be3cc323b9ad0573279f3a128f61d307d2bc36177c8",
+    "tests/authority/test_integrated_finalizer.py": "db8f2598ec71d5088823c82f3b2b695125ae49504baead0ce5e4ef799fd9db01",
+    "scripts/audit_selective_authority_integrated_full16.py": "9df52e05241cdb6ccc91c3dca250fc39af48e0a1f723df0368610fa4fb682ce5",
+    "scripts/audit_selective_authority_integrated_full16_schema_amended_v2.py": "76577b832edd73c2d53435f8a5f3ae43997fbcc228becbdb58841b1368841b04",
+    "scripts/analyze_integrated_full16_final_v1.py": "1c9f869ba9a184201f47a4295f8b9e6c4959d14ef9211028f5d8b638c4fa5c8d",
+    "artifacts/evidence/integrated_full16_final_analysis_freeze_v1.json": "3551fdb4c0359dfb09f44bb2ca74b4afb5b5f4a06f129461fba1383e90e2af6c"
+  },
+  "completion_gate": {
+    "consumed_branches": 2400,
+    "terminal_branches": 2400,
+    "integrated_receipts": 2400,
+    "terminal_errors": 0,
+    "runner_process_count": 0
+  },
+  "ordered_actions_after_gate": [
+    "preserve or generate original frozen auditor result; exit 2 is expected only for the disclosed route-enum schema defect",
+    "run the frozen schema-only amended auditor and require PASS",
+    "run the frozen final analysis and accept the score whatever its value",
+    "content-address all three results in one finalization receipt"
+  ],
+  "score_threshold": null,
+  "automatic_retry_restart_replace_or_backfill": false,
+  "branch_execution_or_scientific_change": false,
+  "verification_at_freeze": {
+    "tests_passed": 2,
+    "tests_failed": 0,
+    "incomplete_invalid_json_not_parsed": true,
+    "terminal_error_fails_closed": true,
+    "idempotent_file_lock": true
+  },
+  "claim_boundary": "This finalizer was frozen after 8/2400 terminal receipts but before any integrated outcome aggregation. It is operational post-execution automation, not a pristine pre-outcome component. It cannot start or resume a runner, cannot retry or replace a branch, has no score gate, and does not create external clean-room, leaderboard, organizer-heldout, or real-robot evidence."
+}

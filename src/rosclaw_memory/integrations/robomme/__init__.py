@@ -9,6 +9,17 @@ from rosclaw_memory.integrations.robomme.integrated_runner import (
     IntegratedFull16Runner,
     ProviderRoute,
 )
+from rosclaw_memory.integrations.robomme.provider_bridge import (
+    FrozenProviderBridge,
+    ProviderResult,
+    RoboMMEBranchProvider,
+)
+from rosclaw_memory.integrations.robomme.runtime_providers import (
+    EpisodeProviderConfig,
+    EpisodeRolloutProvider,
+    PatternLockPredictorFactory,
+    PersistentMemERPredictor,
+)
 
 __all__ = [
     "ALLOWED_SEEDS",
@@ -17,5 +28,12 @@ __all__ = [
     "IntegratedBranchReceipt",
     "IntegratedBranchRequest",
     "IntegratedFull16Runner",
+    "FrozenProviderBridge",
+    "ProviderResult",
     "ProviderRoute",
+    "RoboMMEBranchProvider",
+    "EpisodeProviderConfig",
+    "EpisodeRolloutProvider",
+    "PatternLockPredictorFactory",
+    "PersistentMemERPredictor",
 ]

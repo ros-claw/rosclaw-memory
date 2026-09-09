@@ -1,0 +1,50 @@
+{
+  "schema_version": "rosclaw_memory.integrated_full16_resource_sentinel_freeze.v1",
+  "protocol_id": "selective_authority_integrated_full16_v1",
+  "status": "FROZEN_RESOURCE_SENTINEL_DURING_EXECUTION",
+  "frozen_at": "2026-08-30T03:30:05+08:00",
+  "matrix_snapshot": {
+    "consumed_branches": 14,
+    "terminal_branches": 12,
+    "terminal_errors": 0,
+    "integrated_receipts": 12,
+    "expected_branches": 2400
+  },
+  "content_bindings": {
+    "scripts/monitor_integrated_full16_resources.py": "d3ab767506e4aa2f10988314bf993a9113b795f0fd52ed88a57a9784f44aed26",
+    "tests/authority/test_integrated_resource_monitor.py": "3ddde4ed998d529d63d27e34698b7355d09f665c622e1b963a78e28fc129c74a"
+  },
+  "thresholds": {
+    "minimum_gpu_free_mib": 4096,
+    "maximum_gpu_temperature_c": 88,
+    "minimum_absolute_code_free_bytes": 10737418240,
+    "maximum_stale_zero_file_seconds": 600,
+    "storage_projection_safety_factor": 2
+  },
+  "initial_real_snapshot": {
+    "status": "PASS_RESOURCE_HEALTH",
+    "output_total_bytes": 158028330,
+    "active_workspace_count": 2,
+    "active_workspace_bytes": 134063513,
+    "terminal_branch_mean_bytes": 1974010.3333333333,
+    "projected_final_persistent_bytes": 4737901493,
+    "code_free_bytes": 36428238848,
+    "required_code_free_bytes": 10737418240,
+    "minimum_gpu_free_mib": 24901,
+    "maximum_gpu_temperature_c": 74,
+    "stale_zero_length_file_count": 0,
+    "seconds_since_latest_file_write": 5.873192071914673
+  },
+  "verification": {
+    "resource_monitor_tests_passed": 3,
+    "authority_tests_passed_before_freeze": 52,
+    "invalid_json_metadata_only_test": true,
+    "recent_vs_stale_zero_file_test": true,
+    "disk_and_gpu_alert_is_observational_only_test": true,
+    "lint_passed": true
+  },
+  "scientific_outcomes_read_at_freeze": 0,
+  "automatic_process_or_file_mutation": false,
+  "running_experiment_change": false,
+  "claim_boundary": "Operational resource telemetry only. Storage projection is a capacity estimate, not an experiment-duration or scientific-performance estimate. The sentinel cannot stop, start, retry, replace, backfill, or clean any branch."
+}
