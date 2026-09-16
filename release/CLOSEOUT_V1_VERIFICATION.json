@@ -1,0 +1,20 @@
+{
+  "status": "PASS_LOCAL_CLOSEOUT_VERIFICATION",
+  "date": "2026-09-16",
+  "scientific_freeze_sha256": "5d73c72380db5c8851288378f7823a8b4af63ccfec57393ede9e24727e526877",
+  "scientific_algorithm_changed": false,
+  "complete_builds_with_identical_archive_hashes": 2,
+  "local_tests": {"passed": 159, "skipped_optional": 2, "deselected_historical_prelaunch_only": 1},
+  "public_index_checkout_tests": {"passed": 46},
+  "extracted_public_evidence": {"integrated_receipts": 2400, "all_integrated_endpoints": "PASS_RECOMPUTED", "remaining_absent_bindings": "42 private paper files only"},
+  "blind_kit": "PASS_ALL_13_PAYLOAD_HASHES_AND_LAUNCHER_VALIDATOR_HELP",
+  "public_checkout_freeze": "PASS_PUBLIC_SUBSET; private paper and unextracted receipt absence explicitly disclosed",
+  "reviewer_stress_test": "PASS_FOR_ACCURATE_DISCLOSURE; internal editorial review only",
+  "paper": "LOCAL_ONLY_NOT_SUBMITTED",
+  "external_r3": "READY_FOR_EXTERNAL_EXECUTION",
+  "organizer": "PREPARED_NOT_SENT",
+  "public_archives": {
+    "rosclaw-memory-evidence-v1.tar.gz": "2ffdbe27321ab254ad346bc527da2d63b0738f895149f461741c6f5b9aa43c8a",
+    "rosclaw-memory-r3-blind-kit-v1.tar.gz": "6bc17aff237d5d1a21bc80c004691f46865016b306dcf1d57b321e63abee9d28"
+  }
+}

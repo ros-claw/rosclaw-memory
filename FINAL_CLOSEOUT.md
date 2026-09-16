@@ -1,6 +1,6 @@
 # Final Closeout
 
-> **Do not optimize the benchmark anymore. Freeze the science, reproduce it independently, package the exact evidence and code, and make ROSClaw-Memory auditable by someone who was not involved in its development.**
+> **ROSClaw-Memory v1 research is complete. Do not optimize the benchmark further. Freeze the scientific behavior, strengthen the paper’s positioning and closest-work analysis, make every claim independently auditable, prepare the different-host R3 and organizer-controlled validation paths, release the exact code/evidence package, and submit.**
 
 ## Current gate
 
@@ -19,14 +19,24 @@
   until an external operator resolves that tag and signs the R3 result.
 - Clean-room independent execution: pending external host/operator.
 - Organizer validation: package prepared, not sent or accepted.
-- Integrated Full16: protocol and common runner frozen; concrete provider bridge
-  and execution freeze missing, so preflight is blocked and no integrated result
-  exists. This is not a paper blocker.
+- Integrated Full16: Attempt 5 completed 2400/2400 branches, scoring 1288/2400.
+  Attempts 1–4 remain preserved; no branch was imported into Attempt 5.
+- Prospective VideoUnmask: Auto8 and MemER both 66/90, 18 rescues / 18 harms;
+  candidate rejected and registry unchanged.
+- Final build: `make paper-release`; local outputs under `release/local-closeout-v1`.
+- Final scientific identity: `ROSCLAW_MEMORY_SCIENTIFIC_FREEZE_V1.json`.
+- Paper publication remains local-only under the owner's instruction.
 
-Release tag policy: `v0.1.0rc1` before clean-room PASS; `v0.1.0` only after a
+Release tag policy: preserve `v0.1.0rc1`, add `v0.1.0-rc2` for local closeout;
+`paper-submission-v1` is a local tag binding the private manuscript digest.
+`evidence-v1` binds the additive scientific freeze. `v0.1.0` only after a
 content-addressed reproduction certificate is complete.
 
-The validated final technical report is
+The rc2 source/evidence closeout tag retains runtime/package version 0.1.0rc1
+byte-for-byte: it does not silently replace the frozen GPU image or policy code.
+Publication metadata records the rc2 envelope, not a new scientific algorithm.
+
+The historical packaging report is
 `reports/final_closeout_v3_20260824/ROSCLAW_MEMORY_FINAL_CLOSEOUT_V3_20260824.html`.
 
 The subsequent completed same-host GPU R2 execution and paired reproducibility

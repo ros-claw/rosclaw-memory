@@ -2,7 +2,7 @@
 
 **Evidence-Grounded Selective Memory for Physical AI**
 
-ROSClaw-Memory is a memory runtime for embodied agents that governs when
+Memory conditioning is an intervention. ROSClaw-Memory governs when
 historical evidence is allowed to influence future physical action.
 
 > **Relevance ≠ Utility ≠ Authority**
@@ -12,15 +12,40 @@ historical evidence is allowed to influence future physical action.
 | Integrated Full16 Attempt 5 | **1288/2400 = 53.67%** | Verified same-host native execution |
 | RoboMME PatternLock public official-test | **140/150 = 93.33%** | Verified local task result |
 | PatternLock same-host GPU Docker R2 | **142/150 = 94.67%** | Verified rehearsal; not external clean-room |
-| Published descriptive non-oracle reference | 53.56% | Comparison only |
-| Frozen Full16 task-majority portfolio | **1225/2400 = 51.04%** | Verified |
-| Selective Full16 | **1283/2400 = 53.46%** | Exact projection only |
+| PatternLock generated hard: correct | **18/24** | Qualification mechanism control |
+| Same events, reversed order | **0/24** | Negative mechanism control |
+| Wrong-session memory | **0/24** | Negative identity control |
 
 These are not organizer-heldout or official leaderboard scores. The selective
 Full16 projection remains a matched frozen composition; the separately executed
 Integrated Full16 result is 1288/2400. Its comparators are paired historical
 rows, not concurrent randomized controls.
 See [CLAIMS.md](docs/CLAIMS.md) before citing any number.
+
+## Memory can hurt
+
+| Generic Hybrid smoke arm | Successes |
+|---|---:|
+| Control | 9/30 |
+| Memory rerank | 5/30 |
+| Memory fallback | 5/30 |
+
+Each memory arm has one rescue and five harms on matched branches. This small
+experiment rejects the operational continuation gate; it does not estimate a
+universal population effect.
+
+## Authority can reject
+
+| Prospective VideoUnmask arm | Successes |
+|---|---:|
+| Auto8 candidate | 66/90 |
+| Competitive MemER | 66/90 |
+
+With 18 rescues and 18 harms, the frozen decision is `DO_NOT_QUALIFY`.
+Registry v1 remains unchanged. No retuning on this cohort is authorized.
+
+The scientific behavior is frozen. See [submission readiness](SUBMISSION_READINESS.md),
+[reproduction](REPRODUCIBILITY.md), and [organizer package](submission/robomme/).
 
 ## Selective Memory Authority
 

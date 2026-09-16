@@ -1,0 +1,483 @@
+{
+  "comparison_scope": "paired historical; not concurrent randomized",
+  "integrated": {
+    "authority_decisions": {
+      "augment": 150,
+      "bypass": 2250
+    },
+    "comparisons": {
+      "exact_composition_projection": {
+        "comparator": "projection_only_1283_of_2400",
+        "comparator_successes": 1283,
+        "delta_rate": 0.0020833333333333333,
+        "delta_successes": 5,
+        "exact_mcnemar_two_sided_p": 0.810790822396576,
+        "integrated_successes": 1288,
+        "paired_cluster_bootstrap": {
+          "ci_95": [
+            -0.011666666666666667,
+            0.01583333333333333
+          ],
+          "cluster_count": 800,
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "observed_delta": 0.002083333333333332,
+          "replicates": 10000,
+          "seed": 20260830
+        },
+        "paired_table": {
+          "both_failure": 975,
+          "both_success": 1146,
+          "integrated_gain": 142,
+          "integrated_harm": 137
+        },
+        "trials": 2400
+      },
+      "frozen_task_majority": {
+        "comparator": "frozen_task_majority_1225_of_2400",
+        "comparator_successes": 1225,
+        "delta_rate": 0.02625,
+        "delta_successes": 63,
+        "exact_mcnemar_two_sided_p": 0.000762615935886885,
+        "integrated_successes": 1288,
+        "paired_cluster_bootstrap": {
+          "ci_95": [
+            0.009166666666666667,
+            0.0425
+          ],
+          "cluster_count": 800,
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "observed_delta": 0.02625,
+          "replicates": 10000,
+          "seed": 20260830
+        },
+        "paired_table": {
+          "both_failure": 973,
+          "both_success": 1086,
+          "integrated_gain": 202,
+          "integrated_harm": 139
+        },
+        "trials": 2400
+      },
+      "matched_framesamp": {
+        "comparator": "matched_framesamp_1079_of_2400",
+        "comparator_successes": 1079,
+        "delta_rate": 0.08708333333333333,
+        "delta_successes": 209,
+        "exact_mcnemar_two_sided_p": 2.054296758010259e-15,
+        "integrated_successes": 1288,
+        "paired_cluster_bootstrap": {
+          "ci_95": [
+            0.05708333333333334,
+            0.11708333333333332
+          ],
+          "cluster_count": 800,
+          "cluster_unit": "task_episode_retaining_three_seed_triplet",
+          "observed_delta": 0.08708333333333332,
+          "replicates": 10000,
+          "seed": 20260830
+        },
+        "paired_table": {
+          "both_failure": 868,
+          "both_success": 835,
+          "integrated_gain": 453,
+          "integrated_harm": 244
+        },
+        "trials": 2400
+      }
+    },
+    "operational_steps": {
+      "count": 2400,
+      "maximum": 1301,
+      "mean": 346.65875,
+      "median": 227.0,
+      "p95": 1301.0
+    },
+    "overall": {
+      "rate": 0.5366666666666666,
+      "successes": 1288,
+      "trials": 2400,
+      "wilson_95": [
+        0.5166739941047394,
+        0.5565421488959492
+      ]
+    },
+    "per_provider": {
+      "framesamp": {
+        "rate": 0.3188888888888889,
+        "successes": 287,
+        "trials": 900,
+        "wilson_95": [
+          0.2892658896050828,
+          0.35005138576602557
+        ]
+      },
+      "memer": {
+        "rate": 0.6370370370370371,
+        "successes": 860,
+        "trials": 1350,
+        "wilson_95": [
+          0.6110312335363657,
+          0.6622651687782009
+        ]
+      },
+      "structured_trajectory_patternlock_v12": {
+        "rate": 0.94,
+        "successes": 141,
+        "trials": 150,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      }
+    },
+    "per_route": {
+      "augment": {
+        "rate": 0.94,
+        "successes": 141,
+        "trials": 150,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      },
+      "bypass": {
+        "rate": 0.5097777777777778,
+        "successes": 1147,
+        "trials": 2250,
+        "wilson_95": [
+          0.4891228325906604,
+          0.5303993923767614
+        ]
+      }
+    },
+    "per_seed": {
+      "123": {
+        "rate": 0.52875,
+        "successes": 423,
+        "trials": 800,
+        "wilson_95": [
+          0.4941048127068992,
+          0.5631204019112745
+        ]
+      },
+      "42": {
+        "rate": 0.54,
+        "successes": 432,
+        "trials": 800,
+        "wilson_95": [
+          0.5053543911069884,
+          0.5742632987965575
+        ]
+      },
+      "7": {
+        "rate": 0.54125,
+        "successes": 433,
+        "trials": 800,
+        "wilson_95": [
+          0.506605427988722,
+          0.5755003147243098
+        ]
+      }
+    },
+    "per_suite": {
+      "Behavior": {
+        "rate": 0.6166666666666667,
+        "successes": 370,
+        "trials": 600,
+        "wilson_95": [
+          0.5771380492953796,
+          0.654710887134757
+        ]
+      },
+      "Counting": {
+        "rate": 0.6216666666666667,
+        "successes": 373,
+        "trials": 600,
+        "wilson_95": [
+          0.5822034687931601,
+          0.6595818506268394
+        ]
+      },
+      "Persistent": {
+        "rate": 0.5033333333333333,
+        "successes": 302,
+        "trials": 600,
+        "wilson_95": [
+          0.46343287218454526,
+          0.54319138314203
+        ]
+      },
+      "Referential": {
+        "rate": 0.405,
+        "successes": 243,
+        "trials": 600,
+        "wilson_95": [
+          0.3664460144054968,
+          0.4447627087871065
+        ]
+      }
+    },
+    "per_task": {
+      "BinFill": {
+        "rate": 0.6333333333333333,
+        "successes": 95,
+        "trials": 150,
+        "wilson_95": [
+          0.5537823804885079,
+          0.7062255543466717
+        ]
+      },
+      "ButtonUnmask": {
+        "rate": 0.7666666666666667,
+        "successes": 115,
+        "trials": 150,
+        "wilson_95": [
+          0.6928421847843321,
+          0.827173684886027
+        ]
+      },
+      "ButtonUnmaskSwap": {
+        "rate": 0.19333333333333333,
+        "successes": 29,
+        "trials": 150,
+        "wilson_95": [
+          0.13811889170191843,
+          0.2638628581771686
+        ]
+      },
+      "InsertPeg": {
+        "rate": 0.07333333333333333,
+        "successes": 11,
+        "trials": 150,
+        "wilson_95": [
+          0.041438815160384994,
+          0.12653579336704038
+        ]
+      },
+      "MoveCube": {
+        "rate": 0.8133333333333334,
+        "successes": 122,
+        "trials": 150,
+        "wilson_95": [
+          0.7434428016958636,
+          0.8675758451668085
+        ]
+      },
+      "PatternLock": {
+        "rate": 0.94,
+        "successes": 141,
+        "trials": 150,
+        "wilson_95": [
+          0.8899102291652979,
+          0.9681159557907947
+        ]
+      },
+      "PickHighlight": {
+        "rate": 0.68,
+        "successes": 102,
+        "trials": 150,
+        "wilson_95": [
+          0.6016560026038712,
+          0.7493547094236214
+        ]
+      },
+      "PickXtimes": {
+        "rate": 0.7666666666666667,
+        "successes": 115,
+        "trials": 150,
+        "wilson_95": [
+          0.6928421847843321,
+          0.827173684886027
+        ]
+      },
+      "RouteStick": {
+        "rate": 0.64,
+        "successes": 96,
+        "trials": 150,
+        "wilson_95": [
+          0.5605741640813748,
+          0.7124341674955637
+        ]
+      },
+      "StopCube": {
+        "rate": 0.44666666666666666,
+        "successes": 67,
+        "trials": 150,
+        "wilson_95": [
+          0.36942801041509465,
+          0.5265688156508335
+        ]
+      },
+      "SwingXtimes": {
+        "rate": 0.64,
+        "successes": 96,
+        "trials": 150,
+        "wilson_95": [
+          0.5605741640813748,
+          0.7124341674955637
+        ]
+      },
+      "VideoPlaceButton": {
+        "rate": 0.28,
+        "successes": 42,
+        "trials": 150,
+        "wilson_95": [
+          0.2143304064763908,
+          0.3566565010455629
+        ]
+      },
+      "VideoPlaceOrder": {
+        "rate": 0.3466666666666667,
+        "successes": 52,
+        "trials": 150,
+        "wilson_95": [
+          0.2751950896082086,
+          0.4257957853313349
+        ]
+      },
+      "VideoRepick": {
+        "rate": 0.31333333333333335,
+        "successes": 47,
+        "trials": 150,
+        "wilson_95": [
+          0.24454914102020436,
+          0.3914397502105443
+        ]
+      },
+      "VideoUnmask": {
+        "rate": 0.8066666666666666,
+        "successes": 121,
+        "trials": 150,
+        "wilson_95": [
+          0.7361371418228314,
+          0.8618811082980816
+        ]
+      },
+      "VideoUnmaskSwap": {
+        "rate": 0.24666666666666667,
+        "successes": 37,
+        "trials": 150,
+        "wilson_95": [
+          0.18458162955288543,
+          0.3214032942602734
+        ]
+      }
+    },
+    "provider_counts": {
+      "framesamp": 900,
+      "memer": 1350,
+      "structured_trajectory_patternlock_v12": 150
+    },
+    "runtime_harm_primary_endpoint": {
+      "comparator": "projection_only_1283_of_2400",
+      "conditional_harm_rate_given_projected_success": 0.10678098207326578,
+      "definition": "integrated failure where exact frozen composition projection succeeded",
+      "harm_rate_all_branches": 0.05708333333333333,
+      "harms": 137,
+      "net_success_change": 5,
+      "rescues": 142
+    }
+  },
+  "patternlock_r2": {
+    "scope": "same-host",
+    "successes": 142,
+    "trials": 150
+  },
+  "projection_scope": "calibration; not equivalence or branch safety",
+  "prospective_video": {
+    "auto8_rate": 0.7333333333333333,
+    "auto8_successes": 66,
+    "discordant_pairs": 36,
+    "harms": 18,
+    "memer_rate": 0.7333333333333333,
+    "memer_successes": 66,
+    "one_sided_exact_pvalue": 0.5660302997857798,
+    "per_seed": [
+      {
+        "auto8_successes": 21,
+        "memer_successes": 22,
+        "seed": 7
+      },
+      {
+        "auto8_successes": 23,
+        "memer_successes": 22,
+        "seed": 42
+      },
+      {
+        "auto8_successes": 22,
+        "memer_successes": 22,
+        "seed": 123
+      }
+    ],
+    "rescues": 18,
+    "trials_per_condition": 90
+  },
+  "schema_version": "rosclaw_memory.final_claims.v1",
+  "second_specialist": "DO_NOT_QUALIFY_SECOND_AUTHORITY_SPECIALIST",
+  "supported": {
+    "formal_portfolio": {
+      "successes": 1225,
+      "trials": 2400
+    },
+    "hybrid_control": {
+      "successes": 9,
+      "trials": 30
+    },
+    "hybrid_fallback": {
+      "successes": 5,
+      "trials": 30
+    },
+    "hybrid_rerank": {
+      "successes": 5,
+      "trials": 30
+    },
+    "matched_framesamp": {
+      "successes": 1079,
+      "trials": 2400
+    },
+    "patternlock_clusters": {
+      "successes": 46,
+      "trials": 50
+    },
+    "patternlock_hard": {
+      "successes": 18,
+      "trials": 24
+    },
+    "patternlock_public": {
+      "successes": 140,
+      "trials": 150
+    },
+    "patternlock_reversed": {
+      "successes": 0,
+      "trials": 24
+    },
+    "patternlock_wrong_session": {
+      "successes": 0,
+      "trials": 24
+    },
+    "selective_full16_projection": {
+      "successes": 1283,
+      "trials": 2400
+    },
+    "videounmask_no_memory": {
+      "successes": 0,
+      "trials": 180
+    },
+    "videounmask_test": {
+      "successes": 117,
+      "trials": 150
+    },
+    "videounmask_val": {
+      "successes": 138,
+      "trials": 180
+    }
+  },
+  "unsupported": [
+    "official leaderboard rank",
+    "organizer-heldout SOTA",
+    "real-robot benefit",
+    "formal safety",
+    "external reproduction until R3 completes",
+    "cross-task general authority"
+  ]
+}

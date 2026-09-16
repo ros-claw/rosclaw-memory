@@ -1,6 +1,6 @@
 {
   "schema_version": "rosclaw_memory.reproducibility_certificate.v1",
-  "status": "PENDING_EXTERNAL_CLEAN_ROOM",
+  "status": "PENDING_EXTERNAL_R3",
   "release_commit": null,
   "robomme_commit": "c2153ac0f2653cb7db8d03d5f8cf57ad70056a34",
   "robomme_execution_client_commit": "af4d14d5c1eaa4f731706b962d59b0f68a6758e7",

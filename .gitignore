@@ -208,6 +208,9 @@ benchmark_results/
 performance_logs/
 
 # Docker
+.tools/
+paper/
+release/local-closeout-v1/
 .dockerignore
 
 # PowerMem API Server

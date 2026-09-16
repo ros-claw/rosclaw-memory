@@ -1,5 +1,10 @@
 # Limitations
 
+- Body identity is receipt metadata in v1, with embodiment fixed by the frozen
+  benchmark environment. The registry does not authenticate arbitrary bodies;
+  applicability is supplied by the fixed-domain caller. Cross-embodiment online
+  admission is not established by these experiments.
+
 - PatternLock and VideoUnmask scores use the public RoboMME test split; they are
   not organizer-heldout leaderboard scores.
 - V1 exposed PatternLock episode 0 source once before an adapter-only V1R1

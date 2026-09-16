@@ -1,0 +1,12 @@
+{
+  "external_r3": "PENDING_EXTERNAL_R3",
+  "organizer_result": null,
+  "source_bindings": {
+    "CLAIMS.json": "8d9b916e3694824d9ce02f8b2e4e32014b5494ec195c6cbb2f632caa1dde057f",
+    "artifacts/experiments/selective_authority_integrated_full16_v1_attempt5/INTEGRATED_RESULT_ATTEMPT5.json": "9cc70caa595b966de08e412857148337a44e2d27967b09f9c938af7cd22f69b5",
+    "artifacts/experiments/videounmask_auto8_authority_v1/QUALIFICATION_RESULT.json": "9f940188fae845c1673e31b423351a0f289250cd16aa3c94bdedcfd340ac4aed",
+    "artifacts/repro/local_gpu_container_rehearsal_v1/LOCAL_GPU_CONTAINER_REHEARSAL_V1_RESULT.json": "dbf7d3592d6620e34cbbebfc981c7d3ef998eec9159629ac0d3a747b2ff78885",
+    "reports/final_two_tracks_20260830/integrated_full16_attempt5_final/INTEGRATED_FULL16_ATTEMPT5_FINAL_ANALYSIS.json": "b8b49cb3d894b17f52663d57ebc50fc6dbaec163bf217e998d3b0cd4bad0c37a"
+  },
+  "status": "PREPARED_NOT_SENT"
+}

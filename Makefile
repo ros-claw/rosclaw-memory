@@ -1,5 +1,12 @@
 .PHONY: help install install-dev test test-unit test-integration test-e2e test-coverage test-fast test-slow lint format clean build build-package build-check build-dashboard build-claude-hook package-claude-plugin publish-pypi publish-testpypi install-build-tools upload docs bump-version server-start server-stop server-restart server-status server-logs server-dashboard-start docker-build docker-run docker-up docker-down docker-logs docker-stop docker-restart docker-clean docker-ps setup-robomme verify-assets verify-checkpoint reproduce-patternlock reproduce-container-local validate-patternlock audit-evidence migration-audit preflight-selective-full16 test-release
 
+.PHONY: paper-release closeout-check
+paper-release: ## Rebuild local manuscript, verify science, and seal deterministic archives
+	PYTHONPATH=src:. python3 scripts/build_final_closeout.py
+
+closeout-check: ## Verify the scientific freeze without modifying evidence
+	PYTHONPATH=src:. python3 scripts/build_final_closeout.py --verify
+
 help: ## Show help information
 	@echo "powermem Project Build Tools"
 	@echo ""

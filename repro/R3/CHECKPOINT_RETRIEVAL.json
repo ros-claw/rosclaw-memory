@@ -1,0 +1,11 @@
+{
+  "schema_version": "rosclaw_memory.checkpoint_retrieval.v1",
+  "upstream": "https://huggingface.co/Yinpei/mme_vla_suite",
+  "revision": "5db4d53ddb98c7f80cab08792dd53d985d712ab1",
+  "url": "https://huggingface.co/Yinpei/mme_vla_suite/resolve/5db4d53ddb98c7f80cab08792dd53d985d712ab1/symbolic-grounded-subgoal/79999.zip",
+  "zip_sha256": "4a9577f5afa8e5225cb2e69e3820d4c7e5c7deb18f2ef00c10b4401eab575f94",
+  "zip_size_bytes": 11551449841,
+  "unpacked_root": "home/daiyp/MME-VLA-Suite/runs/ckpts/mme_vla_suite/symbolic-grounded-subgoal/79999",
+  "mandatory_gate": "After independent download and archive verification, verify all 19 extracted files using assets/checkpoints/patternlock_v1r1.manifest.json. An archive hash alone never authorizes execution.",
+  "source_check": "Upstream revision and LFS SHA-256 checked 2026-09-16. Local retained archive independently rehashed and matches upstream. The 19-file verifier remains mandatory; this is not different-host execution."
+}
