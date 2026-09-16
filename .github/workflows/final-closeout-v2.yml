@@ -1,0 +1,36 @@
+name: ROSClaw frozen-memory closeout (CI erratum v2)
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-release-gates:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m pip install -e . pytest
+      - name: Authority, receipt, checkpoint and external-validator gates
+        run: >-
+          PYTHONPATH=src:. python -m pytest -q
+          tests/authority/test_authority_contracts.py
+          tests/authority/test_integrated_runner.py
+          tests/authority/test_provider_bridge.py
+          tests/authority/test_runtime_providers.py
+          tests/contracts tests/repro
+      - name: Independent original metric reconstruction
+        run: python -m rosclaw_memory.repro.audit_all
+      - name: Frozen public artifacts (private absence is disclosed)
+        run: python scripts/build_final_closeout.py --verify
+      - name: No paper publication
+        run: |
+          test -z "$(git ls-files -- paper/)"
+          test -z "$(git ls-files -- '*paper-submission*.tar.gz')"
+# The prior frozen workflow is retained unchanged as historical evidence and
+# disabled in repository Actions settings. This additive workflow corrects only
+# its malformed final shell command; it changes no policy, evidence or paper.
